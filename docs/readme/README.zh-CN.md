@@ -1,0 +1,98 @@
+<p align="center"><img src="../../assets/icon.png" width="128" alt="Antigravity IDE 语言包图标"></p>
+
+# Antigravity IDE 语言包
+
+[English](../../README.md) | **简体中文** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português (Brasil)](README.pt-BR.md) | [Русский](README.ru.md)
+
+**Google Antigravity IDE**（基于 VS Code 的编辑器）的界面语言包，连普通 VS Code 语言包翻译不到的 AI 智能体面板也一起翻译。
+
+非官方社区项目，与 Google 无关。Antigravity 桌面版请使用 [Antigravity Language Pack](https://github.com/AntigravityLanguagePack/AntigravityLanguagePack)。
+
+## 支持的语言
+
+简体中文、繁體中文、日本語、한국어、Español、Français、Deutsch、Português (Brasil)、Русский。每种语言一个扩展。
+
+## 翻译范围
+
+| IDE 的部分 | 译文来源 |
+| --- | --- |
+| 菜单、命令、设置、资源管理器、Git、终端等 VS Code 界面 | 微软官方 VS Code 译文，另补充约 470 条 Antigravity 新增或改动的文案 |
+| 编辑器窗口里的智能体面板，以及单独的 Agent 窗口 | 6,500 多条，与桌面版语言包共用 |
+| Google 内置扩展（Antigravity、Remote SSH、Remote WSL、Dev Containers、Code Executor）的命令和设置 | 约 170 条 |
+
+你的文件、代码、聊天消息、AI 回复和对话标题不会被翻译。
+
+## 安装
+
+1. 从 [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases) 下载对应语言的 `.vsix`，例如 `antigravity-ide-language-pack-zh-cn-<版本>.vsix`。
+2. 在 Antigravity IDE 中打开扩展视图，点击顶部的 **⋯**，选择 **Install from VSIX...**（从 VSIX 安装），选中下载的文件。
+3. IDE 询问是否更改显示语言并重启时，点击 **Change Language and Restart**（更改语言并重启）。
+
+之后要切换语言，在命令面板（`Ctrl+Shift+P` / `Cmd+Shift+P`）中运行 **Configure Display Language**（配置显示语言）。选择 **English** 即可恢复英文。
+
+如果之前装过微软官方的同语言语言包，请先卸载，避免冲突。
+
+## 智能体面板是怎么翻译的
+
+智能体面板没有使用 VS Code 的翻译机制，普通语言包无法翻译它。扩展在启动时会对 IDE 安装目录做几处很小、可还原的修改：
+
+- 新增文件夹 `resources/app/out/agy-i18n/`，里面是翻译运行时和词典。
+- 在 `resources/app/out/main.js` 开头加一行，用来加载这个运行时。IDE 自带的完整性校验不包含这个文件，所以不会出现“安装已损坏”的提示。
+- 修改 Google 内置扩展的 `package.json`，让它们的命令名和设置说明可以被翻译。原文件以 `*.agy-i18n.bak` 的名字保留在旁边。
+
+运行时只翻译智能体面板，语言跟随 IDE 当前的显示语言。它只在本地原地替换屏幕上的文字，不会向任何地方发送数据。
+
+IDE 自动更新后这些修改会被覆盖。扩展会在下次启动时重新应用，并提示你重启一次 IDE。
+
+### 关闭
+
+- 在命令面板中运行 **Antigravity IDE 语言包: 移除智能体面板翻译**，然后完全退出并重新打开 IDE。运行 **修复智能体面板翻译** 可重新启用。
+- 卸载扩展时会自动还原所有被修改的文件。
+- 只想某一次启动时不加载运行时，可以用环境变量 `AGY_I18N=off` 启动 IDE。
+
+### 权限
+
+- **Windows**：直接可用（IDE 安装在用户目录下）。
+- **macOS**：如果系统阻止修改，请在 **系统设置 > 隐私与安全性 > App 管理** 中允许 Antigravity IDE，然后运行 **修复智能体面板翻译**。
+- **Linux**：如果 IDE 装在系统目录（例如 `/usr/share`），扩展没有写入权限，会弹出带 **复制命令** 按钮的通知。把命令粘贴到终端运行（会用到 `sudo`），然后重启 IDE。
+
+## 反馈翻译问题
+
+请提交 [issue](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/issues)，附上截图和你期望的文字。也欢迎直接提交修改 `l10n/<语言>.json` 的 Pull Request。
+
+## 开发
+
+需要 Node.js 20 或更高版本。
+
+```bash
+npm install
+npm test
+npm run build
+```
+
+构建时会从 Open VSX 下载微软的 VS Code 语言包到 `.cache/`，并在 `dist/` 中为每种语言生成一个 `.vsix`。
+
+IDE 更新后，从已安装的 IDE 中提取新的英文文案，再补齐缺失的翻译：
+
+```bash
+node tools/extract.js --app "/path/to/Antigravity IDE/resources/app"
+```
+
+```bash
+node tools/check-l10n.js --strict
+```
+
+| 路径 | 内容 |
+| --- | --- |
+| `l10n/source.json` | 从 IDE 提取的、本项目需要翻译的英文文案 |
+| `l10n/<语言>.json` | 这些文案的译文 |
+| `vendor/desktop-locales/` | 来自桌面版语言包的智能体面板词典 |
+| `src/renderer/` | 在 IDE 窗口中运行的智能体面板翻译器 |
+| `src/runtime/boot.cjs` | 在 IDE 主进程中运行的加载器 |
+| `src/patcher/` | 应用和撤销对 IDE 目录的修改 |
+| `src/extension/` | VS Code 扩展本体 |
+| `tools/` | 提取、检查和构建工具 |
+
+## 许可证
+
+[MIT](../../LICENSE)。VS Code 译文来自 [微软 VS Code 语言包](https://github.com/microsoft/vscode-loc)（MIT）。

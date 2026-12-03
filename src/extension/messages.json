@@ -1,0 +1,202 @@
+{
+  "//": "扩展自身界面文案。messages: vscode.l10n.t() 使用的英文原文 -> 译文；nls: package.json 里 %key% 的译文。键为 VS Code locale。",
+  "en": {
+    "nls": {
+      "displayName": "Antigravity IDE Language Pack",
+      "description": "Translate Antigravity IDE, including the AI agent panel, into Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, French, German, Brazilian Portuguese and Russian.",
+      "category": "Antigravity IDE Language Pack",
+      "command.repair": "Repair Agent Panel Translation",
+      "command.remove": "Remove Agent Panel Translation",
+      "command.status": "Show Agent Panel Translation Status"
+    }
+  },
+  "zh-cn": {
+    "nls": {
+      "displayName": "Antigravity IDE 语言包",
+      "description": "将 Antigravity IDE（包括 AI 智能体面板）翻译为简体中文、繁體中文、日本語、한국어、Español、Français、Deutsch、Português (Brasil) 和 Русский。",
+      "category": "Antigravity IDE 语言包",
+      "command.repair": "修复智能体面板翻译",
+      "command.remove": "移除智能体面板翻译",
+      "command.status": "显示智能体面板翻译状态"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "退出 Antigravity IDE",
+      "Later": "稍后",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "Antigravity IDE 语言包无法更新 IDE：{0}",
+      "Copy Command": "复制命令",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "Antigravity IDE 语言包没有权限修改 IDE 安装目录。请在终端中以管理员身份运行复制的命令，然后重启 IDE。",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "智能体面板翻译已安装。请完全退出并重新打开 Antigravity IDE 以生效。",
+      "Agent panel translation is installed and up to date.": "智能体面板翻译已安装，且是最新版本。",
+      "This command only works in Antigravity IDE.": "此命令仅适用于 Antigravity IDE。",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "智能体面板翻译已移除。请完全退出并重新打开 Antigravity IDE 以生效。运行“修复智能体面板翻译”可重新启用。"
+    }
+  },
+  "zh-tw": {
+    "nls": {
+      "displayName": "Antigravity IDE 語言套件",
+      "description": "將 Antigravity IDE（包括 AI 智慧代理面板）翻譯為简体中文、繁體中文、日本語、한국어、Español、Français、Deutsch、Português (Brasil) 和 Русский。",
+      "category": "Antigravity IDE 語言套件",
+      "command.repair": "修復智慧代理面板翻譯",
+      "command.remove": "移除智慧代理面板翻譯",
+      "command.status": "顯示智慧代理面板翻譯狀態"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "結束 Antigravity IDE",
+      "Later": "稍後",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "Antigravity IDE 語言套件無法更新 IDE：{0}",
+      "Copy Command": "複製命令",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "Antigravity IDE 語言套件沒有權限修改 IDE 安裝資料夾。請在終端機中以系統管理員身分執行複製的命令，然後重新啟動 IDE。",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "智慧代理面板翻譯已安裝。請完全結束並重新開啟 Antigravity IDE 以套用。",
+      "Agent panel translation is installed and up to date.": "智慧代理面板翻譯已安裝，且為最新版本。",
+      "This command only works in Antigravity IDE.": "此命令僅適用於 Antigravity IDE。",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "智慧代理面板翻譯已移除。請完全結束並重新開啟 Antigravity IDE 以套用。執行「修復智慧代理面板翻譯」可重新啟用。"
+    }
+  },
+  "ja": {
+    "nls": {
+      "displayName": "Antigravity IDE 言語パック",
+      "description": "Antigravity IDE（AI エージェント パネルを含む）を简体中文、繁體中文、日本語、한국어、Español、Français、Deutsch、Português (Brasil)、Русский に翻訳します。",
+      "category": "Antigravity IDE 言語パック",
+      "command.repair": "エージェント パネルの翻訳を修復",
+      "command.remove": "エージェント パネルの翻訳を削除",
+      "command.status": "エージェント パネルの翻訳の状態を表示"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "Antigravity IDE を終了",
+      "Later": "後で",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "Antigravity IDE 言語パックが IDE を更新できませんでした: {0}",
+      "Copy Command": "コマンドをコピー",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "Antigravity IDE 言語パックには IDE のインストール フォルダーを変更する権限がありません。コピーしたコマンドをターミナルで管理者として実行してから、IDE を再起動してください。",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "エージェント パネルの翻訳がインストールされました。適用するには Antigravity IDE を完全に終了して、もう一度開いてください。",
+      "Agent panel translation is installed and up to date.": "エージェント パネルの翻訳はインストール済みで、最新です。",
+      "This command only works in Antigravity IDE.": "このコマンドは Antigravity IDE でのみ使用できます。",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "エージェント パネルの翻訳を削除しました。適用するには Antigravity IDE を完全に終了して、もう一度開いてください。再度有効にするには「エージェント パネルの翻訳を修復」を実行します。"
+    }
+  },
+  "ko": {
+    "nls": {
+      "displayName": "Antigravity IDE 언어 팩",
+      "description": "Antigravity IDE(AI 에이전트 패널 포함)를 简体中文, 繁體中文, 日本語, 한국어, Español, Français, Deutsch, Português (Brasil), Русский로 번역합니다.",
+      "category": "Antigravity IDE 언어 팩",
+      "command.repair": "에이전트 패널 번역 복구",
+      "command.remove": "에이전트 패널 번역 제거",
+      "command.status": "에이전트 패널 번역 상태 표시"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "Antigravity IDE 종료",
+      "Later": "나중에",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "Antigravity IDE 언어 팩이 IDE를 업데이트하지 못했습니다: {0}",
+      "Copy Command": "명령 복사",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "Antigravity IDE 언어 팩에 IDE 설치 폴더를 수정할 권한이 없습니다. 복사한 명령을 터미널에서 관리자 권한으로 실행한 다음 IDE를 다시 시작하세요.",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "에이전트 패널 번역이 설치되었습니다. 적용하려면 Antigravity IDE를 완전히 종료한 후 다시 여세요.",
+      "Agent panel translation is installed and up to date.": "에이전트 패널 번역이 설치되어 있으며 최신 상태입니다.",
+      "This command only works in Antigravity IDE.": "이 명령은 Antigravity IDE에서만 사용할 수 있습니다.",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "에이전트 패널 번역이 제거되었습니다. 적용하려면 Antigravity IDE를 완전히 종료한 후 다시 여세요. 다시 사용하려면 '에이전트 패널 번역 복구'를 실행하세요."
+    }
+  },
+  "es": {
+    "nls": {
+      "displayName": "Paquete de idioma para Antigravity IDE",
+      "description": "Traduce Antigravity IDE, incluido el panel del agente de IA, a chino simplificado, chino tradicional, japonés, coreano, español, francés, alemán, portugués de Brasil y ruso.",
+      "category": "Paquete de idioma para Antigravity IDE",
+      "command.repair": "Reparar la traducción del panel del agente",
+      "command.remove": "Quitar la traducción del panel del agente",
+      "command.status": "Mostrar el estado de la traducción del panel del agente"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "Salir de Antigravity IDE",
+      "Later": "Más tarde",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "El paquete de idioma no pudo actualizar Antigravity IDE: {0}",
+      "Copy Command": "Copiar comando",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "El paquete de idioma no tiene permiso para modificar la carpeta de instalación de Antigravity IDE. Ejecuta el comando copiado en una terminal como administrador y reinicia el IDE.",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "Se instaló la traducción del panel del agente. Cierra Antigravity IDE por completo y vuelve a abrirlo para aplicarla.",
+      "Agent panel translation is installed and up to date.": "La traducción del panel del agente está instalada y actualizada.",
+      "This command only works in Antigravity IDE.": "Este comando solo funciona en Antigravity IDE.",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Se quitó la traducción del panel del agente. Cierra Antigravity IDE por completo y vuelve a abrirlo para aplicar el cambio. Ejecuta \"Reparar la traducción del panel del agente\" para volver a activarla."
+    }
+  },
+  "fr": {
+    "nls": {
+      "displayName": "Module linguistique pour Antigravity IDE",
+      "description": "Traduit Antigravity IDE, y compris le panneau de l'agent IA, en chinois simplifié, chinois traditionnel, japonais, coréen, espagnol, français, allemand, portugais du Brésil et russe.",
+      "category": "Module linguistique pour Antigravity IDE",
+      "command.repair": "Réparer la traduction du panneau de l'agent",
+      "command.remove": "Supprimer la traduction du panneau de l'agent",
+      "command.status": "Afficher l'état de la traduction du panneau de l'agent"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "Quitter Antigravity IDE",
+      "Later": "Plus tard",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "Le module linguistique n'a pas pu mettre à jour Antigravity IDE : {0}",
+      "Copy Command": "Copier la commande",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "Le module linguistique n'a pas l'autorisation de modifier le dossier d'installation d'Antigravity IDE. Exécutez la commande copiée dans un terminal en tant qu'administrateur, puis redémarrez l'IDE.",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "La traduction du panneau de l'agent a été installée. Quittez complètement Antigravity IDE puis rouvrez-le pour l'appliquer.",
+      "Agent panel translation is installed and up to date.": "La traduction du panneau de l'agent est installée et à jour.",
+      "This command only works in Antigravity IDE.": "Cette commande fonctionne uniquement dans Antigravity IDE.",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "La traduction du panneau de l'agent a été supprimée. Quittez complètement Antigravity IDE puis rouvrez-le pour l'appliquer. Exécutez « Réparer la traduction du panneau de l'agent » pour la réactiver."
+    }
+  },
+  "de": {
+    "nls": {
+      "displayName": "Sprachpaket für Antigravity IDE",
+      "description": "Übersetzt Antigravity IDE einschließlich des KI-Agent-Bereichs ins vereinfachte und traditionelle Chinesisch, Japanische, Koreanische, Spanische, Französische, Deutsche, brasilianische Portugiesisch und Russische.",
+      "category": "Sprachpaket für Antigravity IDE",
+      "command.repair": "Übersetzung des Agent-Bereichs reparieren",
+      "command.remove": "Übersetzung des Agent-Bereichs entfernen",
+      "command.status": "Status der Übersetzung des Agent-Bereichs anzeigen"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "Antigravity IDE beenden",
+      "Later": "Später",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "Das Sprachpaket konnte Antigravity IDE nicht aktualisieren: {0}",
+      "Copy Command": "Befehl kopieren",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "Das Sprachpaket hat keine Berechtigung, den Installationsordner von Antigravity IDE zu ändern. Führen Sie den kopierten Befehl in einem Terminal als Administrator aus und starten Sie die IDE anschließend neu.",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "Die Übersetzung des Agent-Bereichs wurde installiert. Beenden Sie Antigravity IDE vollständig und öffnen Sie die IDE erneut, um sie anzuwenden.",
+      "Agent panel translation is installed and up to date.": "Die Übersetzung des Agent-Bereichs ist installiert und aktuell.",
+      "This command only works in Antigravity IDE.": "Dieser Befehl funktioniert nur in Antigravity IDE.",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Die Übersetzung des Agent-Bereichs wurde entfernt. Beenden Sie Antigravity IDE vollständig und öffnen Sie die IDE erneut, um die Änderung anzuwenden. Führen Sie „Übersetzung des Agent-Bereichs reparieren“ aus, um sie wieder zu aktivieren."
+    }
+  },
+  "pt-br": {
+    "nls": {
+      "displayName": "Pacote de idiomas para Antigravity IDE",
+      "description": "Traduz o Antigravity IDE, incluindo o painel do agente de IA, para chinês simplificado, chinês tradicional, japonês, coreano, espanhol, francês, alemão, português do Brasil e russo.",
+      "category": "Pacote de idiomas para Antigravity IDE",
+      "command.repair": "Reparar tradução do painel do agente",
+      "command.remove": "Remover tradução do painel do agente",
+      "command.status": "Mostrar status da tradução do painel do agente"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "Sair do Antigravity IDE",
+      "Later": "Mais tarde",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "O pacote de idiomas não conseguiu atualizar o Antigravity IDE: {0}",
+      "Copy Command": "Copiar comando",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "O pacote de idiomas não tem permissão para modificar a pasta de instalação do Antigravity IDE. Execute o comando copiado em um terminal como administrador e reinicie o IDE.",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "A tradução do painel do agente foi instalada. Feche completamente o Antigravity IDE e abra-o novamente para aplicá-la.",
+      "Agent panel translation is installed and up to date.": "A tradução do painel do agente está instalada e atualizada.",
+      "This command only works in Antigravity IDE.": "Este comando só funciona no Antigravity IDE.",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "A tradução do painel do agente foi removida. Feche completamente o Antigravity IDE e abra-o novamente para aplicar a alteração. Execute \"Reparar tradução do painel do agente\" para ativá-la novamente."
+    }
+  },
+  "ru": {
+    "nls": {
+      "displayName": "Языковой пакет для Antigravity IDE",
+      "description": "Переводит Antigravity IDE, включая панель ИИ-агента, на упрощенный и традиционный китайский, японский, корейский, испанский, французский, немецкий, бразильский португальский и русский языки.",
+      "category": "Языковой пакет для Antigravity IDE",
+      "command.repair": "Восстановить перевод панели агента",
+      "command.remove": "Удалить перевод панели агента",
+      "command.status": "Показать состояние перевода панели агента"
+    },
+    "messages": {
+      "Quit Antigravity IDE": "Выйти из Antigravity IDE",
+      "Later": "Позже",
+      "Antigravity IDE Language Pack could not update the IDE: {0}": "Языковому пакету не удалось обновить Antigravity IDE: {0}",
+      "Copy Command": "Копировать команду",
+      "Antigravity IDE Language Pack has no permission to modify the IDE installation folder. Run the copied command in a terminal as administrator, then restart the IDE.": "У языкового пакета нет прав на изменение папки установки Antigravity IDE. Выполните скопированную команду в терминале от имени администратора, затем перезапустите IDE.",
+      "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "Перевод панели агента установлен. Полностью закройте Antigravity IDE и откройте снова, чтобы применить его.",
+      "Agent panel translation is installed and up to date.": "Перевод панели агента установлен и актуален.",
+      "This command only works in Antigravity IDE.": "Эта команда работает только в Antigravity IDE.",
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Перевод панели агента удален. Полностью закройте Antigravity IDE и откройте снова, чтобы применить изменение. Чтобы снова включить перевод, выполните команду «Восстановить перевод панели агента»."
+    }
+  }
+}

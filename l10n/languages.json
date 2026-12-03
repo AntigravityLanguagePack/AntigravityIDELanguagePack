@@ -1,0 +1,19 @@
+{
+  "//": "code: 本项目/桌面版词典使用的语言代码；vscode: VS Code 的 locale（argv.json、语言包 languageId）；msPack: 微软官方语言包 MS-CEINTL.vscode-language-pack-<msPack>；htmlLang: VS Code 写在 <html lang> 上的值",
+  "vscodeLocVersions": ["1.106.0", "1.108.0"],
+  "optionalPlaceholders": {
+    "//": "译文可以省略的占位符（通常是英文复数后缀 s），其他语言保留它会多出一个字母",
+    "Finished thinking and invoked {0} tool{1}": ["{1}"]
+  },
+  "languages": [
+    { "code": "zh-CN", "vscode": "zh-cn", "msPack": "zh-hans", "htmlLang": "zh-Hans", "name": "Chinese Simplified", "localizedName": "中文(简体)" },
+    { "code": "zh-TW", "vscode": "zh-tw", "msPack": "zh-hant", "htmlLang": "zh-Hant", "name": "Chinese Traditional", "localizedName": "中文(繁體)" },
+    { "code": "ja", "vscode": "ja", "msPack": "ja", "htmlLang": "ja", "name": "Japanese", "localizedName": "日本語" },
+    { "code": "ko", "vscode": "ko", "msPack": "ko", "htmlLang": "ko", "name": "Korean", "localizedName": "한국어" },
+    { "code": "es", "vscode": "es", "msPack": "es", "htmlLang": "es", "name": "Spanish", "localizedName": "Español" },
+    { "code": "fr", "vscode": "fr", "msPack": "fr", "htmlLang": "fr", "name": "French", "localizedName": "Français" },
+    { "code": "de", "vscode": "de", "msPack": "de", "htmlLang": "de", "name": "German", "localizedName": "Deutsch" },
+    { "code": "pt-BR", "vscode": "pt-br", "msPack": "pt-br", "htmlLang": "pt-br", "name": "Portuguese (Brazil)", "localizedName": "Português (Brasil)" },
+    { "code": "ru", "vscode": "ru", "msPack": "ru", "htmlLang": "ru", "name": "Russian", "localizedName": "Русский" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "antigravity-ide-language-pack",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Language pack for Antigravity IDE, including the AI agent panel.",
+  "license": "MIT",
+  "author": "Lucas0623z",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/issues"
+  },
+  "homepage": "https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node tools/build.js",
+    "check": "node tools/check-l10n.js --strict",
+    "extract": "node tools/extract.js",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}

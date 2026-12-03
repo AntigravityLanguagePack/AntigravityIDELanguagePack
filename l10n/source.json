@@ -1,0 +1,3123 @@
+{
+ "ide": {
+  "name": "Antigravity IDE",
+  "version": "2.9.0",
+  "vscode": "1.107.0",
+  "commit": "021820754b38bd33967f549fa46e3962c493e320"
+ },
+ "nls": [
+  [
+   "vs/base/common/constants/appMetadata",
+   "app.description",
+   "Google Antigravity IDE - Experience liftoff"
+  ],
+  [
+   "vs/base/common/constants/appMetadata",
+   "app.name",
+   "Antigravity IDE"
+  ],
+  [
+   "vs/editor/contrib/antigravityEditorInfoWidget/browser/debug/antigravityDebugInfoWidget",
+   "antigravity.toggleDebugInfoWidget",
+   "Toggle Debug Info Widget"
+  ],
+  [
+   "vs/editor/contrib/gotoError/browser/gotoError",
+   "antigravityExplainProblem.label",
+   "Explain and Fix Problem"
+  ],
+  [
+   "vs/editor/contrib/hover/browser/markerHoverParticipant",
+   "antigravity explain and fix problem",
+   "Explain and Fix"
+  ],
+  [
+   "vs/editor/contrib/inlineCompletions/browser/controller/commands",
+   "action.inlineSuggest.acceptAlternativeAction",
+   "Accept Inline Suggestion Alternative Action"
+  ],
+  [
+   "vs/editor/contrib/inlineCompletions/browser/controller/inlineCompletionContextKeys",
+   "antigravity.customCompletionShown",
+   "Whether any custom {0} completion UI is currently shown"
+  ],
+  [
+   "vs/editor/contrib/inlineCompletions/browser/controller/inlineCompletionContextKeys",
+   "disableDebounce",
+   "Whether debounce should be disabled for inline suggestions"
+  ],
+  [
+   "vs/editor/contrib/inlineCompletions/browser/controller/inlineCompletionContextKeys",
+   "inlineSuggestionAlternativeActionVisible",
+   "Whether an alternative action for the inline suggestion is visible."
+  ],
+  [
+   "vs/editor/contrib/inlineCompletions/browser/model/renameSymbolProcessor",
+   "rename",
+   "Rename"
+  ],
+  [
+   "vs/editor/contrib/inlineCompletions/browser/view/inlineEdits/inlineEditsViews/inlineEditsWordReplacementView",
+   "labelOccurence",
+   "{0} 1 occurrence"
+  ],
+  [
+   "vs/editor/contrib/inlineCompletions/browser/view/inlineEdits/inlineEditsViews/inlineEditsWordReplacementView",
+   "labelOccurences",
+   "{0} {1} occurrences"
+  ],
+  [
+   "vs/editor/contrib/inlineCompletions/browser/view/inlineEdits/inlineEditsViews/inlineEditsWordReplacementView",
+   "shiftToSeeOccurences",
+   "{0} show occurrences"
+  ],
+  [
+   "vs/editor/contrib/suggest/browser/suggestController",
+   "inDebugRepl",
+   "True when focus is in the debug console, false otherwise."
+  ],
+  [
+   "vs/editor/contrib/suggest/browser/suggestWidgetRenderer",
+   "acceptSuggestion",
+   "Accept suggestion"
+  ],
+  [
+   "vs/platform/antigravityAnalytics/common/antigravityAnalyticsAction",
+   "logObservabilityDataAction",
+   "Log Observability Data"
+  ],
+  [
+   "vs/platform/antigravityAnalytics/common/antigravityAnalyticsAction",
+   "sendAnalyticsAction",
+   "Send Analytics"
+  ],
+  [
+   "vs/platform/antigravityAnalytics/common/antigravityAnalyticsAction",
+   "uploadErrorAction",
+   "Upload Error"
+  ],
+  [
+   "vs/platform/antigravityAuthNew/common/antigravityLoginWithRedirect",
+   "loginWithRedirect",
+   "Login with Redirect"
+  ],
+  [
+   "vs/platform/jetskiAgentWindow/common/jetskiAgentMode.contribution",
+   "antigravity.enableAgentMode",
+   "When enabled, will open a special window on startup which is a special, non-code-editor window for interfacing with {0}'s agent-first experience."
+  ],
+  [
+   "vs/platform/jetskiAgentWindow/common/jetskiAgentMode.contribution",
+   "jetskiConfiguration",
+   "Agent Window"
+  ],
+  [
+   "vs/platform/jetskiAgentWindow/electron-browser/settingsDevtools",
+   "IDE",
+   "{0}"
+  ],
+  [
+   "vs/platform/jetskiAgentWindow/electron-browser/settingsDevtools",
+   "toggleSettingsDevTools",
+   "Toggle Settings DevTools"
+  ],
+  [
+   "vs/platform/jetskiAgentWindow/electron-main/showAboutDialog",
+   "aboutDetail",
+   "{0} Version: {1}\nVSCode OSS Version: {2}\nCommit: {3}\nDate: {4}\nElectron: {5}\nChromium: {6}\nNode.js: {7}\nV8: {8}\nOS: {9}\nLanguage Server CL: {10}"
+  ],
+  [
+   "vs/platform/jetskiWindow/electron-main/jetskiWindowService",
+   "jetski.showHiddenWindowsAfterDelay",
+   "Automatically show hidden windows after 10 seconds"
+  ],
+  [
+   "vs/platform/jetskiWindow/electron-main/jetskiWindowService",
+   "jetskiConfiguration",
+   "Jetski"
+  ],
+  [
+   "vs/platform/menubar/electron-main/menubar",
+   "mWorkspace",
+   "&&Workspace"
+  ],
+  [
+   "vs/platform/native/electron-main/nativeHostMainService",
+   "noSymlinksCreated",
+   "Unable to install the shell command '{0}'."
+  ],
+  [
+   "vs/platform/native/electron-main/nativeHostMainService",
+   "noSymlinksUninstalled",
+   "Unable to uninstall the shell command '{0}'."
+  ],
+  [
+   "vs/platform/native/electron-main/nativeHostMainService",
+   "targetMissing",
+   "Unable to find shell script at '{0}'"
+  ],
+  [
+   "vs/platform/quickinput/browser/commandsQuickAccess",
+   "removeFromRecentlyUsed",
+   "Remove from Recently Used"
+  ],
+  [
+   "vs/platform/telemetry/common/telemetryService",
+   "telemetry.antigravityCodeSnippet",
+   "To manage how {0} stores code snippet telemetry, visit your [IDE Account Settings]({1}).\n"
+  ],
+  [
+   "vs/platform/theme/common/colors/antigravityCustomColors",
+   "listHoverBackgroundSubtle",
+   "A subtler version of list hover background."
+  ],
+  [
+   "vs/platform/theme/common/colors/antigravityCustomColors",
+   "starkButtonBackground",
+   "The background color used in stark buttons."
+  ],
+  [
+   "vs/platform/theme/common/colors/antigravityCustomColors",
+   "starkButtonForeground",
+   "The foreground color used in stark buttons."
+  ],
+  [
+   "vs/platform/theme/common/colors/antigravityCustomColors",
+   "starkButtonHoverBackground",
+   "The background color used in stark buttons when hovered."
+  ],
+  [
+   "vs/platform/theme/common/colors/antigravityDiffColors",
+   "diffEditorInsertedDarker",
+   "Darker background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  ],
+  [
+   "vs/platform/theme/common/colors/antigravityDiffColors",
+   "diffEditorInsertedFallback",
+   "Fallback background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  ],
+  [
+   "vs/platform/theme/common/colors/antigravityDiffColors",
+   "diffEditorInsertedLighter",
+   "Lighter background color for text that got inserted. The color must not be opaque so as not to hide underlying decorations."
+  ],
+  [
+   "vs/platform/update/electron-main/updateService.linux",
+   "close",
+   "Close"
+  ],
+  [
+   "vs/platform/update/electron-main/updateService.linux",
+   "jetski_update_available_detail",
+   "A new version of Jetski is available.\n\nCurrent version: {0}\nNewest version: {1}\n\nWe recommend using go/jetski-linux-installer.\n\nNote: If you already updated but still see this message, you may have stale Jetski processes running. Kill them with: pkill jetski."
+  ],
+  [
+   "vs/platform/update/electron-main/updateService.linux",
+   "jetski_update_available_message",
+   "Jetski Update Available"
+  ],
+  [
+   "vs/platform/update/electron-main/updateService.linux",
+   "linux_update_available_detail",
+   "A new version of the IDE is available ({0}).\n\nIf you originally installed the IDE via your system's package manager (eg. apt), you can get the new version through your standard system update process.\n\nIf you originally installed Antigravity with the tarball, you can manually download the new tarball from the instructions below."
+  ],
+  [
+   "vs/platform/update/electron-main/updateService.linux",
+   "linux_update_available_message",
+   "Update is available"
+  ],
+  [
+   "vs/platform/update/electron-main/updateService.linux",
+   "update_instructions",
+   "Instructions to update..."
+  ],
+  [
+   "vs/workbench/api/browser/viewsExtensionPoint",
+   "views.container.auxiliaryactivitybar",
+   "Contribute views containers to Secondary Activity Bar"
+  ],
+  [
+   "vs/workbench/api/browser/viewsExtensionPoint",
+   "vscode.extension.contributes.view.initialState.forcedVisible",
+   "The view will expanded even if the container forces it to be collapsed."
+  ],
+  [
+   "vs/workbench/browser/actions/helpActions",
+   "downloadDiagnostics",
+   "Download Diagnostics"
+  ],
+  [
+   "vs/workbench/browser/actions/helpActions",
+   "miProvideFeedback",
+   "Provide &&Feedback"
+  ],
+  [
+   "vs/workbench/browser/actions/helpActions",
+   "provideFeedback",
+   "Provide Feedback"
+  ],
+  [
+   "vs/workbench/browser/actions/layoutActions",
+   "auxiliaryActivityBar",
+   "Secondary Activity Bar"
+  ],
+  [
+   "vs/workbench/browser/actions/layoutActions",
+   "compositePart.showSideBarLabel",
+   "Show Primary Side Bar"
+  ],
+  [
+   "vs/workbench/browser/actions/layoutActions",
+   "moveSecondSidebarLeft",
+   "Move Secondary Side Bar Left"
+  ],
+  [
+   "vs/workbench/browser/actions/layoutActions",
+   "moveSecondSidebarRight",
+   "Move Secondary Side Bar Right"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "auxiliary activity bar position",
+   "Secondary Activity Bar Position"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "bottom",
+   "Bottom"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "default",
+   "Default"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "hide",
+   "Hidden"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "hideAuxiliaryActivityBar",
+   "Hide Secondary Activity Bar"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "hideMenu",
+   "Hide Menu"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "menu",
+   "Menu"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "miBottomAuxiliaryActivityBar",
+   "&&Bottom"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "miDefaultAuxiliaryActivityBar",
+   "&&Default"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "miHideAuxiliaryActivityBar",
+   "&&Hidden"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "miTopAuxiliaryActivityBar",
+   "&&Top"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "positionAuxiliaryActivituBar",
+   "Secondary Activity Bar Position"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "positionAuxiliaryActivityBarBottom",
+   "Move Secondary Activity Bar to Bottom"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "positionAuxiliaryActivityBarDefault",
+   "Move Secondary Activity Bar to Side"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "positionAuxiliaryActivityBarTop",
+   "Move Secondary Activity Bar to Top"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliaryactivitybar/auxiliaryactivitybarPart",
+   "top",
+   "Top"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions",
+   "hide second side bar",
+   "Hide Secondary Side Bar"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliarybar/auxiliaryBarActions",
+   "show second side bar",
+   "Show Secondary Side Bar"
+  ],
+  [
+   "vs/workbench/browser/parts/auxiliarybar/auxiliaryBarPart",
+   "toggleAuxiliaryActivityBar",
+   "Toggle Secondary Activity Bar Visibility"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "OnboardingStepChecked",
+   "Used to represent onboarding steps which have been completed"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "OnboardingStepUnchecked",
+   "Used to represent onboardingsteps which have not been completed"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.cloneRepository",
+   "Clone Repository"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.gcloudDetected",
+   "Google Cloud SDK detected. Install Google Extensions to enhance your workflow."
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.generateProject",
+   "Generate Project"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.googleDataCloud.cta",
+   "Download"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.googleExtensions",
+   "Google Extensions"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.googleInternal.openFigWorkspace",
+   "Open Fig Workspace"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.googleInternal.sshCloudtop",
+   "Connect to Cloudtop"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.installExtension.cancel",
+   "Cancel"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.installExtension.confirm",
+   "Install {0}?"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.installExtension.detail",
+   "Bring the full power of Google Data Cloud to your intelligent IDE."
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.installExtension.error",
+   "Failed to install {0}: {1}"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.installExtension.installing",
+   "Installing {0}..."
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.installExtension.success",
+   "{0} installed successfully!"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.installExtension.yes",
+   "Yes, install"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.installExtensions",
+   "Install Extensions"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.openFolder",
+   "Open Folder"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.recentWorkspaces",
+   "Workspaces"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "antigravityWelcome.remindLater",
+   "Remind me later"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "show more recents",
+   "Show All Recent Folders {0}"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "showAll",
+   "Show More..."
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorGroupAntigravityWelcome",
+   "watermark.chatWithCode",
+   "Code with Agent"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorStatus",
+   "addToGitignore",
+   "Add to .gitignore"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorStatus",
+   "addToGitignoreError",
+   "Failed to add file to .gitignore: {0}"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorStatus",
+   "alreadyInGitignore",
+   "File is already in .gitignore"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorStatus",
+   "cannotReadGitignore",
+   "Cannot read .gitignore"
+  ],
+  [
+   "vs/workbench/browser/parts/editor/editorStatus",
+   "noGitignoreFile",
+   "No .gitignore file exists in the workspace"
+  ],
+  [
+   "vs/workbench/browser/parts/globalCompositeBar",
+   "antigravity profile",
+   "Profile"
+  ],
+  [
+   "vs/workbench/browser/parts/globalCompositeBar",
+   "noAccounts",
+   "You are not signed in to any accounts"
+  ],
+  [
+   "vs/workbench/browser/parts/titlebar/menubarControl",
+   "mWorkspace",
+   "&&Workspace"
+  ],
+  [
+   "vs/workbench/browser/parts/titlebar/titlebarPart",
+   "quickOpen",
+   "Quick Open"
+  ],
+  [
+   "vs/workbench/browser/workbench.contribution",
+   "auxiliaryActivityBarLocation",
+   "Controls the location of the Secondary Activity Bar relative to the Secondary Side Bar."
+  ],
+  [
+   "vs/workbench/browser/workbench.contribution",
+   "workbench.auxiliaryActivityBar.location.bottom",
+   "Show the Secondary Activity Bar at the bottom of the Secondary Side Bar."
+  ],
+  [
+   "vs/workbench/browser/workbench.contribution",
+   "workbench.auxiliaryActivityBar.location.default",
+   "Show the Secondary Activity Bar on the side of the Secondary Side Bar."
+  ],
+  [
+   "vs/workbench/browser/workbench.contribution",
+   "workbench.auxiliaryActivityBar.location.hide",
+   "Hide the Secondary Activity Bar in the Secondary Side Bar."
+  ],
+  [
+   "vs/workbench/browser/workbench.contribution",
+   "workbench.auxiliaryActivityBar.location.top",
+   "Show the Secondary Activity Bar on top of the Secondary Side Bar."
+  ],
+  [
+   "vs/workbench/contrib/antigravityAgentSidePanel/browser/agentWorkbenchServiceProvider.contribution",
+   "explainAndFixProblem",
+   "{0}: Explain and Fix Problem"
+  ],
+  [
+   "vs/workbench/contrib/antigravityAgentSidePanel/browser/agentWorkbenchServiceProvider.contribution",
+   "sendPromptToAgentPanel",
+   "{0}: Send Prompt to Agent Panel"
+  ],
+  [
+   "vs/workbench/contrib/antigravityCascade/browser/antigravityCascade.contribution",
+   "openAgent",
+   "Toggle Agent"
+  ],
+  [
+   "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+   "IDE",
+   "{0}"
+  ],
+  [
+   "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+   "createGlobalWorkflow",
+   "Create New Global Workflow"
+  ],
+  [
+   "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+   "createGlobalWorkflowDescription",
+   "Create a new global workflow file."
+  ],
+  [
+   "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+   "createRule",
+   "Create New Rule"
+  ],
+  [
+   "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+   "createRuleDescription",
+   "Create a new rule file."
+  ],
+  [
+   "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+   "createWorkflow",
+   "Create New Workflow"
+  ],
+  [
+   "vs/workbench/contrib/antigravityCustomization/browser/antigravityCustomization.contribution",
+   "createWorkflowDescription",
+   "Create a new workflow file in the current workspace."
+  ],
+  [
+   "vs/workbench/contrib/antigravityFeedback/browser/antigravityFeedback.contribution",
+   "AntigravityChangelog",
+   "Changelog"
+  ],
+  [
+   "vs/workbench/contrib/antigravityFeedback/browser/antigravityFeedback.contribution",
+   "AntigravityDiagnostics",
+   "Download Diagnostics"
+  ],
+  [
+   "vs/workbench/contrib/antigravityFeedback/browser/antigravityFeedback.contribution",
+   "openDocs",
+   "Docs"
+  ],
+  [
+   "vs/workbench/contrib/antigravityFeedback/browser/antigravityFeedback.contribution",
+   "reportIssue",
+   "Report Issue"
+  ],
+  [
+   "vs/workbench/contrib/antigravityMcpService/browser/antigravityMcp.contribution",
+   "antigravityConfigurePluginsPage",
+   "{0} Configure MCP Page"
+  ],
+  [
+   "vs/workbench/contrib/antigravityMcpService/browser/antigravityMcp.contribution",
+   "antigravityPluginPage",
+   "{0} Plugin Page"
+  ],
+  [
+   "vs/workbench/contrib/antigravityMcpService/browser/antigravityMcp.contribution",
+   "openConfigurePluginsPage",
+   "{0}: Manage MCP Servers"
+  ],
+  [
+   "vs/workbench/contrib/antigravityMcpService/common/mcpIcon",
+   "mcpIconLabel",
+   "MCP icon used in Antigravity MCP editor pages."
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+   "IDE",
+   "{0}"
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+   "finishOnboarding",
+   "Finish onboarding to start using the IDE."
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+   "resetManagerOnboarding",
+   "Reset Manager Onboarding"
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+   "resetManagerOnboardingDescription",
+   "Reset Manager Onboarding state."
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+   "resetOnboarding",
+   "Reset Onboarding"
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+   "resetOnboardingDescription",
+   "Show the welcome screen again."
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+   "resetPostOnboarding",
+   "Reset Post-Onboarding Setup"
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/antigravityOnboarding.contribution",
+   "resetPostOnboardingDescription",
+   "Reset post-onboarding state."
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/welcome",
+   "antigravityWelcome.getStarted",
+   "Get Started"
+  ],
+  [
+   "vs/workbench/contrib/antigravityOnboarding/browser/welcome",
+   "antigravityWelcome.title",
+   "Welcome to {0}"
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+   "extension.copy.failed",
+   "Failed to install plugin '{0}' from extension '{1}': {2}"
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+   "extension.invalid.name",
+   "Extension '{0}' cannot register plugin with invalid name '{1}'."
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+   "extension.invalid.path",
+   "Extension '{0}' plugin '{1}' path resolves outside the extension."
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+   "extension.missing.path",
+   "Extension '{0}' cannot register plugin '{1}' without path."
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/browser/antigravityPlugins.contribution",
+   "extension.not.directory",
+   "Extension '{0}' plugin '{1}' path is not a directory."
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+   "antigravityPlugins.property.description",
+   "(Optional) Human-readable description of what the plugin does."
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+   "antigravityPlugins.property.name",
+   "Unique identifier for the plugin. Must be unique within this extension. Will be prefixed with extension ID when stored."
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+   "antigravityPlugins.property.path",
+   "Relative path to the plugin folder within the extension."
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+   "antigravityPlugins.schema.description",
+   "Contributes plugins for Antigravity agent. Plugins are copied to ~/.gemini/<ideName>/plugins/ when the extension is installed."
+  ],
+  [
+   "vs/workbench/contrib/antigravityPlugins/common/pluginsConfiguration",
+   "antigravityPlugins.schema.markdownDescription",
+   "Contributes plugins for Antigravity agent. Each plugin folder is copied to `~/.gemini/<ideName>/plugins/<extensionId>.<pluginName>/` when the extension is installed.\\n\\n**Expected plugin folder structure:**\\n\\n```\\nplugins/my-plugin/\\n  skills/             # Agent skills\\n    my-skill/\\n      SKILL.md\\n  mcp_config.json     # MCP server definitions (optional)\\n```\\n\\nWhen the extension is uninstalled, the plugin folder is automatically removed."
+  ],
+  [
+   "vs/workbench/contrib/antigravityRerenderAlerts/browser/antigravityRerenderAlerts.contribution",
+   "toggleRerenderAlerts",
+   "Toggle Rerender Frequency Alerts"
+  ],
+  [
+   "vs/workbench/contrib/antigravitySidePanelFocus/browser/antigravitySidePanelFocus.contribution",
+   "toggleChatFocus",
+   "Open Chat with Agent"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+   "antigravitySettingsError",
+   "Failed to open Antigravity settings: {0}"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+   "openAntigravitySettings",
+   "Open {0} User Settings"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+   "openAntigravitySettingsWithId",
+   "Open {0} Settings Page With Setting ID"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+   "openIssueReporter",
+   "Open Issue Reporter"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravitySettingsPage.contribution",
+   "showBrowserAllowlist",
+   "Show Browser Allowlist"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution",
+   "antigravityTabSettings",
+   "Antigravity Tab Settings"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution",
+   "antigravityTabSettingsText",
+   "Tab Settings"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettings.contribution",
+   "antigravityTabSettingsTooltip",
+   "Open Antigravity Tab Settings"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel",
+   "IDE",
+   "{0}"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel",
+   "openQuickSettingsPanel",
+   "Quick Settings Panel"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/antigravityStatusBarSettingsPanel",
+   "openQuickSettingsPanelDescription",
+   "Open the {0} quick settings panel."
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/tabs/keybindingTab",
+   "noKeybinding",
+   "No shortcut"
+  ],
+  [
+   "vs/workbench/contrib/antigravityStatusBarSettings/browser/tabs/keybindingTab",
+   "reset all",
+   "Reset to default shortcuts"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatActions",
+   "chat.sessionsOrientation",
+   "Sessions Orientation"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatActions",
+   "chat.sessionsOrientation.auto",
+   "Auto"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatActions",
+   "chat.sessionsOrientation.sideBySide",
+   "Side by Side"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatActions",
+   "chat.sessionsOrientation.stacked",
+   "Stacked"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatActions",
+   "chat.toggleChatViewSessions.label",
+   "Show Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatActions",
+   "chat.toggleChatViewTitle.label",
+   "Show Chat Title"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatActions",
+   "chat.toggleChatViewWelcome.label",
+   "Show Welcome"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatAgentRecommendationActions",
+   "chat.installRecommendation",
+   "New {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatCloseNotification",
+   "chat.closeWithActiveResponse",
+   "A chat session is in progress. It will continue running in the background."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatCloseNotification",
+   "chat.openAgentSessions",
+   "Open Agent Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatContinueInAction",
+   "continueIn",
+   "Continue In"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatContinueInAction",
+   "continueInEllipsis",
+   "Continue in..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/actions/chatNewActions",
+   "chat.goBack",
+   "Go Back"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessions.contribution",
+   "agentSessions.view.label",
+   "Agents"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessions.contribution",
+   "filterAgentSessions",
+   "Filter Agent Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "archive",
+   "Archive"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "archiveSession",
+   "Archive chat with pending edits?"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "archiveSessionDescription",
+   "You have pending changes in this chat session."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "chat.openSessionInEditorGroup.label",
+   "Open as Editor"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "chat.openSessionInNewEditorGroup.label",
+   "Open to the Side"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "chat.openSessionInNewWindow.label",
+   "Open in New Window"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "hideAgentSessionsSidebar",
+   "Hide Agent Sessions Sidebar"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "markRead",
+   "Mark as Read"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "markUnread",
+   "Mark as Unread"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "showAgentSessionsSidebar",
+   "Show Agent Sessions Sidebar"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsActions",
+   "unarchive",
+   "Unarchive"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter",
+   "agentSessions.filter.archived",
+   "Archived"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter",
+   "agentSessions.filter.read",
+   "Read"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter",
+   "agentSessions.filter.reset",
+   "Reset"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter",
+   "chatSessionStatus.completed",
+   "Completed"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter",
+   "chatSessionStatus.failed",
+   "Failed"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsFilter",
+   "chatSessionStatus.inProgress",
+   "In Progress"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsViewer",
+   "diffFile",
+   "1 file"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessionsViewer",
+   "diffFiles",
+   "{0} files"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/agentSessions/agentSessions",
+   "agentSessionReadIndicatorForeground",
+   "Foreground color for the read indicator in an agent session."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.agent.thinking.collapsedTools.always",
+   "Tool calls are always collapsed, even without thinking."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.agent.thinking.collapsedTools.off",
+   "Tool calls are shown separately, not collapsed into thinking."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.agent.thinking.collapsedTools.withThinking",
+   "Tool calls are collapsed into thinking sections when thinking is present."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.agent.thinking.generateTitles",
+   "Controls whether to use an LLM to generate summary titles for thinking sections."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.exitAfterDelegation",
+   "Controls whether the chat panel automatically exits after delegating a request to another session."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.restoreLastPanelSession",
+   "Controls whether the last session is restored in panel after restart."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.statusWidget.enabled.description",
+   "Controls which user type should see the status widget in new chat sessions when quota is exceeded."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.statusWidget.sku.anonymous",
+   "Show status widget for anonymous users."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.statusWidget.sku.free",
+   "Show status widget for free tier users."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.suspendThrottling",
+   "Controls whether background throttling is suspended when a chat request is in progress, allowing the chat session to continue even when the window is not in focus."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.viewSessions.enabled",
+   "Show chat agent sessions when chat is empty or to the side when chat view is wide enough."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.viewSessions.orientation",
+   "Controls the orientation of the chat agent sessions view when it is shown alongside the chat."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.viewSessions.orientation.auto",
+   "Automatically determine the orientation based on available space."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.viewSessions.orientation.sideBySide",
+   "Display sessions side by side if space is sufficient."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.viewSessions.orientation.stacked",
+   "Display sessions vertically stacked unless a chat session is visible."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.viewTitle.enabled",
+   "Show the title of the chat above the chat in the chat view."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chat.contribution",
+   "chat.welcome.enabled",
+   "Show welcome banner when chat is empty."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatContentParts/chatSuggestNextWidget",
+   "chat.suggestNext.moreOptions",
+   "More options for {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatContentParts/chatSuggestNextWidget",
+   "continueIn",
+   "Continue in {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatContentParts/chatThinkingContentPart",
+   "chat.thinking.finished",
+   "Finished Thinking"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatContentParts/chatThinkingContentPart",
+   "chat.thinking.finished.withTools",
+   "Finished thinking and invoked {0} tool{1}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatTerminalToolProgressPart",
+   "chat.terminalOutputCommandMissing",
+   "Command information is not available."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatTerminalToolProgressPart",
+   "chat.terminalOutputTerminalMissing",
+   "Terminal is no longer available."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatTerminalToolProgressPart",
+   "chatTerminalOutputTruncated",
+   "Output truncated."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatContentParts/toolInvocationParts/chatTerminalToolProgressPart",
+   "chatTerminalOutputUnavailable",
+   "Command output is no longer available."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatEditing/chatEditingActions",
+   "chatEditing.allChanges.title",
+   "All Session Changes"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatEditing/chatEditingActions",
+   "chatEditing.viewAllSessionChanges",
+   "View All Changes"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatInlineAnchorWidget",
+   "chat.inlineAnchor.ariaLabel.line",
+   "{0} line {1}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatInlineAnchorWidget",
+   "chat.inlineAnchor.ariaLabel.range",
+   "{0} lines {1} to {2}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatInputPart",
+   "chatEditingSession.allChanges",
+   "Worktree Changes"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatInputPart",
+   "chatEditingSession.manyFiles.2",
+   "{0} files ready to merge"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatInputPart",
+   "chatEditingSession.oneFile.2",
+   "1 file ready to merge"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsViewModel",
+   "hidden",
+   "Hidden"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsViewModel",
+   "visible",
+   "Visible"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "collapseAll",
+   "Collapse All"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "groupBy",
+   "Group By"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "groupBy.provider",
+   "Provider"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "groupBy.visibility",
+   "Visibility"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "groupByTooltip",
+   "Group by {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "hidden.ariaLabel",
+   "Hidden Models"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "model.capabilities",
+   "Capabilities: {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "model.contextSize",
+   "Context size: {0} input tokens and {1} output tokens"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "model.hidden",
+   "This model is hidden in the chat model picker"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "model.name",
+   "{0} from {1}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "model.visible",
+   "This model is visible in the chat model picker"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "multiplier.tooltip",
+   "Every chat message counts {0} towards your premium model request quota"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "provider",
+   "Provider"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatManagement/chatModelsWidget",
+   "visible.ariaLabel",
+   "Visible Models"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSessions.contribution",
+   "chat.sessions.description.thinking",
+   "Thinking..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSessions.contribution",
+   "chat.sessions.description.waitingForConfirmation",
+   "Waiting for confirmation: {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSessions.contribution",
+   "interactiveSession.openNewSessionSidebar",
+   "New {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSessions.contribution",
+   "interactiveSession.openSessionWithPrompt",
+   "New {0} with Prompt"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "chat.category",
+   "Chat"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "explain",
+   "Explain"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "fix",
+   "Fix"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "forceSignIn",
+   "Sign in to use AI features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "generateDocs",
+   "Generate Docs"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "generateTests",
+   "Generate Tests"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "hideChatSetup",
+   "Learn How to Hide AI Features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "manageOverages",
+   "Manage GitHub Copilot Overages"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "managePlan",
+   "Upgrade to GitHub Copilot Pro"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "restartExtensionHost.reason.disable",
+   "Disabling AI features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "restartExtensionHost.reason.enable",
+   "Enabling AI features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "retry",
+   "Retry"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "review",
+   "Code Review"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "setupErrorDialog",
+   "Chat setup failed. Would you like to try again?"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "triggerChatSetup",
+   "Use AI Features with Copilot for free..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupContributions",
+   "triggerChatSetupFromAccounts",
+   "Sign in to use AI features..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "enterpriseInstance",
+   "What is your {0} instance?"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "enterpriseInstancePlaceholder",
+   "i.e. \"octocat\" or \"https://octocat.ghe.com\"..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "invalidEnterpriseInstance",
+   "You must enter a valid {0} instance (i.e. \"octocat\" or \"https://octocat.ghe.com\")"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "retry",
+   "Retry"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "setupChatProgress",
+   "Getting chat ready..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "unknownSetupError",
+   "An error occurred while setting up chat. Would you like to try again?"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "unknownSignInError",
+   "Failed to sign in to {0}. Would you like to try again?"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "unknownSignInErrorDetail",
+   "You must be signed in to use AI features."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupController",
+   "willResolveTo",
+   "Will resolve to {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "chatSetupError",
+   "Chat setup failed."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "chatTookLongWarning",
+   "Chat took too long to get ready. Please ensure you are signed in to {0} and that the extension `{1}` is installed and enabled."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "chatTookLongWarningAnonymous",
+   "Chat took too long to get ready. Please ensure that the extension `{0}` is installed and enabled."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "copilotUnavailableWarning",
+   "Failed to get a response. Please try again."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "explain",
+   "Explain"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "fix",
+   "Fix"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "generate",
+   "Generate"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "installingChat",
+   "Getting chat ready..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "modify",
+   "Modify"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "settingUpCopilotNeeded",
+   "You need to set up GitHub Copilot and be signed in to use Chat."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "setupChatSignIn2",
+   "Signing in to {0}..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "setupToolDisplayName",
+   "New Workspace"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "setupToolsDescription",
+   "Scaffold a new workspace in VS Code"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "terminalAgentDescription",
+   "Ask how to do something in the terminal"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "trustNeeded",
+   "You need to trust this workspace to use Chat."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "vscodeAgentDescription",
+   "Ask questions about VS Code"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "waitingChat",
+   "Getting chat ready..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "waitingChat2",
+   "Chat is almost ready..."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupProviders",
+   "workspaceAgentDescription",
+   "Ask about your workspace"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "chatWorkspaceTrust",
+   "AI features are currently only supported in trusted workspaces."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "continueWith",
+   "Continue with {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "enableMore",
+   "Enable more AI features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "settings",
+   "By continuing, you agree to {0}'s [Terms]({1}) and [Privacy Statement]({2}). {3} Copilot may show [public code]({4}) suggestions and use your data to improve the product. You can change these [settings]({5}) anytime."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "settingsAnonymous",
+   "By continuing, you agree to {0}'s [Terms]({1}) and [Privacy Statement]({2})."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "setupAIButton",
+   "Use AI Features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "signIn",
+   "Sign in to use AI Features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "skipForNow",
+   "Skip for now"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatSetup/chatSetupRunner",
+   "startUsing",
+   "Start using AI Features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "activateDescription",
+   "Set up Copilot to use AI features."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "activeDescriptionAnonymous",
+   "By continuing with {0} Copilot, you agree to {1}'s [Terms]({2}) and [Privacy Statement]({3})"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "additionalUsageDisabled",
+   "Additional paid premium requests disabled."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "additionalUsageEnabled",
+   "Additional paid premium requests enabled."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "anonymousTitle",
+   "Copilot Usage"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "cancelSnooze",
+   "Cancel Snooze"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "chatAgentSessionsTitle",
+   "Agent Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "chatsLabel",
+   "Chat messages"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "completions.plus5min",
+   "+5 min"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "completions.remainingTime",
+   "remaining"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "completions.snooze5minutes",
+   "Hide inline suggestions for 5 min"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "completions.snooze5minutesTitle",
+   "Hide suggestions for 5 min"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "completions.snoozeAdditional5minutes",
+   "Snooze additional 5 min"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "completions.snoozeTimeDescription",
+   "Inline suggestions are hidden for the remaining duration"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "completionsLabel",
+   "Inline Suggestions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "currentModel.description",
+   "Currently selected"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "enableAIFeatures",
+   "Use AI Features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "enableAdditionalUsage",
+   "Manage paid premium requests"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "enableCopilotButton",
+   "Enable AI Features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "enableDescription",
+   "Enable Copilot to use AI features."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "enableMoreAIFeatures",
+   "Enable more AI Features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "enableMoreDescription",
+   "Sign in to enable more Copilot AI features."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "gaugeBackground",
+   "Gauge background color."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "gaugeBorder",
+   "Gauge border color."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "gaugeErrorBackground",
+   "Gauge error background color."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "gaugeErrorForeground",
+   "Gauge error foreground color."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "gaugeForeground",
+   "Gauge foreground color."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "gaugeWarningBackground",
+   "Gauge warning background color."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "gaugeWarningForeground",
+   "Gauge warning foreground color."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "inProgressChatSession",
+   "$(loading~spin) {0} in progress"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "inlineSuggestions",
+   "Inline Suggestions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "learnMore",
+   "Learn More"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "limitQuota",
+   "Allowance resets {0}."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "modelLabel",
+   "Model: {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "premiumChatsLabel",
+   "Premium requests"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "quotaDisplay",
+   "{0}%"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "quotaDisplayWithOverage",
+   "+{0} requests"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "quotaLabel",
+   "Manage Chat"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "quotaLimited",
+   "Limited"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "quotaTooltip",
+   "Manage Chat"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "quotaUnlimited",
+   "Included"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "selectModel",
+   "Select Model"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "selectModelFor",
+   "Select a model for {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "settings.codeCompletions.allFiles",
+   "All files"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "settings.codeCompletions.language",
+   "{0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "settings.nextEditSuggestions",
+   "Next edit suggestions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "settings.snooze",
+   "Snooze"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "settingsLabel",
+   "Settings"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "settingsTooltip",
+   "Open Settings"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "signInDescription",
+   "Sign in to use Copilot AI features."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "signInToUseAIFeatures",
+   "Sign in to use AI Features"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "upgradeToCopilotPro",
+   "Upgrade to GitHub Copilot Pro"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "usageTitle",
+   "Copilot Usage"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "viewChatSessionsLabel",
+   "View Agent Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusDashboard",
+   "viewChatSessionsTooltip",
+   "View Agent Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "chatAndCompletionsQuotaExceededStatus",
+   "Quota reached"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "chatQuotaExceededStatus",
+   "Chat quota reached"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "chatSessionInProgressStatus",
+   "1 agent session in progress"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "chatSessionsInProgressStatus",
+   "{0} agent sessions in progress"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "chatStatus",
+   "Copilot Status"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "chatStatusAria",
+   "Copilot status"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "completionsDisabledStatus",
+   "Inline suggestions disabled"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "completionsQuotaExceededStatus",
+   "Inline suggestions quota reached"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "completionsSnoozedStatus",
+   "Inline suggestions snoozed"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "copilotDisabledStatus",
+   "Copilot disabled"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "finishSetup",
+   "Finish Setup"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatus/chatStatusEntry",
+   "notSignedIn",
+   "Signed out"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatusWidget",
+   "chat.anonymousRateLimited.message",
+   "You've reached the limit for chat messages. Try Copilot Pro for free."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatusWidget",
+   "chat.anonymousRateLimited.signIn",
+   "Sign In"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatusWidget",
+   "chat.anonymousRateLimited.signIn.ariaLabel",
+   "{0} {1}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatusWidget",
+   "chat.freeQuotaExceeded.message",
+   "You've reached the limit for chat messages."
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatusWidget",
+   "chat.freeQuotaExceeded.upgrade",
+   "Upgrade"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatStatusWidget",
+   "chat.freeQuotaExceeded.upgrade.ariaLabel",
+   "{0} {1}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatViewPane",
+   "allSessions",
+   "All Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatViewPane",
+   "recentSessions",
+   "Recent Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatViewPane",
+   "showAllSessions",
+   "Show All Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatViewPane",
+   "showRecentSessions",
+   "Show Recent Sessions"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatViewTitleControl",
+   "backgroundSession",
+   "{0} Agent Session"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatViewTitleControl",
+   "chat",
+   "Chat"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/chatViewTitleControl",
+   "chatTitleWithPrefixCustom",
+   "Chat: {0}"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/languageModelToolsService",
+   "copilot.toolSet.execute.description",
+   "Execute code and applications on your machine"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/languageModelToolsService",
+   "copilot.toolSet.read.description",
+   "Read files in your workspace"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/modelPicker/modePickerActionItem",
+   "managedByOrganization",
+   "Managed by your organization"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/modelPicker/modelPickerActionItem",
+   "chat.modelPicker.auto",
+   "Auto"
+  ],
+  [
+   "vs/workbench/contrib/chat/browser/promptSyntax/chatModeActions",
+   "managedByOrganization",
+   "Managed by your organization"
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "agentSessionHasChanges",
+   "True when the current agent session item has changes."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "agentSessionIsActive",
+   "True when the agent session is currently active (not deletable)."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "agentSessionIsArchived",
+   "True when the agent session item is archived."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "agentSessionIsRead",
+   "True when the agent session item is read."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "agentSessionType",
+   "The type of the current agent session item."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "agentSessionsViewerLimited",
+   "If the agent sessions view in the chat view is limited to show recent sessions only."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "agentSessionsViewerOrientation",
+   "Orientation of the agent sessions view in the chat view."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "agentSessionsViewerPosition",
+   "Position of the agent sessions view in the chat view."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "chatAgentModeDisabledByPolicy",
+   "True when agent mode is disabled by organization policy."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "chatIsCombinedSessionViewer",
+   "True when the chat session viewer uses the new combined style."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatContextKeys",
+   "chatSessionIsEmpty",
+   "True when the current chat session has no requests."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/chatEditingService",
+   "chatMultidiff.autoGenerated",
+   "Changes to {0} files"
+  ],
+  [
+   "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptHeaderAutocompletion",
+   "promptHeaderAutocompletion.addHeader",
+   "Add Prompt Header"
+  ],
+  [
+   "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptHovers",
+   "promptHeader.agent.infer",
+   "Whether the agent can be used as a subagent."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptValidator",
+   "promptValidator.handoffShowContinueOnMustBeBoolean",
+   "The 'showContinueOn' property in a handoff must be a boolean."
+  ],
+  [
+   "vs/workbench/contrib/chat/common/promptSyntax/languageProviders/promptValidator",
+   "promptValidator.inferMustBeBoolean",
+   "The 'infer' attribute must be a boolean."
+  ],
+  [
+   "vs/workbench/contrib/codeEditor/browser/emptyTextEditorHint/emptyTextEditorHint",
+   "globalRulesHint",
+   "Write your global rules for Agent here"
+  ],
+  [
+   "vs/workbench/contrib/codeEditor/browser/emptyTextEditorHint/emptyTextEditorHint",
+   "localRulesHint",
+   "[[Click]] to add this file to .gitignore"
+  ],
+  [
+   "vs/workbench/contrib/codeEditor/browser/emptyTextEditorHint/emptyTextEditorHint",
+   "mcpConfigFileHint",
+   "This file should contain a JSON object specifying your MCP config."
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/breakpointsView",
+   "dataBreakpointAddrOrder",
+   "End ({1}) should be greater than Start ({0})"
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "addToChat",
+   "Add to Chat"
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "allVariablesInScope",
+   "All variables in {0}"
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "chatContext.debugSession",
+   "Debug Session..."
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "evaluationError",
+   "Evaluation error"
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "expressionValue",
+   "Expression Value..."
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "noDebugSession",
+   "No active debug session"
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "noResult",
+   "No result"
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "selectDebugData",
+   "Select debug data to attach"
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "typeExpression",
+   "Type an expression to evaluate..."
+  ],
+  [
+   "vs/workbench/contrib/debug/browser/debugChatIntegration",
+   "watchExpressions",
+   "Watch Expressions"
+  ],
+  [
+   "vs/workbench/contrib/extensions/browser/extensionsActions",
+   "Antigravity for Web",
+   "{0} for the Web"
+  ],
+  [
+   "vs/workbench/contrib/extensions/browser/extensionsWorkbenchService",
+   "not compatible",
+   "This extension is not compatible with {0}."
+  ],
+  [
+   "vs/workbench/contrib/inlineChat/browser/inlineChatController",
+   "placeholderWithSelection",
+   "Modify selected code"
+  ],
+  [
+   "vs/workbench/contrib/issue/browser/baseIssueReporterService",
+   "antigravityHandlesIssues",
+   "{0} handles feedback outside of Github."
+  ],
+  [
+   "vs/workbench/contrib/issue/browser/baseIssueReporterService",
+   "antigravityHandlesIssuesDescription",
+   "Thanks you for helping us improve {0}! To open the issue/feedback reporter for {0}, click the button below."
+  ],
+  [
+   "vs/workbench/contrib/jetskiArtifactsCustomEditor/browser/jetskiArtifactsCustomEditor.contribution",
+   "jetskiArtifacts",
+   "{0} Artifacts View"
+  ],
+  [
+   "vs/workbench/contrib/jetskiEasyReload/browser/jetskiEasyReload.contribution",
+   "confirmReloadMessage",
+   "Are you sure you want to reload the window?"
+  ],
+  [
+   "vs/workbench/contrib/jetskiEasyReload/browser/jetskiEasyReload.contribution",
+   "reloadButton",
+   "&&Reload"
+  ],
+  [
+   "vs/workbench/contrib/jetskiEasyReload/browser/jetskiEasyReload.contribution",
+   "reloadWindow",
+   "Reload Window"
+  ],
+  [
+   "vs/workbench/contrib/jetskiReviewChangesCustomEditor/browser/jetskiReviewChangesEditor.contribution",
+   "antigravityReviewChanges",
+   "{0} Review Changes"
+  ],
+  [
+   "vs/workbench/contrib/jetskiTrace/electron-browser/jetskiTrace.contribution",
+   "antigravity.clearAndDisableTracing",
+   "Clear and Disable Workbench Tracing"
+  ],
+  [
+   "vs/workbench/contrib/jetskiTrace/electron-browser/jetskiTrace.contribution",
+   "antigravity.enableTracing",
+   "(Re)Enable Workbench Tracing"
+  ],
+  [
+   "vs/workbench/contrib/logs/electron-browser/logs.contribution",
+   "IDE",
+   "{0}"
+  ],
+  [
+   "vs/workbench/contrib/logs/electron-browser/logs.contribution",
+   "downloadDiagnostics",
+   "Download {0} Diagnostics"
+  ],
+  [
+   "vs/workbench/contrib/logs/electron-browser/logs.contribution",
+   "getDiagnostics",
+   "Get {0} Diagnostics"
+  ],
+  [
+   "vs/workbench/contrib/logs/electron-browser/logs.contribution",
+   "openAntigravityExtensionLogsFolder",
+   "Open {0} Extension Logs Folder"
+  ],
+  [
+   "vs/workbench/contrib/mcp/common/mcpConfiguration",
+   "mcp.discovery.source.antigravity",
+   "Antigravity"
+  ],
+  [
+   "vs/workbench/contrib/mcp/common/mcpConfiguration",
+   "mcp.discovery.source.antigravity.config",
+   "Antigravity configurations (`~/.codeium/antigravity/mcp_config.json`)"
+  ],
+  [
+   "vs/workbench/contrib/preferences/browser/preferences.contribution",
+   "antigravitySettings",
+   "Antigravity Settings"
+  ],
+  [
+   "vs/workbench/contrib/preferences/browser/preferences.contribution",
+   "antigravitySettingsDescription",
+   "Open Antigravity settings panel"
+  ],
+  [
+   "vs/workbench/contrib/preferences/browser/preferences.contribution",
+   "editorSettings",
+   "Editor Settings"
+  ],
+  [
+   "vs/workbench/contrib/preferences/browser/preferences.contribution",
+   "editorSettingsDescription",
+   "General editor, workbench, and feature preferences"
+  ],
+  [
+   "vs/workbench/contrib/preferences/browser/preferences.contribution",
+   "selectSettings",
+   "Select Settings to Open"
+  ],
+  [
+   "vs/workbench/contrib/preferences/browser/preferencesWidgets",
+   "antigravitySettings",
+   "{0} Settings"
+  ],
+  [
+   "vs/workbench/contrib/remote/browser/remoteIndicator",
+   "cloudtop.startActions",
+   "Cloudtop"
+  ],
+  [
+   "vs/workbench/contrib/terminal/browser/terminalActions",
+   "workbench.action.terminal.maybeCopySelection",
+   "Copy Selection (No Warning)"
+  ],
+  [
+   "vs/workbench/contrib/terminal/common/terminalContextKey",
+   "terminalCascadeTerminalFocusContextKey",
+   "Whether a terminal in the Agent panel is focused."
+  ],
+  [
+   "vs/workbench/contrib/terminalContrib/chat/browser/terminalChatActions",
+   "chat.focusMostRecentTerminal",
+   "Chat: Focus Most Recent Terminal"
+  ],
+  [
+   "vs/workbench/contrib/terminalContrib/chat/browser/terminalChatActions",
+   "chat.focusMostRecentTerminalOutput",
+   "Chat: Focus Most Recent Terminal Output"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted",
+   "antigravityOnboarding",
+   "Onboarding"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted",
+   "antigravityStart",
+   "Shortcuts"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted",
+   "showMore",
+   "More..."
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/browser/gettingStarted",
+   "showMoreAntigravityShortcuts",
+   "Show More..."
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.SignInToAntigravity.description",
+   "Sign in to {0}"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.acceptCompletion.description",
+   "Tab to accept an Autocomplete"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.acceptCompletion.title",
+   "Accept an Autocomplete"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.finishIDESetup.description",
+   "Finish IDE Setup"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.finishIDESetup.title",
+   "Finish IDE Setup"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.openAntigravityCommand.description",
+   "Trigger Command"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.openAntigravityCommand.title",
+   "Trigger Command"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.openChatView.description",
+   "Code with Agent"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.openChatView.title",
+   "Code with Agent"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.openDocumentation.description",
+   "Open Documentation"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.openDocumentation.title",
+   "Open Documentation"
+  ],
+  [
+   "vs/workbench/contrib/welcomeGettingStarted/common/gettingStartedContent",
+   "antigravityStart.signInToAntigravity.title",
+   "Sign in to {0}"
+  ],
+  [
+   "vs/workbench/contrib/workspace/browser/workspace.contribution",
+   "useStrictModeRecommendation",
+   "If you'd like to explore an untrusted workspace with the agent, we recommend enabling strict mode via the settings window. See the [strict mode docs](https://antigravity.google/docs/strict-mode) for details."
+  ],
+  [
+   "vs/workbench/electron-browser/actions/developerActions",
+   "showContentTracing",
+   "Show Content Tracing"
+  ],
+  [
+   "vs/workbench/electron-browser/actions/windowActions",
+   "closeOtherWindows",
+   "Close Other Windows"
+  ],
+  [
+   "vs/workbench/electron-browser/desktop.contribution",
+   "migrateIdeConversations",
+   "Migrate Old Conversations"
+  ],
+  [
+   "vs/workbench/electron-browser/desktop.contribution",
+   "migrateIdeSettings",
+   "Migrate Old Settings"
+  ],
+  [
+   "vs/workbench/services/actions/common/menusExtensionPoint",
+   "menus.chatEditingSessionChangesToolbar",
+   "The Chat Editing widget toolbar menu for session changes."
+  ],
+  [
+   "vs/workbench/services/actions/common/menusExtensionPoint",
+   "menus.multiDiffEditorContent",
+   "A prominent button overlaying the multi diff editor"
+  ],
+  [
+   "vs/workbench/services/extensionManagement/common/extensionManagementService",
+   "Antigravity for Web",
+   "{0} for the Web"
+  ],
+  [
+   "vs/workbench/services/userDataProfile/common/userDataProfileIcons",
+   "settingsViewDropdownIcon",
+   "Settings dropdown icon."
+  ]
+ ],
+ "agent": [
+  "(Dev-only) Select a mixin to use in the agent. This will tailor agent for different task types by changing things like the system prompt, tools available, etc.",
+  "(Specific to this client's truncation and pagination)",
+  "(optional) Uri of the folder or workspace file to open. If not provided, a native dialog will ask the user for the folder",
+  ".NET Core",
+  "1 minute",
+  "1. Report Issue",
+  "10 minutes",
+  "15 minutes",
+  "2. Resetting Agent",
+  "30 minutes",
+  "5 minutes",
+  "60 minutes",
+  "A detailed description of the task for the agent to perform",
+  "A one-sentence description of what the command does. This will be shown to the user before the command is run.",
+  "A one-sentence description of what the command does. This will be shown to the user in the confirmation dialog.",
+  "A permanent Chief of Staff conversation in the sidebar that manages your other conversations: delegate tasks, check status, and read results from one place.",
+  "A short (3-5 word) description of the task",
+  "ABFS Dogfood chat",
+  "ABFS branch name",
+  "ABFS mount directory",
+  "ABFS workspace name",
+  "AI may make mistakes. Double-check all generated code.",
+  "Absolute paths to the test files to run. If not provided, all test files will be run.",
+  "Absolute uri to pbtxt config",
+  "Accept hunk",
+  "Add Context to Agent",
+  "Additional Options",
+  "Adds a comment",
+  "After reporting the issue, reload your window to resume Agent use.",
+  "Agent Conversation",
+  "Agent Decides",
+  "Agent browser tools enabled",
+  "Agent onboarding state",
+  "Always auto-execute commands unless they are in your deny list. This also allows Agent to auto-execute Browser controls.",
+  "Amend and Upload",
+  "Amend and Upload Failed",
+  "An array of locations.",
+  "An array of test names to run. Depending on the context, test names defined in code may be strings or the names of functions or classes containing the test cases. If not provided, all tests in the files will be run.",
+  "An unknown error occurred",
+  "Android (main)",
+  "Artifacts are files the agent creates during a conversation to help perform longer running tasks and allow the user to provide high-level feedback. Click to open in editor.",
+  "Assist the agent to complete tasks",
+  "Auto Execution",
+  "Back to Parent Agent",
+  "Bang",
+  "Best of N",
+  "BigInt",
+  "Binary",
+  "Blocked on Your Input",
+  "BoN",
+  "BracketPairColorization",
+  "Browser JS execution policy",
+  "Browser allowlisted URLs",
+  "Buganizer",
+  "CLI Credentials",
+  "Cached setting value",
+  "Chat Model Metadata",
+  "Chief of Staff is listening — open the Chief of Staff conversation",
+  "Chromium",
+  "Cider",
+  "Citc workspace name",
+  "Clear NUX State",
+  "Cleared Count",
+  "Close Agent View",
+  "Close skills panel",
+  "Cog workspace creation is not available in this environment.",
+  "Collaborate with the agent to complete tasks",
+  "Combined Auth State and Context",
+  "Communication link",
+  "Concise action-oriented todo label (3-7 words). Displayed in UI.",
+  "Condition when the debug visualizer is applicable",
+  "Configure Worktree Branches",
+  "Confirm dismiss?",
+  "Connect to an existing conversation",
+  "Connected apps",
+  "Controls if and when the hover should take focus upon being triggered by this action.",
+  "Controls if deletions in base or one of the inputs should be indicated by a vertical bar.",
+  "Conversation 1",
+  "Conversation 2",
+  "Conversation 3",
+  "Conversational",
+  "Copy the trajectory ID",
+  "Core AI Systems is hiring!",
+  "Count",
+  "CpuProfileAnalysisWorker",
+  "Create Commit",
+  "Custom URI",
+  "Customization",
+  "Customizations & Skills",
+  "Customizations source",
+  "Custom…",
+  "Data to use to prefill the issue reporter with.",
+  "Database storage",
+  "Debug Sidebar",
+  "Debug bundle uploaded!",
+  "Decision-making step",
+  "Decoration for Jetski inline supercomplete. Red background with text strikethrough.",
+  "Delays for all signals besides error and warning at position",
+  "Description of the plugin",
+  "Detailed context, requirements, or implementation notes. Include file paths, specific methods, or acceptance criteria.",
+  "Dev",
+  "Developer Menu",
+  "Did you make sure to report this error in chat?",
+  "Direct access storage",
+  "Discard changes (revert file to last committed state)",
+  "Disk storage",
+  "Dismiss IWA installation banner",
+  "Divided process shape",
+  "Download Jetski IWA (jetski-shell.swbn)",
+  "Edit your SSH configuration",
+  "Editor-Specific Settings",
+  "Enable Tab Sounds (Beta)",
+  "Enable experimental multi diff editor.",
+  "Enable navigation suggestions that predict your next edit",
+  "Enable tab in gitignored files",
+  "Encountered an error",
+  "End voice",
+  "English",
+  "Enter Agent ID",
+  "Enter avatar URL (optional)",
+  "Enter bot name (optional)",
+  "Enter workspace name (e.g., my-cog-feature)",
+  "Enterprise FetchAdminControlsResponse proto (overrides user settings)",
+  "Events",
+  "Execute JavaScript Policy",
+  "Execute the Contents of the Input Box",
+  "Extension Is Loading",
+  "Extraction process",
+  "File Tree Component is not loaded.",
+  "Filter log lines...",
+  "Filter topics...",
+  "Find all your Jetski conversations here.",
+  "Find and Replace",
+  "Find in page...",
+  "Finder",
+  "First page",
+  "Flags come from Mendel experiments and from the host app. Overrides are local to this browser and change how every feature gated on the flag resolves. Some features are only read at startup — reload the window if a change does not take effect.",
+  "Flash",
+  "Flash Lite",
+  "Focus Options",
+  "Fold Unchanged",
+  "Fold the content in the editor",
+  "Fork or join in process flow",
+  "Fuzzy search",
+  "GCP Project ID for enterprise features.",
+  "Gemini Coder",
+  "Gemini Enterprise",
+  "Generic Secret",
+  "Get Editor Layout",
+  "Get Logs",
+  "GhostTextReplacement",
+  "Git-on-Borg repository used when creating a new Cog workspace from your initial prompt (e.g., chromium/src or android/platform/superproject).",
+  "GitHub",
+  "GitHub Token",
+  "Give each Best of N fork a full clone of your workspace, including its local commit history. Choosing a winner then gives your workspace that fork's state, so the commits it made are kept. Forks take longer to create than the default CitC clone. See go/jetski-best-of-n.",
+  "Go to End",
+  "Go to locations from a position in a file",
+  "GoB Repository",
+  "Google",
+  "Google API Key",
+  "Google Chrome",
+  "Google Minimal",
+  "Google3",
+  "Google3 chats will be regrouped into their workspaces in the sidebar.",
+  "Google3 projects are being deprecated. Select a CitC workspace instead.",
+  "Google3 projects are deprecated",
+  "Harness per Response",
+  "Human readable message that shows when locations is empty.",
+  "Human readable title for the diff editor",
+  "I did",
+  "IDE (editor)",
+  "If you continue to experience issues, please check go/jetski-troubleshooting.",
+  "Ignore warning and attempt to send messages anyway regardless of network connection status. As a result, messages may get dropped.",
+  "Images",
+  "Importing project from AI Studio...",
+  "InlayHint",
+  "Install → Signed Bundle → Install",
+  "Interactive Editor",
+  "Interactive resource Uri",
+  "Internal storage",
+  "JavaScript Result",
+  "Junction point",
+  "LS Output Debug View",
+  "Language Server Client Infos",
+  "Language Server Client Machine Infos",
+  "Language Server Crashed",
+  "LanguageDetectionWorker",
+  "Last page",
+  "Left-hand side resource of the diff editor",
+  "Limit the number of macro expansions to the specified number, to prevent e.g. infinite macro loops. If set to Infinity, the macro expander will try to fully expand as in LaTeX.",
+  "Lined document",
+  "Lined process shape",
+  "Linux",
+  "List of resources to open in the changes editor",
+  "Loading MCP servers",
+  "Loading Notebook View...",
+  "Loading custom agents...",
+  "Loading skills...",
+  "Loading…",
+  "Location",
+  "Loop limit step",
+  "MCP Store",
+  "MSBuild",
+  "MacOS",
+  "Manual file operation",
+  "Manual input step",
+  "Manually Set Agent ID",
+  "Markdown-ish syntax for generating flowcharts, mindmaps, sequence diagrams, class diagrams, gantt charts, git graphs and more.",
+  "Max Tokens Until Compaction",
+  "Max tokens until compaction info",
+  "Message history",
+  "Message to show in the confirmation dialog",
+  "Microsoft Entra ID",
+  "Minimal Google mixin with stripped-down system prompt and tools.",
+  "Mixins",
+  "Model URL info",
+  "Model selector loading",
+  "Monaco atlas info uniform buffer",
+  "Monaco atlas sampler",
+  "Monaco atlas texture",
+  "Monaco bind group",
+  "Monaco canvas texture view",
+  "Monaco command encoder",
+  "Monaco full file cell buffer",
+  "Monaco glyph storage buffer",
+  "Monaco rectangle renderer bind group",
+  "Monaco rectangle renderer command encoder",
+  "Monaco rectangle renderer render pass",
+  "Monaco rectangle renderer render pipeline",
+  "Monaco rectangle renderer scroll offset buffer",
+  "Monaco rectangle renderer shader module",
+  "Monaco rectangle renderer shape buffer",
+  "Monaco rectangle renderer uniform buffer",
+  "Monaco rectangle renderer vertex buffer",
+  "Monaco render pass",
+  "Monaco render pipeline",
+  "Monaco scroll offset buffer",
+  "Monaco shader module",
+  "Monaco uniform buffer",
+  "Monaco vertex buffer",
+  "More info",
+  "Move cursor to a logical position in the view",
+  "Multi Cursor Edit",
+  "Multiple documents",
+  "Multiple processes",
+  "My Task",
+  "NaN",
+  "Name of the debug visualizer",
+  "Need help? Reach out in the",
+  "Never auto-execute commands unless they are in your allow list.",
+  "New CL Uploaded",
+  "New CLs Uploaded",
+  "New Fig Share",
+  "New Fig Share?",
+  "New conversations in CitC will be grouped by distinct workspace.",
+  "Next (→)",
+  "No Custom Agents or Plugins",
+  "No OAuth token (user not logged in)",
+  "No chat model metadata available for this generator",
+  "No chat model metadata available in latest generator metadata",
+  "No generator metadata available",
+  "No internet connection",
+  "No message prompts available",
+  "No model specified for Battle Mode, falling back to use current selected model",
+  "Non-google3 python agent scripts are a work in progress. Eventually you can expect to use the SDK pip package in a main.py to run your agent. Please reach out if you have a specific need to run your agent script outside of Cloudtop & Google3.",
+  "Notebook controller Id",
+  "Notebook editor title",
+  "NotebookEditorWorker",
+  "OAuth token information",
+  "Odd shape",
+  "On this computer",
+  "Once you are authenticated, reload your window.",
+  "One live model talks and hands real lookups to Jetski.",
+  "One-time x20 setup",
+  "Open Agent",
+  "Open Command",
+  "Open Command Center Default",
+  "Open Jetski Corp",
+  "Open Trajectory Dashboard",
+  "Open a folder or workspace in the current window or new window depending on the newWindow argument. Note that opening in the same window will shutdown the current extension host process and start a new one on the given folder/workspace unless the newWindow parameter is set to true.",
+  "Open a new In-Editor Find Widget.",
+  "Open in Jetski IWA",
+  "Open in Preview",
+  "Open preview in embedded pane",
+  "Open the issue reporter and optionally prefill part of the form.",
+  "Opens a list of resources in the changes editor to compare their contents.",
+  "Opens an new window depending on the newWindow argument.",
+  "Opens in the in-app preview pane. Some sites don't support iframe embedding and may not load.",
+  "Opens the provided resource in the editor.",
+  "Opens the provided resources in the diff editor to compare their contents.",
+  "Optional description",
+  "Optional name of a specific agent to invoke. If not provided, uses the current agent.",
+  "OutputLinkDetectionWorker",
+  "Pairs (arm order may be shuffled)",
+  "Paper tape",
+  "Paste as",
+  "Paste or type ID here",
+  "Peek locations from a position in a file",
+  "Pick a suggestion below to get started, or ask me anything.",
+  "Planning",
+  "Post-onboarding completed steps",
+  "Preparation or condition step",
+  "Previous (←)",
+  "Priority action",
+  "Pro",
+  "Project 4K",
+  "Promise",
+  "Prompt to execute on schedule...",
+  "Python Coming Soon",
+  "Python Script",
+  "Quick access",
+  "Raw theme data for copying to tests",
+  "Reconnecting to remote authority.",
+  "Refresh Custom Agent Configs",
+  "Refresh Rules",
+  "Refresh Skills",
+  "Refresh custom agents",
+  "Refresh customizations",
+  "Refresh rules",
+  "Refresh skills",
+  "Refresh your credentials to gain access to Google services.",
+  "Registers a new title variable",
+  "Reject hunk",
+  "Reload IDE",
+  "Reload your window",
+  "Removes an entry with the given path from the recently opened list.",
+  "Removing remote connection state",
+  "Render display math flush left.",
+  "Render display math in leqno style (left-justified tags).",
+  "Represents a card",
+  "Represents a collate operation",
+  "Represents a delay",
+  "Represents a display",
+  "Represents a document",
+  "Represents a manual task",
+  "Represents a stop point",
+  "Represents an event",
+  "Represents input or output",
+  "Represents output or input",
+  "Response",
+  "Result Diff",
+  "Reveal the given line at the given logical position",
+  "Right-hand side resource of the diff editor",
+  "Rules help guide the behavior of Agent.",
+  "Runs in the cloud",
+  "Runs on",
+  "Sample GDoc",
+  "Saves to your global ~/.gemini/antigravity/agents/ directory. This script will be available across all your workspaces.",
+  "Scanning skills config file...",
+  "Scroll editor in the given direction",
+  "Search GoB repositories...",
+  "Search MCP servers",
+  "Search all convos...",
+  "Search all skills on Agent Market…",
+  "Search and discover customizations to extend your Agent's capabilities.",
+  "Search skills…",
+  "Searching Agent Market...",
+  "Searching...",
+  "Searching…",
+  "Secure mode enabled state (user toggle)",
+  "See Terms",
+  "Select from known",
+  "Select to End",
+  "Send Terminal to Chat",
+  "Sent!",
+  "Server errored internally",
+  "Server failed to start",
+  "Server returned an invalid API key or name",
+  "Set",
+  "Setup",
+  "Sherlog Links",
+  "Show Conversation Picker",
+  "Show Options",
+  "Show more results on Agent Market",
+  "Show temporary and forked workspaces",
+  "Sidebar Updates",
+  "Simulate running as a different binary (Hub or the IDE/editor).",
+  "Skills and Customizations",
+  "Skills are instructions that extend what Agent can do.",
+  "Slack Token",
+  "Small starting point",
+  "Standard conversational mode.",
+  "Standard process shape",
+  "Start Screen Recording",
+  "Start in a new Fig share (go/fig-shares)",
+  "Start voice",
+  "Starting point",
+  "Stop Bisect",
+  "Stop point",
+  "Stored data",
+  "Submenu",
+  "Subprocess",
+  "Suggested name of the server, alphanumeric and hyphen only",
+  "Summary",
+  "Sync and Upload",
+  "Sync and Upload Failed",
+  "Tab",
+  "Tagged document",
+  "Tagged process",
+  "Talker + Narrator (relay)",
+  "Task definition file",
+  "Terminal Disabled on Non-Corp Domains",
+  "Terminal point",
+  "Text block",
+  "TextMateWorker",
+  "Thank you! ❤️",
+  "The ID of the terminal to check.",
+  "The arguments to pass to the command.",
+  "The category of extensions to search for",
+  "The cell index",
+  "The cell range",
+  "The cell range options",
+  "The command to confirm with the user.",
+  "The command to run in the terminal.",
+  "The context key to use for the value of the variable",
+  "The document uri",
+  "The editor view type or language ID if known",
+  "The extension id to preselect.",
+  "The group to which the task belongs.",
+  "The ids of the extensions to search for",
+  "The kernel info",
+  "The keywords to search for",
+  "The label of the task.",
+  "The language for the cell",
+  "The language server has unexpectedly crashed.",
+  "The language server will automatically restart. Please report this issue.",
+  "The name of the variable to register",
+  "The number of lines vertically from the anchor in the buffer to start matching against",
+  "The number of rows to match against, this should be as small as possible for performance reasons",
+  "The orientation of the root group in the layout. 0 for horizontal, 1 for vertical.",
+  "The position at which to start",
+  "The shell command to run for the task. Use this to specify commands for building or running the application.",
+  "The steps below may help you reconnect. If the issue persists, please gather logs and contact support.",
+  "The target cell language",
+  "The task ID for which to get the output.",
+  "The task ID to run.",
+  "The text document in which to start",
+  "The type of the task. The only supported value is 'shell'.",
+  "The workspace folder path containing the task",
+  "This Object indicates the Parser is during Recording Phase",
+  "This conversation grew too large, so the history before this point may be missing or incomplete.",
+  "This may be an authentication issue, in which case the suggestions below may help. If the issue persists, please gather logs and contact support.",
+  "This may be an authentication issue. To reconnect, you can try the suggestions below. If the issue persists, please gather logs and contact support.",
+  "This page is taking longer than expected to load, or it may be blocking embedded views (via X-Frame-Options or CSP). We'll keep waiting, or you can open it directly in a new tab.",
+  "This plugin has been built by a verified reference publisher.",
+  "This plugin has been built by the official publisher.",
+  "Title for the confirmation dialog",
+  "To provide feedback",
+  "Toggle Debug Mode",
+  "Toggle Debug Sidebar",
+  "Toggle Dev View",
+  "Toggle Ephemeral Messages",
+  "Toggle Status Bar",
+  "Tool Calls",
+  "Track Background Conversation Created",
+  "Trajectory ID",
+  "Trigger Type",
+  "Trigger a code action",
+  "Trust the agent to do tasks end-to-end",
+  "Turbo",
+  "Turn on strict / LaTeX faithfulness mode, which throws an error if the input uses features that are not supported by LaTeX.",
+  "Type any voice server address.",
+  "Type of confirmation to show - basic for simple confirmation, terminal for terminal command confirmation",
+  "UI Actions",
+  "UI view does not exist.",
+  "URI or URI string to remove from recently opened.",
+  "Uncommitted changes in working directory",
+  "Unfold the content in the editor",
+  "Unique identifier for the todo. Use sequential numbers starting from 1.",
+  "Upload Chain",
+  "Upload Chain Failed",
+  "User message",
+  "User status information",
+  "Uses Cider mixin.",
+  "Uses Google conversational mixin.",
+  "Uses custom mixin.",
+  "Using this option will attempt to revert all changes in this turn and redo the turn using N parallel trajectories. This will discard any changes made in this turn in order to redo it.",
+  "VSCode static command line definition file",
+  "Validating setup script…",
+  "View documentation",
+  "Visible only",
+  "Voice on",
+  "WIF Config",
+  "We'll tailor the experience to you.",
+  "Welcome to Cider with Jetski",
+  "Welcome to your Chief of Staff",
+  "What best describes you?",
+  "When enabled, 'Explain and Fix' actions will continue in the current conversation instead of starting a new one.",
+  "When enabled, the values below replace the auto-detected OS, host, binary, and user type used for feature gating.",
+  "Where the search should begin in the buffer",
+  "Whether the cell should be revealed into view automatically",
+  "Whether the command would start a background process. This provides context for the confirmation.",
+  "Whether the task runs in the background without blocking the UI or other tasks. Set to true for long-running processes like watch tasks or servers that should continue executing without requiring user attention. When false, the task will block the terminal until completion.",
+  "Whether to use AI credits for model requests",
+  "Window X position",
+  "Window Y position",
+  "Window height",
+  "Window width",
+  "Workspace_1",
+  "Workspace_2",
+  "Workspace_3",
+  "X-Frame-Options",
+  "You are accessing Jetski terminal on a non-corp domain, which may trigger a Chrome Password Alert. To use the terminal, visit the Jetski Corp domain instead.",
+  "You can now switch seamlessly between Jetski Web and Cider using the icons above.",
+  "You don't have any custom agents or plugins configured. Create agent scripts in the agents/ directory or add plugins to the plugins/ directory inside your Gemini configuration folder.",
+  "Your administrator has disabled MCP servers.",
+  "[Dev] GCP Project ID",
+  "a2a (ttv2)",
+  "by Google",
+  "char-delete diff-range-empty",
+  "char-insert diff-range-empty",
+  "chat group",
+  "cumulative total for the conversation up to this point",
+  "e.g., chromium/src",
+  "e.g., refs/heads/main or main",
+  "edit your SSH config",
+  "global (default)",
+  "initial result",
+  "main (or e.g., sc-dev, sc-release)",
+  "migrated in settings",
+  "necessary rights",
+  "official documentation",
+  "on your cloudtop server",
+  "onboarding guide",
+  "quick pick",
+  "reload the window",
+  "repl Editor",
+  "run_command or view_file",
+  "text search range for notebook search scope",
+  "to exit",
+  "unchanged lines",
+  "vote on feature requests",
+  "write: Replace entire todo list with new content. read: Retrieve current todo list. ALWAYS provide complete list when writing - partial updates not supported.",
+  "זמן ISO",
+  "טווח IPv4",
+  "טווח IPv6",
+  "כתובת IPv4",
+  "כתובת IPv6",
+  "מחרוזת JSON",
+  "מפה (Map)",
+  "משך זמן ISO",
+  "סימבול (Symbol)",
+  "קבוצה (Set)",
+  "תאריך ISO",
+  "תאריך וזמן ISO",
+  "• Aggregate cost across all subagents",
+  "• Includes nested subagent costs",
+  "↓ Scroll to bottom",
+  "⚙️ Open Settings"
+ ],
+ "extensions": {
+  "google.google-antigravity": {
+   "dir": "agy",
+   "strings": {
+    "customEditors.0.displayName": "Antigravity Artifact Viewer",
+    "customEditors.1.displayName": "Antigravity Settings Viewer",
+    "views.antigravity-sidebar.0.name": "Antigravity",
+    "viewsContainers.activitybar.0.title": "Antigravity",
+    "commands.0.title": "Show Third Party Notices",
+    "commands.0.category": "Antigravity",
+    "commands.1.title": "Open Changelog",
+    "commands.1.category": "Antigravity",
+    "commands.2.title": "Reset Conversation State",
+    "commands.2.category": "Antigravity",
+    "commands.3.title": "Add Selection to Chat",
+    "commands.3.category": "Antigravity",
+    "commands.4.title": "Add to Antigravity Chat",
+    "commands.4.category": "Antigravity",
+    "commands.5.title": "Add Terminal Selection or Output to Chat",
+    "commands.5.category": "Antigravity",
+    "commands.6.title": "Add Terminal Selection or Output to Chat",
+    "commands.6.category": "Antigravity",
+    "commands.7.title": "New Conversation",
+    "commands.7.category": "Antigravity",
+    "commands.8.title": "Toggle Chat Focus",
+    "commands.8.category": "Antigravity",
+    "commands.9.title": "Focus Panel",
+    "commands.9.category": "Antigravity",
+    "commands.10.title": "Accept Changes in All Files",
+    "commands.10.category": "Antigravity",
+    "commands.11.title": "Reject Changes in All Files",
+    "commands.11.category": "Antigravity",
+    "commands.12.title": "Accept Changes in Current File",
+    "commands.12.category": "Antigravity",
+    "commands.13.title": "Reject Changes in Current File",
+    "commands.13.category": "Antigravity",
+    "commands.14.title": "Accept Focused Change",
+    "commands.14.category": "Antigravity",
+    "commands.15.title": "Reject Focused Change",
+    "commands.15.category": "Antigravity",
+    "commands.16.title": "Accept Changes in Current File",
+    "commands.16.category": "Antigravity",
+    "commands.17.title": "Reject Changes in Current File",
+    "commands.17.category": "Antigravity",
+    "commands.18.title": "Toggle Inline Diff",
+    "commands.18.category": "Antigravity",
+    "commands.19.title": "Open Settings",
+    "commands.19.category": "Antigravity",
+    "commands.20.title": "Sign In",
+    "commands.20.category": "Antigravity",
+    "commands.21.title": "Sign Out",
+    "commands.21.category": "Antigravity",
+    "commands.22.title": "Show Menu",
+    "commands.22.category": "Antigravity",
+    "commands.23.title": "Manage Data Sharing & Telemetry",
+    "commands.23.category": "Antigravity",
+    "commands.24.title": "Provide Feedback",
+    "commands.24.category": "Antigravity",
+    "commands.25.title": "Add Comment to Chat",
+    "commands.25.category": "Antigravity",
+    "commands.26.title": "Edit Comment",
+    "commands.26.category": "Antigravity",
+    "commands.27.title": "Delete Comment",
+    "commands.27.category": "Antigravity",
+    "commands.28.title": "Save Comment",
+    "commands.28.category": "Antigravity",
+    "commands.29.title": "Cancel Edit",
+    "commands.29.category": "Antigravity",
+    "commands.30.title": "Comment for Antigravity",
+    "commands.30.category": "Antigravity",
+    "commands.31.title": "Find in Conversation",
+    "commands.31.category": "Antigravity",
+    "commands.32.title": "Undo Inline Diff Change",
+    "commands.32.category": "Antigravity",
+    "commands.33.title": "Redo Inline Diff Change",
+    "commands.33.category": "Antigravity",
+    "commands.34.title": "Cancel / Stop Generation",
+    "commands.34.category": "Antigravity",
+    "commands.35.title": "Search / Pick Conversation",
+    "commands.35.category": "Antigravity",
+    "commands.36.title": "Toggle Model Selector",
+    "commands.36.category": "Antigravity",
+    "commands.37.title": "Select Previous Conversation",
+    "commands.37.category": "Antigravity",
+    "commands.38.title": "Select Next Conversation",
+    "commands.38.category": "Antigravity",
+    "commands.39.title": "Accept Completion",
+    "commands.39.category": "Antigravity",
+    "commands.40.title": "Escape Completion",
+    "commands.40.category": "Antigravity",
+    "commands.41.title": "Generate Commit Message",
+    "commands.41.category": "Antigravity",
+    "submenus.0.label": "Antigravity",
+    "submenus.1.label": "More Actions...",
+    "configuration.title": "Antigravity",
+    "configuration.properties.antigravity.keybindingScheme.enumDescriptions.0": "Use VS Code friendly shortcuts (Cmd+L / Ctrl+L for chat, Cmd+Shift+L for new conversation, Cmd+Shift+A for search) to avoid colliding with built-in IDE shortcuts.",
+    "configuration.properties.antigravity.keybindingScheme.enumDescriptions.1": "Use standalone Antigravity chords (Ctrl+I / Cmd+I Focus Input or Add Selection, Ctrl+Shift+O / Cmd+Shift+O New Conversation, Ctrl+K / Cmd+K Conversation Picker in chat, Ctrl+, / Cmd+, Antigravity Settings, Ctrl+[/] / Cmd+[/] History Navigation). Replaces Go to Symbol in Editor (Ctrl+Shift+O / Cmd+Shift+O) and Trigger Suggest (Ctrl+I / Cmd+I), and rebinds VS Code Settings to Ctrl+Alt+, / Cmd+Option+,.",
+    "configuration.properties.antigravity.keybindingScheme.description": "Keybinding scheme for Antigravity shortcuts in VS Code.",
+    "configuration.properties.antigravity.serverPort.description": "Port for the Antigravity background server (`agy --hub`). Leave at 0 (recommended) to allocate an ephemeral port automatically. Each VS Code window spawns its own `agy` server, so prefer setting a fixed port in Workspace Settings rather than User Settings; if the configured port is already in use by another window or process, Antigravity automatically falls back to an available ephemeral port.",
+    "configuration.properties.antigravity.serverStartupTimeoutMs.description": "Timeout in milliseconds to wait for the Antigravity backend language server to start up and pass health checks.",
+    "configuration.properties.antigravity.heartbeatIntervalMs.description": "Interval in milliseconds between post-startup /healthz liveness probes (minimum 1000; 4x slower when the Antigravity view is hidden or unfocused). After 3 consecutive missed probes the backend is restarted automatically. Set to 0 to disable heartbeat probing.",
+    "configuration.properties.antigravity.enableTelemetry.markdownDeprecationMessage": "Telemetry is now controlled by the **Enable Telemetry** switch in Antigravity Settings → Account ([open](command:antigravity.openTelemetrySettings)). This setting no longer has any effect beyond keeping extension usage metrics off if set to `false`.",
+    "configuration.properties.antigravity.enableInlineDiff.description": "Enable inline diff decorations and CodeLenses. When disabled, falls back to opening changes in a side-by-side diff tab.",
+    "configuration.properties.antigravity.autoAcceptOnChat.description": "Auto-accept pending edits in background files when starting a new or queued chat turn (non-cumulative review: only the latest turn's diff is kept on re-edited files). When off, reviews accumulate across turns: all modified files stay open until you accept or reject them, later edits to the same file merge into one cumulative diff, and you are notified when reviews from earlier turns remain open.",
+    "configuration.properties.antigravity.autoOpenFiles.description": "Automatically open files in the editor when the agent proposes edits.",
+    "configuration.properties.antigravity.enableComments.description": "Enable leaving comments for the agent in editors and Git diff views (via the gutter '+' button, editor context menu, or keybinding).",
+    "configuration.properties.antigravity.caCertificates.description": "Path to a PEM-encoded CA certificate file (for example, a corporate TLS inspection root CA) trusted by the Antigravity extension and language server alongside system root certificates.",
+    "configuration.properties.antigravity.disableEnterprise.description": "Hide business account sign-in.",
+    "configuration.properties.antigravity.defaultGroupByNone.description": "Default the agent sidebar to no grouping until a grouping is picked.",
+    "configuration.properties.antigravity.hideWelcomePrefix.description": "Show the sign-in heading without \"Welcome to\".",
+    "configuration.properties.antigravity.isAntigravityIde.description": "Report this host as the Antigravity IDE in agent UI telemetry.",
+    "configuration.properties.antigravity.releaseBaseUrl.description": "Base URL for CLI downloads (used for testing and internal overrides).",
+    "configuration.properties.antigravity.serverArgs.description": "Additional command line arguments passed to the language server.",
+    "configuration.properties.antigravity.channel.description": "The release channel for this extension build",
+    "configuration.properties.antigravity.channel.deprecationMessage": "Internal channel setting",
+    "configuration.properties.antigravity.serverUrl.description": "Explicit URL for the Antigravity backend language server (e.g. http://127.0.0.1:4242). Overrides automatic port allocation."
+   }
+  },
+  "google.antigravity-code-executor": {
+   "dir": "antigravity-code-executor",
+   "strings": {
+    "commands.0.title": "Execute Code (Antigravity)",
+    "commands.0.category": "Antigravity"
+   }
+  },
+  "google.antigravity-dev-containers": {
+   "dir": "antigravity-dev-containers",
+   "strings": {
+    "configuration.title": "Antigravity Remote - Dev Containers",
+    "configuration.properties.remote.antigravityDevContainers.enableSSHAgentForwarding.description": "Enable SSH agent forwarding when connecting to devcontainers.",
+    "configuration.properties.remote.antigravityDevContainers.experimental.disableServerChecksum.description": "Disable the server checksum verification. This is only recommended for development and testing.",
+    "views.remote.0.name": "Dev Containers (Antigravity)",
+    "commands.0.title": "Reopen in Container",
+    "commands.0.category": "Dev Containers",
+    "commands.1.title": "Show Antigravity Dev Containers Log",
+    "commands.1.category": "Dev Containers",
+    "commands.2.title": "Open Folder in Container",
+    "commands.2.category": "Dev Containers",
+    "commands.3.title": "Reopen Folder Locally",
+    "commands.3.category": "Dev Containers",
+    "commands.4.title": "Attach to Running Container",
+    "commands.4.category": "Dev Containers"
+   }
+  },
+  "google.antigravity-remote-openssh": {
+   "dir": "antigravity-remote-openssh",
+   "strings": {
+    "configuration.title": "Antigravity Remote - SSH",
+    "configuration.properties.remote.antigravitySSH.configFile.description": "The absolute file path to a custom SSH config file.",
+    "configuration.properties.remote.antigravitySSH.path.description": "The absolute file path to the SSH executable. If empty, will use the ssh on the PATH.",
+    "configuration.properties.remote.antigravitySSH.experimental.serverDownloadUrlTemplate.description": "Experimental: The URL from where the Antigravity server will be downloaded. The following variables can be substituted: ${os}, ${arch}, ${ideVersion}, ${vscodeVersion} ${commit}, ${quality}.",
+    "configuration.properties.remote.antigravitySSH.experimental.serverBinaryName.description": "Experimental: The name of the server binary, use this if you are using a client without a corresponding server release, or if you are iterating on remote extensions.",
+    "configuration.properties.remote.antigravitySSH.experimental.disableServerChecksum.description": "Experimental: Disable the server checksum verification. This is only recommended for development and testing.",
+    "views.remote.0.name": "SSH (Antigravity)",
+    "commands.0.title": "Close SSH Process",
+    "commands.0.category": "Remote-SSH",
+    "commands.1.title": "Connect to SSH Host...",
+    "commands.1.category": "Remote-SSH",
+    "commands.2.title": "Connect to SSH Host in Current Window...",
+    "commands.2.category": "Remote-SSH",
+    "commands.3.title": "Show SSH Log...",
+    "commands.3.category": "Remote-SSH",
+    "commands.4.title": "Connect to SSH Host in New Window",
+    "commands.5.title": "Connect to SSH Host in Current Window",
+    "commands.6.title": "Open on SSH Host in Current Window",
+    "commands.7.title": "Open on SSH Host in New Window",
+    "commands.8.title": "Remove from List",
+    "commands.9.title": "Refresh",
+    "commands.10.title": "Configure",
+    "commands.11.title": "Add New",
+    "commands.12.title": "Add Cloudtop URL"
+   }
+  },
+  "google.antigravity-remote-wsl": {
+   "dir": "antigravity-remote-wsl",
+   "strings": {
+    "configuration.title": "WSL",
+    "configuration.properties.remote.WSL.serverDownloadUrlTemplate.description": "The URL from where the Antigravity server will be downloaded. The following variables can be substituted: ${os}, ${arch}, ${ideVersion}, ${vscodeVersion} ${commit}, ${quality}.",
+    "configuration.properties.remote.WSL.experimental.disableServerChecksum.description": "Experimental: Disable the server checksum verification. This is only recommended for development and testing.",
+    "views.remote.0.name": "WSL Targets (Antigravity)",
+    "commands.0.title": "Connect to WSL",
+    "commands.0.category": "Remote-WSL",
+    "commands.1.title": "Connect to WSL in New Window",
+    "commands.1.category": "Remote-WSL",
+    "commands.2.title": "Connect to WSL using Distro...",
+    "commands.2.category": "Remote-WSL",
+    "commands.3.title": "Connect to WSL using Distro in New Window...",
+    "commands.3.category": "Remote-WSL",
+    "commands.4.title": "Show Log",
+    "commands.4.category": "Remote-WSL",
+    "commands.5.title": "Connect in New Window",
+    "commands.6.title": "Connect in Current Window",
+    "commands.7.title": "Open in Current Window",
+    "commands.8.title": "Open in New Window",
+    "commands.9.title": "Remove From Recent List",
+    "commands.10.title": "Refresh",
+    "commands.11.title": "Add a Distro",
+    "commands.12.title": "Set as Default Distro",
+    "commands.13.title": "Delete Distro"
+   }
+  }
+ }
+}

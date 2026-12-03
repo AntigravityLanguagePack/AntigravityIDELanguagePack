@@ -1,0 +1,98 @@
+<p align="center"><img src="../../assets/icon.png" width="128" alt="Antigravity IDE 言語パックのロゴ"></p>
+
+# Antigravity IDE 言語パック
+
+[English](../../README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | **日本語** | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português (Brasil)](README.pt-BR.md) | [Русский](README.ru.md)
+
+**Google Antigravity IDE**（VS Code ベースのエディター）用の表示言語パックです。通常の VS Code 言語パックでは翻訳できない AI エージェント パネルも翻訳します。
+
+非公式のコミュニティ プロジェクトで、Google とは関係ありません。Antigravity デスクトップ アプリ用は [Antigravity Language Pack](https://github.com/AntigravityLanguagePack/AntigravityLanguagePack) をご覧ください。
+
+## 対応言語
+
+简体中文、繁體中文、日本語、한국어、Español、Français、Deutsch、Português (Brasil)、Русский。言語ごとに 1 つの拡張機能です。
+
+## 翻訳される範囲
+
+| IDE の部分 | 翻訳の出典 |
+| --- | --- |
+| メニュー、コマンド、設定、エクスプローラー、Git、ターミナルなどの VS Code UI | Microsoft 公式の VS Code 翻訳と、Antigravity が追加・変更した約 470 件の文字列 |
+| エディター ウィンドウ内のエージェント パネルと、独立した Agent ウィンドウ | 6,500 件以上。デスクトップ アプリ用言語パックと共通 |
+| Google の組み込み拡張機能（Antigravity、Remote SSH、Remote WSL、Dev Containers、Code Executor）のコマンドと設定 | 約 170 件 |
+
+ファイル、コード、チャットのメッセージ、AI の返信、会話のタイトルは翻訳されません。
+
+## インストール
+
+1. [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases) から使用する言語の `.vsix` をダウンロードします（例: `antigravity-ide-language-pack-ja-<バージョン>.vsix`）。
+2. Antigravity IDE で拡張機能ビューを開き、上部の **⋯** をクリックして **Install from VSIX...**（VSIX からのインストール...）を選び、ダウンロードしたファイルを選択します。
+3. 表示言語を変更して再起動するか確認されたら、**Change Language and Restart**（言語を変更して再起動）をクリックします。
+
+後で言語を切り替えるには、コマンド パレット（`Ctrl+Shift+P` / `Cmd+Shift+P`）から **Configure Display Language**（表示言語を構成する）を実行します。**English** を選ぶと英語に戻ります。
+
+同じ言語の Microsoft 公式言語パックをインストール済みの場合は、競合を避けるためにアンインストールしてください。
+
+## エージェント パネルの翻訳のしくみ
+
+エージェント パネルは VS Code の翻訳のしくみを使っていないため、通常の言語パックでは翻訳できません。拡張機能は起動時に、IDE のインストール フォルダーに対して小さな元に戻せる変更をいくつか加えます。
+
+- 翻訳ランタイムと辞書を含むフォルダー `resources/app/out/agy-i18n/` を追加します。
+- `resources/app/out/main.js` の先頭に、このランタイムを読み込む 1 行を追加します。IDE 自体の整合性チェックはこのファイルを対象にしていないため、「インストールが壊れている」という警告は表示されません。
+- Google の組み込み拡張機能の `package.json` を変更し、コマンド名と設定を翻訳できるようにします。元のファイルは `*.agy-i18n.bak` という名前で同じ場所に保存されます。
+
+ランタイムが翻訳するのはエージェント パネルだけで、言語は IDE の現在の表示言語に従います。画面上の文字をその場で書き換えるだけで、どこにもデータを送信しません。
+
+IDE が自動更新されると、これらの変更は上書きされます。拡張機能は次回起動時に変更を再適用し、IDE を一度再起動するよう案内します。
+
+### 無効にする
+
+- コマンド パレットから **Antigravity IDE 言語パック: エージェント パネルの翻訳を削除** を実行し、IDE を完全に終了してから再び開きます。再び有効にするには **エージェント パネルの翻訳を修復** を実行します。
+- 拡張機能をアンインストールすると、変更されたファイルはすべて自動的に元に戻ります。
+- 1 回の起動だけランタイムを読み込まないようにするには、環境変数 `AGY_I18N=off` を設定して IDE を起動します。
+
+### 権限
+
+- **Windows**: そのまま使えます（IDE はユーザー フォルダーにインストールされます）。
+- **macOS**: macOS が変更をブロックした場合は、**システム設定 > プライバシーとセキュリティ > App 管理** で Antigravity IDE を許可してから、**エージェント パネルの翻訳を修復** を実行します。
+- **Linux**: IDE がシステム全体にインストールされている場合（例: `/usr/share`）、拡張機能はそこに書き込めません。その場合は **コマンドをコピー** ボタン付きの通知が表示されます。そのコマンドをターミナルに貼り付けて実行し（`sudo` を使います）、IDE を再起動してください。
+
+## 翻訳の問題を報告する
+
+スクリーンショットと期待する文字列を添えて [issue](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/issues) を作成してください。`l10n/<言語>.json` の翻訳を修正する Pull Request も歓迎します。
+
+## 開発
+
+Node.js 20 以降が必要です。
+
+```bash
+npm install
+npm test
+npm run build
+```
+
+ビルド時に Microsoft の VS Code 言語パックを Open VSX から `.cache/` にダウンロードし、言語ごとに 1 つの `.vsix` を `dist/` に出力します。
+
+IDE の更新後は、インストール済みの IDE から新しい英語の文字列を抽出し、不足している翻訳を追加します。
+
+```bash
+node tools/extract.js --app "/path/to/Antigravity IDE/resources/app"
+```
+
+```bash
+node tools/check-l10n.js --strict
+```
+
+| パス | 内容 |
+| --- | --- |
+| `l10n/source.json` | IDE から抽出した、このプロジェクトで翻訳する英語の文字列 |
+| `l10n/<言語>.json` | それらの文字列の翻訳 |
+| `vendor/desktop-locales/` | デスクトップ アプリ用言語パックのエージェント パネル用辞書 |
+| `src/renderer/` | IDE のウィンドウ内で動作するエージェント パネルの翻訳機能 |
+| `src/runtime/boot.cjs` | IDE のメイン プロセスで動作するローダー |
+| `src/patcher/` | IDE フォルダーへの変更の適用と削除 |
+| `src/extension/` | VS Code 拡張機能本体 |
+| `tools/` | 抽出、チェック、ビルド用のツール |
+
+## ライセンス
+
+[MIT](../../LICENSE)。VS Code の翻訳は [Microsoft の VS Code 言語パック](https://github.com/microsoft/vscode-loc)（MIT）によるものです。

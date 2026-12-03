@@ -1,0 +1,98 @@
+<p align="center"><img src="assets/icon.png" width="128" alt="Antigravity IDE Language Pack logo"></p>
+
+# Antigravity IDE Language Pack
+
+**English** | [简体中文](docs/readme/README.zh-CN.md) | [繁體中文](docs/readme/README.zh-TW.md) | [日本語](docs/readme/README.ja.md) | [한국어](docs/readme/README.ko.md) | [Español](docs/readme/README.es.md) | [Français](docs/readme/README.fr.md) | [Deutsch](docs/readme/README.de.md) | [Português (Brasil)](docs/readme/README.pt-BR.md) | [Русский](docs/readme/README.ru.md)
+
+Display language packs for **Google Antigravity IDE** (the VS Code based editor), including the AI agent panel that ordinary VS Code language packs cannot translate.
+
+Unofficial community project. Not affiliated with Google. For the Antigravity desktop app, see [Antigravity Language Pack](https://github.com/AntigravityLanguagePack/AntigravityLanguagePack).
+
+## Languages
+
+Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, French, German, Portuguese (Brazil), Russian. One extension per language.
+
+## What gets translated
+
+| Part of the IDE | Source of the translations |
+| --- | --- |
+| Menus, commands, settings, explorer, Git, terminal and other VS Code UI | Microsoft's official VS Code translations, plus about 470 strings that Antigravity added or changed |
+| Agent panel in the editor window and the separate Agent window | 6,500+ strings, shared with the desktop app language pack |
+| Commands and settings of Google's built-in extensions (Antigravity, Remote SSH, Remote WSL, Dev Containers, Code Executor) | About 170 strings |
+
+Your files, code, chat messages, AI replies and conversation titles are never translated.
+
+## Install
+
+1. Download the `.vsix` for your language from [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases), for example `antigravity-ide-language-pack-zh-cn-<version>.vsix`.
+2. In Antigravity IDE, open the Extensions view, click **⋯** at the top, and choose **Install from VSIX...**. Select the downloaded file.
+3. When the IDE asks to change the display language and restart, click **Change Language and Restart**.
+
+To switch languages later, run **Configure Display Language** from the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`). Choose **English** to go back to English.
+
+If you already installed Microsoft's language pack for the same language, uninstall it to avoid conflicts.
+
+## How the agent panel is translated
+
+The agent panel is not built with VS Code's translation system, so a normal language pack cannot reach it. On startup the extension makes a few small, reversible changes inside the IDE installation folder:
+
+- It adds a folder `resources/app/out/agy-i18n/` with the translation runtime and dictionaries.
+- It adds one line at the top of `resources/app/out/main.js` that loads this runtime. The IDE's own integrity check does not cover this file, so you will not see a "corrupt installation" warning.
+- It changes the `package.json` of Google's built-in extensions so that their command names and settings can be translated. The original files are kept next to them as `*.agy-i18n.bak`.
+
+The runtime translates only the agent panel, in the language the IDE is currently using. It edits the text on screen in place and never sends anything anywhere.
+
+When the IDE updates itself, these changes are overwritten. The extension applies them again on the next start and asks you to restart the IDE once.
+
+### Turning it off
+
+- Run **Antigravity IDE Language Pack: Remove Agent Panel Translation** from the Command Palette, then quit and reopen the IDE. Run **Repair Agent Panel Translation** to turn it back on.
+- Uninstalling the extension restores all changed files automatically.
+- To skip the runtime for one launch, start the IDE with the environment variable `AGY_I18N=off`.
+
+### Permissions
+
+- **Windows**: works out of the box (the IDE is installed in your user folder).
+- **macOS**: if macOS blocks the change, allow Antigravity IDE under **System Settings > Privacy & Security > App Management**, then run **Repair Agent Panel Translation**.
+- **Linux**: if the IDE is installed system-wide (for example in `/usr/share`), the extension cannot write there. It shows a notification with a **Copy Command** button. Paste that command into a terminal (it uses `sudo`), then restart the IDE.
+
+## Report a translation problem
+
+Open an [issue](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/issues) with a screenshot and the text you expected. Pull requests that fix translations in `l10n/<language>.json` are welcome.
+
+## Development
+
+Requires Node.js 20 or newer.
+
+```bash
+npm install
+npm test
+npm run build
+```
+
+The build downloads Microsoft's VS Code language packs from Open VSX into `.cache/` and writes one `.vsix` per language to `dist/`.
+
+After an IDE update, extract the new English strings from an installed copy, then add the missing translations:
+
+```bash
+node tools/extract.js --app "/path/to/Antigravity IDE/resources/app"
+```
+
+```bash
+node tools/check-l10n.js --strict
+```
+
+| Path | Contents |
+| --- | --- |
+| `l10n/source.json` | English strings this project translates, extracted from the IDE |
+| `l10n/<language>.json` | Translations of those strings |
+| `vendor/desktop-locales/` | Agent panel dictionaries from the desktop app language pack |
+| `src/renderer/` | Agent panel translator that runs in the IDE windows |
+| `src/runtime/boot.cjs` | Loader that runs in the IDE main process |
+| `src/patcher/` | Applies and removes the changes in the IDE folder |
+| `src/extension/` | The VS Code extension |
+| `tools/` | Extraction, checks and the build |
+
+## License
+
+[MIT](LICENSE). The VS Code translations come from [Microsoft's VS Code language packs](https://github.com/microsoft/vscode-loc) (MIT).

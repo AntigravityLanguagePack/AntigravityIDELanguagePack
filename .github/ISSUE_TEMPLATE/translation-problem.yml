@@ -1,0 +1,51 @@
+name: Translation problem
+description: Text that is not translated, or translated wrongly.
+title: "Translation: "
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Display language
+      options: [简体中文, 繁體中文, 日本語, 한국어, Español, Français, Deutsch, Português (Brasil), Русский]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Antigravity IDE version (Help > About) and language pack version (Extensions view).
+      placeholder: "Antigravity IDE 2.9.0, language pack 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Agent panel / Agent window
+        - Menus, commands or settings
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Text
+      description: The English text you see, and what you expected instead (if it is a wrong translation).
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Crop or blur personal information first.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed personal information from the screenshot (name, email address, avatar, conversation titles, file paths, project names, code).
+          required: true

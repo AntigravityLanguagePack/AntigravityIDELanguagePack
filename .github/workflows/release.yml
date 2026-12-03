@@ -1,0 +1,73 @@
+name: Release
+
+# 发布规则：package.json 的版本号对应的 Release（v<版本>）还不存在时，
+#   推送到 main / 推送 v* 标签 / 在 Actions 页面手动运行，都会：
+#   检查译文 → 测试 → 为每种语言打包 .vsix → 创建标签并发布 GitHub Release。
+# 版本已发布过则直接跳过。发布说明 .github/release-notes/v<版本>.md 里含 <!-- prerelease --> 时发布为预发布版。
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Resolve version
+        id: v
+        run: |
+          tag="v$(node -p "require('./package.json').version")"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_REF_TYPE" = "tag" ] && [ "$GITHUB_REF_NAME" != "$tag" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match package.json version $tag"; exit 1
+          fi
+          if gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release $tag already exists, skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.v.outputs.skip == 'false'
+        uses: actions/cache@v4
+        with:
+          path: .cache/vscode-loc
+          key: vscode-loc-${{ hashFiles('l10n/languages.json') }}
+      - if: steps.v.outputs.skip == 'false'
+        run: npm ci
+      - if: steps.v.outputs.skip == 'false'
+        run: node tools/check-l10n.js --strict
+      - if: steps.v.outputs.skip == 'false'
+        run: npm test
+      - if: steps.v.outputs.skip == 'false'
+        run: npm run build
+
+      - if: steps.v.outputs.skip == 'false'
+        name: Publish release
+        run: |
+          tag="${{ steps.v.outputs.tag }}"
+          notes=".github/release-notes/${tag}.md"
+          args=(release create "$tag" dist/*.vsix --title "$tag" --target "$GITHUB_SHA")
+          if [ -f "$notes" ]; then
+            args+=(--notes-file "$notes")
+            if grep -q '<!-- prerelease -->' "$notes"; then args+=(--prerelease); fi
+          else
+            args+=(--generate-notes)
+          fi
+          gh "${args[@]}"
