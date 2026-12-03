@@ -32,6 +32,8 @@ Pour changer de langue plus tard, exécutez **Configure Display Language** (Conf
 
 Si vous avez déjà installé le module linguistique de Microsoft pour la même langue, désinstallez-le pour éviter les conflits.
 
+**Mises à jour.** L'extension recherche une nouvelle version sur GitHub au plus toutes les 12 heures, vérifie le téléchargement avec la somme SHA-256 publiée par GitHub, l'installe et vous demande de redémarrer l'IDE une fois. C'est le seul moment où elle se connecte à Internet. Pour désactiver cette fonction, réglez `agyIdeI18n.autoUpdate` sur `false` dans les paramètres. Pour vérifier tout de suite, exécutez **Module linguistique pour Antigravity IDE: Rechercher des mises à jour** depuis la palette de commandes. Une fois l'installation terminée, vous pouvez supprimer le `.vsix` téléchargé.
+
 ## Comment le panneau de l'agent est traduit
 
 Le panneau de l'agent n'utilise pas le système de traduction de VS Code : un module linguistique ordinaire ne peut donc pas l'atteindre. Au démarrage, l'extension apporte quelques petites modifications réversibles dans le dossier d'installation de l'IDE :

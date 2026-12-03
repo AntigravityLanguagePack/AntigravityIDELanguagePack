@@ -32,6 +32,8 @@ To switch languages later, run **Configure Display Language** from the Command P
 
 If you already installed Microsoft's language pack for the same language, uninstall it to avoid conflicts.
 
+**Updates.** The extension checks GitHub for a new version at most every 12 hours, verifies the download against the SHA-256 checksum GitHub publishes, installs it, and asks you to restart the IDE once. This is the only time it goes online. To turn it off, set `agyIdeI18n.autoUpdate` to `false` in Settings. To check right away, run **Antigravity IDE Language Pack: Check for Updates** from the Command Palette. Once installed, you can delete the downloaded `.vsix`.
+
 ## How the agent panel is translated
 
 The agent panel is not built with VS Code's translation system, so a normal language pack cannot reach it. On startup the extension makes a few small, reversible changes inside the IDE installation folder:

@@ -32,6 +32,8 @@ Para cambiar de idioma más adelante, ejecuta **Configure Display Language** (Co
 
 Si ya instalaste el paquete de idioma de Microsoft para el mismo idioma, desinstálalo para evitar conflictos.
 
+**Actualizaciones.** La extensión busca una nueva versión en GitHub como máximo cada 12 horas, verifica la descarga con la suma SHA-256 que publica GitHub, la instala y te pide reiniciar el IDE una vez. Es el único momento en que se conecta a internet. Para desactivarlo, pon `agyIdeI18n.autoUpdate` en `false` en la configuración. Para comprobarlo ya, ejecuta **Paquete de idioma para Antigravity IDE: Buscar actualizaciones** desde la paleta de comandos. Una vez instalada, puedes borrar el `.vsix` descargado.
+
 ## Cómo se traduce el panel del agente
 
 El panel del agente no usa el sistema de traducción de VS Code, así que un paquete de idioma normal no puede llegar a él. Al iniciarse, la extensión hace unos pocos cambios pequeños y reversibles dentro de la carpeta de instalación del IDE:

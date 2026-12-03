@@ -71,3 +71,15 @@ jobs:
             args+=(--generate-notes)
           fi
           gh "${args[@]}"
+
+      # Open VSX 是 Antigravity IDE 的扩展商店。配置了 OVSX_PAT 密钥后，正式版会同时发布到那里：
+      # 用户可以直接在扩展视图里搜索安装，并由 IDE 自动更新。预发布版不发布。
+      - if: steps.v.outputs.skip == 'false'
+        name: Publish to Open VSX
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: |
+          notes=".github/release-notes/${{ steps.v.outputs.tag }}.md"
+          if [ -z "$OVSX_PAT" ]; then echo "OVSX_PAT is not set; skipping Open VSX."; exit 0; fi
+          if [ -f "$notes" ] && grep -q '<!-- prerelease -->' "$notes"; then echo "Pre-release; skipping Open VSX."; exit 0; fi
+          bash tools/publish-openvsx.sh dist/*.vsix
