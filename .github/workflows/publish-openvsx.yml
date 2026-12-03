@@ -1,0 +1,31 @@
+name: Publish to Open VSX
+
+# 手动把某个已发布版本的 .vsix 发布到 Open VSX（例如把测试过的预发布版正式上架）。
+# 需要在仓库 Settings > Secrets and variables > Actions 中添加密钥 OVSX_PAT。
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example v1.0.1
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OVSX_PAT: ${{ secrets.OVSX_PAT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Download release packages
+        run: |
+          mkdir -p dist
+          gh release download "${{ inputs.tag }}" -R "$GITHUB_REPOSITORY" -p '*.vsix' -D dist
+      - name: Publish
+        run: bash tools/publish-openvsx.sh dist/*.vsix

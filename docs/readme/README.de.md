@@ -32,6 +32,8 @@ Um die Sprache später zu wechseln, führen Sie in der Befehlspalette (`Ctrl+Shi
 
 Falls Sie bereits das Sprachpaket von Microsoft für dieselbe Sprache installiert haben, deinstallieren Sie es, um Konflikte zu vermeiden.
 
+**Updates.** Die Erweiterung sucht höchstens alle 12 Stunden auf GitHub nach einer neuen Version, prüft den Download mit der von GitHub veröffentlichten SHA-256-Prüfsumme, installiert ihn und bittet Sie, die IDE einmal neu zu starten. Nur dann geht sie online. Zum Deaktivieren setzen Sie `agyIdeI18n.autoUpdate` in den Einstellungen auf `false`. Um sofort zu prüfen, führen Sie in der Befehlspalette **Sprachpaket für Antigravity IDE: Nach Updates suchen** aus. Nach der Installation können Sie die heruntergeladene `.vsix` löschen.
+
 ## Wie der Agent-Bereich übersetzt wird
 
 Der Agent-Bereich verwendet nicht das Übersetzungssystem von VS Code, daher kann ein normales Sprachpaket ihn nicht erreichen. Beim Start nimmt die Erweiterung einige kleine, rückgängig machbare Änderungen im Installationsordner der IDE vor:

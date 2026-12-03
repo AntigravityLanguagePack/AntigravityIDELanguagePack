@@ -7,7 +7,9 @@
       "category": "Antigravity IDE Language Pack",
       "command.repair": "Repair Agent Panel Translation",
       "command.remove": "Remove Agent Panel Translation",
-      "command.status": "Show Agent Panel Translation Status"
+      "command.status": "Show Agent Panel Translation Status",
+      "command.checkForUpdates": "Check for Updates",
+      "config.autoUpdate": "Automatically install new versions of this language pack from GitHub (checked at most every 12 hours). Not used when the language pack was installed from the Extensions view: the IDE updates it itself then."
     }
   },
   "zh-cn": {
@@ -17,7 +19,9 @@
       "category": "Antigravity IDE 语言包",
       "command.repair": "修复智能体面板翻译",
       "command.remove": "移除智能体面板翻译",
-      "command.status": "显示智能体面板翻译状态"
+      "command.status": "显示智能体面板翻译状态",
+      "command.checkForUpdates": "检查更新",
+      "config.autoUpdate": "自动从 GitHub 安装此语言包的新版本（每 12 小时最多检查一次）。如果语言包是从扩展视图安装的，则由 IDE 自行更新，此设置不起作用。"
     },
     "messages": {
       "Quit Antigravity IDE": "退出 Antigravity IDE",
@@ -28,7 +32,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "智能体面板翻译已安装。请完全退出并重新打开 Antigravity IDE 以生效。",
       "Agent panel translation is installed and up to date.": "智能体面板翻译已安装，且是最新版本。",
       "This command only works in Antigravity IDE.": "此命令仅适用于 Antigravity IDE。",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "智能体面板翻译已移除。请完全退出并重新打开 Antigravity IDE 以生效。运行“修复智能体面板翻译”可重新启用。"
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "智能体面板翻译已移除。请完全退出并重新打开 Antigravity IDE 以生效。运行“修复智能体面板翻译”可重新启用。",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "Antigravity IDE 语言包已更新到 v{0}。请完全退出并重新打开 Antigravity IDE 以生效。",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "Antigravity IDE 语言包已是最新版本（v{0}）。",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "Antigravity IDE 语言包无法检查更新：{0}"
     }
   },
   "zh-tw": {
@@ -38,7 +45,9 @@
       "category": "Antigravity IDE 語言套件",
       "command.repair": "修復智慧代理面板翻譯",
       "command.remove": "移除智慧代理面板翻譯",
-      "command.status": "顯示智慧代理面板翻譯狀態"
+      "command.status": "顯示智慧代理面板翻譯狀態",
+      "command.checkForUpdates": "檢查更新",
+      "config.autoUpdate": "自動從 GitHub 安裝此語言套件的新版本（每 12 小時最多檢查一次）。如果語言套件是從延伸模組檢視安裝的，則由 IDE 自行更新，此設定不起作用。"
     },
     "messages": {
       "Quit Antigravity IDE": "結束 Antigravity IDE",
@@ -49,7 +58,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "智慧代理面板翻譯已安裝。請完全結束並重新開啟 Antigravity IDE 以套用。",
       "Agent panel translation is installed and up to date.": "智慧代理面板翻譯已安裝，且為最新版本。",
       "This command only works in Antigravity IDE.": "此命令僅適用於 Antigravity IDE。",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "智慧代理面板翻譯已移除。請完全結束並重新開啟 Antigravity IDE 以套用。執行「修復智慧代理面板翻譯」可重新啟用。"
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "智慧代理面板翻譯已移除。請完全結束並重新開啟 Antigravity IDE 以套用。執行「修復智慧代理面板翻譯」可重新啟用。",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "Antigravity IDE 語言套件已更新到 v{0}。請完全結束並重新開啟 Antigravity IDE 以套用。",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "Antigravity IDE 語言套件已是最新版本（v{0}）。",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "Antigravity IDE 語言套件無法檢查更新：{0}"
     }
   },
   "ja": {
@@ -59,7 +71,9 @@
       "category": "Antigravity IDE 言語パック",
       "command.repair": "エージェント パネルの翻訳を修復",
       "command.remove": "エージェント パネルの翻訳を削除",
-      "command.status": "エージェント パネルの翻訳の状態を表示"
+      "command.status": "エージェント パネルの翻訳の状態を表示",
+      "command.checkForUpdates": "更新の確認",
+      "config.autoUpdate": "この言語パックの新しいバージョンを GitHub から自動的にインストールします (確認は最大 12 時間に 1 回)。拡張機能ビューからインストールした場合は IDE が自動で更新するため、この設定は使われません。"
     },
     "messages": {
       "Quit Antigravity IDE": "Antigravity IDE を終了",
@@ -70,7 +84,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "エージェント パネルの翻訳がインストールされました。適用するには Antigravity IDE を完全に終了して、もう一度開いてください。",
       "Agent panel translation is installed and up to date.": "エージェント パネルの翻訳はインストール済みで、最新です。",
       "This command only works in Antigravity IDE.": "このコマンドは Antigravity IDE でのみ使用できます。",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "エージェント パネルの翻訳を削除しました。適用するには Antigravity IDE を完全に終了して、もう一度開いてください。再度有効にするには「エージェント パネルの翻訳を修復」を実行します。"
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "エージェント パネルの翻訳を削除しました。適用するには Antigravity IDE を完全に終了して、もう一度開いてください。再度有効にするには「エージェント パネルの翻訳を修復」を実行します。",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "Antigravity IDE 言語パックを v{0} に更新しました。適用するには Antigravity IDE を完全に終了して、もう一度開いてください。",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "Antigravity IDE 言語パックは最新です (v{0})。",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "Antigravity IDE 言語パックの更新を確認できませんでした: {0}"
     }
   },
   "ko": {
@@ -80,7 +97,9 @@
       "category": "Antigravity IDE 언어 팩",
       "command.repair": "에이전트 패널 번역 복구",
       "command.remove": "에이전트 패널 번역 제거",
-      "command.status": "에이전트 패널 번역 상태 표시"
+      "command.status": "에이전트 패널 번역 상태 표시",
+      "command.checkForUpdates": "업데이트 확인",
+      "config.autoUpdate": "이 언어 팩의 새 버전을 GitHub에서 자동으로 설치합니다(최대 12시간에 한 번 확인). 확장 보기에서 설치한 경우에는 IDE가 직접 업데이트하므로 이 설정은 사용되지 않습니다."
     },
     "messages": {
       "Quit Antigravity IDE": "Antigravity IDE 종료",
@@ -91,7 +110,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "에이전트 패널 번역이 설치되었습니다. 적용하려면 Antigravity IDE를 완전히 종료한 후 다시 여세요.",
       "Agent panel translation is installed and up to date.": "에이전트 패널 번역이 설치되어 있으며 최신 상태입니다.",
       "This command only works in Antigravity IDE.": "이 명령은 Antigravity IDE에서만 사용할 수 있습니다.",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "에이전트 패널 번역이 제거되었습니다. 적용하려면 Antigravity IDE를 완전히 종료한 후 다시 여세요. 다시 사용하려면 '에이전트 패널 번역 복구'를 실행하세요."
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "에이전트 패널 번역이 제거되었습니다. 적용하려면 Antigravity IDE를 완전히 종료한 후 다시 여세요. 다시 사용하려면 '에이전트 패널 번역 복구'를 실행하세요.",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "Antigravity IDE 언어 팩이 v{0}(으)로 업데이트되었습니다. 적용하려면 Antigravity IDE를 완전히 종료한 후 다시 여세요.",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "Antigravity IDE 언어 팩이 최신 버전입니다(v{0}).",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "Antigravity IDE 언어 팩의 업데이트를 확인할 수 없습니다: {0}"
     }
   },
   "es": {
@@ -101,7 +123,9 @@
       "category": "Paquete de idioma para Antigravity IDE",
       "command.repair": "Reparar la traducción del panel del agente",
       "command.remove": "Quitar la traducción del panel del agente",
-      "command.status": "Mostrar el estado de la traducción del panel del agente"
+      "command.status": "Mostrar el estado de la traducción del panel del agente",
+      "command.checkForUpdates": "Buscar actualizaciones",
+      "config.autoUpdate": "Instala automáticamente desde GitHub las nuevas versiones de este paquete de idioma (se comprueba como máximo cada 12 horas). No se usa si el paquete se instaló desde la vista Extensiones: en ese caso lo actualiza el propio IDE."
     },
     "messages": {
       "Quit Antigravity IDE": "Salir de Antigravity IDE",
@@ -112,7 +136,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "Se instaló la traducción del panel del agente. Cierra Antigravity IDE por completo y vuelve a abrirlo para aplicarla.",
       "Agent panel translation is installed and up to date.": "La traducción del panel del agente está instalada y actualizada.",
       "This command only works in Antigravity IDE.": "Este comando solo funciona en Antigravity IDE.",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Se quitó la traducción del panel del agente. Cierra Antigravity IDE por completo y vuelve a abrirlo para aplicar el cambio. Ejecuta \"Reparar la traducción del panel del agente\" para volver a activarla."
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Se quitó la traducción del panel del agente. Cierra Antigravity IDE por completo y vuelve a abrirlo para aplicar el cambio. Ejecuta \"Reparar la traducción del panel del agente\" para volver a activarla.",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "El paquete de idioma para Antigravity IDE se actualizó a v{0}. Cierra Antigravity IDE por completo y vuelve a abrirlo para aplicarlo.",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "El paquete de idioma para Antigravity IDE está actualizado (v{0}).",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "El paquete de idioma para Antigravity IDE no pudo buscar actualizaciones: {0}"
     }
   },
   "fr": {
@@ -122,7 +149,9 @@
       "category": "Module linguistique pour Antigravity IDE",
       "command.repair": "Réparer la traduction du panneau de l'agent",
       "command.remove": "Supprimer la traduction du panneau de l'agent",
-      "command.status": "Afficher l'état de la traduction du panneau de l'agent"
+      "command.status": "Afficher l'état de la traduction du panneau de l'agent",
+      "command.checkForUpdates": "Rechercher des mises à jour",
+      "config.autoUpdate": "Installe automatiquement depuis GitHub les nouvelles versions de ce module linguistique (vérification au plus toutes les 12 heures). Non utilisé si le module a été installé depuis la vue Extensions : l'IDE le met alors à jour lui-même."
     },
     "messages": {
       "Quit Antigravity IDE": "Quitter Antigravity IDE",
@@ -133,7 +162,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "La traduction du panneau de l'agent a été installée. Quittez complètement Antigravity IDE puis rouvrez-le pour l'appliquer.",
       "Agent panel translation is installed and up to date.": "La traduction du panneau de l'agent est installée et à jour.",
       "This command only works in Antigravity IDE.": "Cette commande fonctionne uniquement dans Antigravity IDE.",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "La traduction du panneau de l'agent a été supprimée. Quittez complètement Antigravity IDE puis rouvrez-le pour l'appliquer. Exécutez « Réparer la traduction du panneau de l'agent » pour la réactiver."
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "La traduction du panneau de l'agent a été supprimée. Quittez complètement Antigravity IDE puis rouvrez-le pour l'appliquer. Exécutez « Réparer la traduction du panneau de l'agent » pour la réactiver.",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "Le module linguistique pour Antigravity IDE a été mis à jour vers la v{0}. Quittez complètement Antigravity IDE puis rouvrez-le pour l'appliquer.",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "Le module linguistique pour Antigravity IDE est à jour (v{0}).",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "Le module linguistique pour Antigravity IDE n'a pas pu rechercher de mises à jour : {0}"
     }
   },
   "de": {
@@ -143,7 +175,9 @@
       "category": "Sprachpaket für Antigravity IDE",
       "command.repair": "Übersetzung des Agent-Bereichs reparieren",
       "command.remove": "Übersetzung des Agent-Bereichs entfernen",
-      "command.status": "Status der Übersetzung des Agent-Bereichs anzeigen"
+      "command.status": "Status der Übersetzung des Agent-Bereichs anzeigen",
+      "command.checkForUpdates": "Nach Updates suchen",
+      "config.autoUpdate": "Neue Versionen dieses Sprachpakets automatisch von GitHub installieren (höchstens alle 12 Stunden geprüft). Wird nicht verwendet, wenn das Sprachpaket über die Erweiterungsansicht installiert wurde: Dann aktualisiert die IDE es selbst."
     },
     "messages": {
       "Quit Antigravity IDE": "Antigravity IDE beenden",
@@ -154,7 +188,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "Die Übersetzung des Agent-Bereichs wurde installiert. Beenden Sie Antigravity IDE vollständig und öffnen Sie die IDE erneut, um sie anzuwenden.",
       "Agent panel translation is installed and up to date.": "Die Übersetzung des Agent-Bereichs ist installiert und aktuell.",
       "This command only works in Antigravity IDE.": "Dieser Befehl funktioniert nur in Antigravity IDE.",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Die Übersetzung des Agent-Bereichs wurde entfernt. Beenden Sie Antigravity IDE vollständig und öffnen Sie die IDE erneut, um die Änderung anzuwenden. Führen Sie „Übersetzung des Agent-Bereichs reparieren“ aus, um sie wieder zu aktivieren."
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Die Übersetzung des Agent-Bereichs wurde entfernt. Beenden Sie Antigravity IDE vollständig und öffnen Sie die IDE erneut, um die Änderung anzuwenden. Führen Sie „Übersetzung des Agent-Bereichs reparieren“ aus, um sie wieder zu aktivieren.",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "Das Sprachpaket für Antigravity IDE wurde auf v{0} aktualisiert. Beenden Sie Antigravity IDE vollständig und öffnen Sie die IDE erneut, um es anzuwenden.",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "Das Sprachpaket für Antigravity IDE ist auf dem neuesten Stand (v{0}).",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "Das Sprachpaket für Antigravity IDE konnte nicht nach Updates suchen: {0}"
     }
   },
   "pt-br": {
@@ -164,7 +201,9 @@
       "category": "Pacote de idiomas para Antigravity IDE",
       "command.repair": "Reparar tradução do painel do agente",
       "command.remove": "Remover tradução do painel do agente",
-      "command.status": "Mostrar status da tradução do painel do agente"
+      "command.status": "Mostrar status da tradução do painel do agente",
+      "command.checkForUpdates": "Verificar atualizações",
+      "config.autoUpdate": "Instala automaticamente do GitHub as novas versões deste pacote de idiomas (verificado no máximo a cada 12 horas). Não é usado quando o pacote foi instalado pela visualização Extensões: nesse caso o próprio IDE o atualiza."
     },
     "messages": {
       "Quit Antigravity IDE": "Sair do Antigravity IDE",
@@ -175,7 +214,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "A tradução do painel do agente foi instalada. Feche completamente o Antigravity IDE e abra-o novamente para aplicá-la.",
       "Agent panel translation is installed and up to date.": "A tradução do painel do agente está instalada e atualizada.",
       "This command only works in Antigravity IDE.": "Este comando só funciona no Antigravity IDE.",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "A tradução do painel do agente foi removida. Feche completamente o Antigravity IDE e abra-o novamente para aplicar a alteração. Execute \"Reparar tradução do painel do agente\" para ativá-la novamente."
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "A tradução do painel do agente foi removida. Feche completamente o Antigravity IDE e abra-o novamente para aplicar a alteração. Execute \"Reparar tradução do painel do agente\" para ativá-la novamente.",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "O Pacote de idiomas para Antigravity IDE foi atualizado para a v{0}. Feche completamente o Antigravity IDE e abra-o novamente para aplicá-lo.",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "O Pacote de idiomas para Antigravity IDE está atualizado (v{0}).",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "O Pacote de idiomas para Antigravity IDE não conseguiu verificar atualizações: {0}"
     }
   },
   "ru": {
@@ -185,7 +227,9 @@
       "category": "Языковой пакет для Antigravity IDE",
       "command.repair": "Восстановить перевод панели агента",
       "command.remove": "Удалить перевод панели агента",
-      "command.status": "Показать состояние перевода панели агента"
+      "command.status": "Показать состояние перевода панели агента",
+      "command.checkForUpdates": "Проверить обновления",
+      "config.autoUpdate": "Автоматически устанавливать новые версии этого языкового пакета с GitHub (проверка не чаще раза в 12 часов). Не используется, если пакет установлен из представления «Расширения»: тогда IDE обновляет его сама."
     },
     "messages": {
       "Quit Antigravity IDE": "Выйти из Antigravity IDE",
@@ -196,7 +240,10 @@
       "Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.": "Перевод панели агента установлен. Полностью закройте Antigravity IDE и откройте снова, чтобы применить его.",
       "Agent panel translation is installed and up to date.": "Перевод панели агента установлен и актуален.",
       "This command only works in Antigravity IDE.": "Эта команда работает только в Antigravity IDE.",
-      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Перевод панели агента удален. Полностью закройте Antigravity IDE и откройте снова, чтобы применить изменение. Чтобы снова включить перевод, выполните команду «Восстановить перевод панели агента»."
+      "Agent panel translation has been removed. Fully quit and reopen Antigravity IDE to apply it. Run \"Repair Agent Panel Translation\" to turn it back on.": "Перевод панели агента удален. Полностью закройте Antigravity IDE и откройте снова, чтобы применить изменение. Чтобы снова включить перевод, выполните команду «Восстановить перевод панели агента».",
+      "Antigravity IDE Language Pack was updated to v{0}. Fully quit and reopen Antigravity IDE to apply it.": "Языковой пакет для Antigravity IDE обновлён до v{0}. Полностью закройте Antigravity IDE и откройте снова, чтобы применить его.",
+      "Antigravity IDE Language Pack is up to date (v{0}).": "Языковой пакет для Antigravity IDE обновлён до последней версии (v{0}).",
+      "Antigravity IDE Language Pack could not check for updates: {0}": "Языковому пакету для Antigravity IDE не удалось проверить обновления: {0}"
     }
   }
 }

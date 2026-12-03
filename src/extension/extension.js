@@ -6,12 +6,14 @@
  *   - 启动后检查 IDE 安装目录，补丁缺失（首次安装 / IDE 自动更新后被覆盖）或版本过旧时自动打补丁
  *   - 补丁需要完全重启 IDE 才生效（主进程脚本），界面语言不是英文时提示用户
  *   - 提供"修复"和"移除"两个命令；扩展卸载时 vscode:uninstall 钩子会自动还原
+ *   - 从 VSIX 安装时，每 12 小时检查一次 GitHub 新版本并自动更新（见 updater.js）
  */
 const fs = require('fs');
 const path = require('path');
 const vscode = require('vscode');
 const { patch, unpatch, status } = require('../patcher/patch.js');
 const { commandLine } = require('../cli.js');
+const { checkForUpdate } = require('./updater.js');
 
 const ROOTS_FILE = '.patched-app-roots.json';
 
@@ -108,6 +110,16 @@ function activate(ctx) {
     }
     return undefined;
   });
+  const update = (manual) =>
+    checkForUpdate({
+      vscode,
+      ctx,
+      manual,
+      patchRuntime: (dir) => {
+        if (isAntigravity() && !ctx.globalState.get('disabled')) patch(vscode.env.appRoot, dir);
+      },
+    }).catch(() => undefined);
+  register(ctx, 'agyIdeI18n.checkForUpdates', () => update(true));
   register(ctx, 'agyIdeI18n.status', () => {
     let s;
     try {
@@ -117,6 +129,10 @@ function activate(ctx) {
     }
     vscode.window.showInformationMessage(`Antigravity IDE Language Pack: ${JSON.stringify(s)}`);
   });
+  // 语言包本身的更新与智能体面板翻译是否开启无关。启动完成一会儿后再联网，不拖慢启动
+  const timer = setTimeout(() => update(false), 60 * 1000);
+  if (timer.unref) timer.unref();
+  ctx.subscriptions.push({ dispose: () => clearTimeout(timer) });
   if (process.env.AGY_I18N === 'off' || !isAntigravity()) return;
   if (ctx.globalState.get('disabled')) {
     // 用户手动移除过，"修复"命令会重新启用
