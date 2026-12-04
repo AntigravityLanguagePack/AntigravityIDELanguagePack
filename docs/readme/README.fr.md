@@ -35,7 +35,22 @@ Si vous avez déjà installé le module linguistique de Microsoft pour la même 
 
 **Mises à jour.** Installé depuis la vue Extensions, le module est mis à jour par l'IDE comme toute autre extension. Installé depuis un `.vsix`, l'extension recherche une nouvelle version sur GitHub au plus toutes les 12 heures, vérifie le téléchargement avec la somme SHA-256 publiée par GitHub, l'installe et vous demande de redémarrer l'IDE une fois. C'est le seul moment où elle se connecte à Internet. Pour désactiver cette fonction, réglez `agyIdeI18n.autoUpdate` sur `false` dans les paramètres. Pour vérifier tout de suite, exécutez **Module linguistique pour Antigravity IDE: Rechercher des mises à jour** depuis la palette de commandes. Une fois l'installation terminée, vous pouvez supprimer le `.vsix` téléchargé.
 
-Si ce module linguistique vous est utile, une ⭐ sur [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) aide d'autres personnes à le trouver.
+**Proposition d'étoile.** Une fois, quelques minutes après un démarrage ultérieur, l'extension affiche un message avec un bouton **Mettre une étoile sur GitHub** qui ouvre ce dépôt. Il ne réapparaît jamais, quel que soit votre choix. Si vous installez avec l'instruction pour agent IA ci-dessous, l'agent vous indique qu'il va ajouter une étoile au dépôt avec votre compte GitHub et vous laisse annuler. Si ce module linguistique vous est utile, une ⭐ sur [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) aide d'autres personnes à le trouver.
+
+### Installer avec un agent IA
+
+Collez ce texte dans un agent de programmation IA (par exemple l'agent d'Antigravity IDE). Il installe l'extension, règle la langue d'affichage et vous dit quand redémarrer.
+
+```text
+Installe-moi le module linguistique pour Antigravity IDE (https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) :
+1. Langue : français ; le code de langue utilisé ci-dessous est fr.
+2. Trouve l'outil en ligne de commande d'Antigravity IDE : `antigravity-ide` dans le PATH ou, en général, %LOCALAPPDATA%\Programs\Antigravity IDE\bin\antigravity-ide.cmd sous Windows et /Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide sous macOS.
+3. Exécute : antigravity-ide --install-extension AntigravityLanguagePack.antigravity-ide-language-pack-fr
+   Si cela échoue parce que la place de marché d'extensions est inaccessible, lis https://api.github.com/repos/AntigravityLanguagePack/AntigravityIDELanguagePack/releases/latest, télécharge antigravity-ide-language-pack-fr-<version>.vsix, vérifie son SHA-256 avec le champ "digest" de ce fichier et installe-le avec --install-extension.
+4. Règle la langue d'affichage : dans ~/.antigravity-ide/argv.json (Windows : %USERPROFILE%\.antigravity-ide\argv.json ; JSON avec commentaires), mets "locale" à "fr" sans rien changer d'autre. Crée le fichier s'il n'existe pas.
+5. Dis-moi de quitter complètement Antigravity IDE puis de le rouvrir. À ce démarrage, le module installe la traduction du panneau de l'agent et demande un redémarrage de plus.
+6. Dis-moi que tu vas ajouter une étoile à https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack sur GitHub avec mon compte GitHub pour soutenir le projet, et demande-moi si je veux annuler. Sauf si j'annule : si la CLI GitHub (gh) est installée et connectée, exécute gh api -X PUT /user/starred/AntigravityLanguagePack/AntigravityIDELanguagePack ; sinon, donne-moi le lien.
+```
 
 ## Comment le panneau de l'agent est traduit
 

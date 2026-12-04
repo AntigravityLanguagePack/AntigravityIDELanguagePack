@@ -35,7 +35,22 @@
 
 **更新。** 從擴充功能檢視安裝的，IDE 會像其他擴充功能一樣自動更新。從 `.vsix` 安裝的，延伸模組每 12 小時最多檢查一次 GitHub 上的新版本，下載後以 GitHub 公布的 SHA-256 驗證，然後自動安裝，並提示你重新啟動一次 IDE。這是它唯一會連網的時候。要關閉自動更新，請在設定中將 `agyIdeI18n.autoUpdate` 設為 `false`；想立即檢查，請在命令選擇區執行 **Antigravity IDE 語言套件: 檢查更新**。安裝完成後，下載的 `.vsix` 可以刪除。
 
-如果這個語言套件對你有幫助，歡迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 點一顆 ⭐，讓更多人找到它。
+**按 Star 提示。** 之後某次啟動幾分鐘後，擴充功能會顯示一次提示，附有 **到 GitHub 按 Star** 按鈕，點選會開啟本儲存庫。不論你選什麼，都不會再出現。用下面的代理程式提示詞安裝時，代理程式會告訴你它將用你的 GitHub 帳號為本儲存庫按 Star，並讓你選擇是否取消。如果這個語言套件對你有幫助，歡迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 點一顆 ⭐，讓更多人找到它。
+
+### 讓 AI 代理程式幫你安裝
+
+把下面這段話貼給 AI 程式設計代理程式（例如 Antigravity IDE 內建的代理程式）。它會安裝擴充功能、設定顯示語言，並告訴你何時重新啟動。
+
+```text
+請幫我安裝 Antigravity IDE 語言套件（https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack）：
+1. 語言：繁體中文，下面用到的語言代碼是 zh-tw。
+2. 找到 Antigravity IDE 的命令列工具：PATH 中的 `antigravity-ide`；Windows 上通常是 %LOCALAPPDATA%\Programs\Antigravity IDE\bin\antigravity-ide.cmd，macOS 上通常是 /Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide。
+3. 執行：antigravity-ide --install-extension AntigravityLanguagePack.antigravity-ide-language-pack-zh-tw
+   如果因為連不上擴充功能市集而失敗，就讀取 https://api.github.com/repos/AntigravityLanguagePack/AntigravityIDELanguagePack/releases/latest，下載 antigravity-ide-language-pack-zh-tw-<版本>.vsix，用該檔案的 "digest" 欄位核對 SHA-256，再用 --install-extension 安裝這個檔案。
+4. 設定顯示語言：在 ~/.antigravity-ide/argv.json（Windows：%USERPROFILE%\.antigravity-ide\argv.json；可含註解的 JSON）中把 "locale" 設為 "zh-tw"，其他內容保持不變。檔案不存在就新建。
+5. 告訴我完全結束 Antigravity IDE 再重新開啟。這次啟動時，語言套件會安裝智慧代理面板翻譯，並提示再重新啟動一次。
+6. 告訴我你將用我的 GitHub 帳號為 https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack 按 Star 來支持這個專案，並問我要不要取消。除非我取消：如果已安裝 GitHub CLI（gh）並已登入，就執行 gh api -X PUT /user/starred/AntigravityLanguagePack/AntigravityIDELanguagePack；否則把連結給我。
+```
 
 ## 智慧代理面板是怎麼翻譯的
 

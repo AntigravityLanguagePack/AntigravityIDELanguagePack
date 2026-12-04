@@ -35,7 +35,22 @@ Si ya instalaste el paquete de idioma de Microsoft para el mismo idioma, desinst
 
 **Actualizaciones.** Si la instalaste desde la vista Extensiones, el IDE la actualiza como cualquier otra extensión. Si la instalaste desde un `.vsix`, la extensión busca una nueva versión en GitHub como máximo cada 12 horas, verifica la descarga con la suma SHA-256 que publica GitHub, la instala y te pide reiniciar el IDE una vez. Es el único momento en que se conecta a internet. Para desactivarlo, pon `agyIdeI18n.autoUpdate` en `false` en la configuración. Para comprobarlo ya, ejecuta **Paquete de idioma para Antigravity IDE: Buscar actualizaciones** desde la paleta de comandos. Una vez instalada, puedes borrar el `.vsix` descargado.
 
-Si el paquete de idioma te resulta útil, una ⭐ en [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) ayuda a que otras personas lo encuentren.
+**Aviso de estrella.** Una vez, unos minutos después de un inicio posterior, la extensión muestra un mensaje con un botón **Dar una estrella en GitHub** que abre este repositorio. No vuelve a aparecer, elijas lo que elijas. Si instalas con la instrucción para agentes de IA de abajo, el agente te dice que dará una estrella al repositorio con tu cuenta de GitHub y te deja cancelarlo. Si el paquete de idioma te resulta útil, una ⭐ en [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) ayuda a que otras personas lo encuentren.
+
+### Instalar con un agente de IA
+
+Pega esto en un agente de programación con IA (por ejemplo, el agente de Antigravity IDE). Instala la extensión, configura el idioma de visualización y te dice cuándo reiniciar.
+
+```text
+Instálame el paquete de idioma para Antigravity IDE (https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack):
+1. Idioma: español; el código de idioma que se usa abajo es es.
+2. Busca la herramienta de línea de comandos de Antigravity IDE: `antigravity-ide` en el PATH o, normalmente, %LOCALAPPDATA%\Programs\Antigravity IDE\bin\antigravity-ide.cmd en Windows y /Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide en macOS.
+3. Ejecuta: antigravity-ide --install-extension AntigravityLanguagePack.antigravity-ide-language-pack-es
+   Si falla porque no se puede acceder al marketplace de extensiones, lee https://api.github.com/repos/AntigravityLanguagePack/AntigravityIDELanguagePack/releases/latest, descarga antigravity-ide-language-pack-es-<versión>.vsix, comprueba su SHA-256 con el campo "digest" de ese archivo e instálalo con --install-extension.
+4. Configura el idioma de visualización: en ~/.antigravity-ide/argv.json (Windows: %USERPROFILE%\.antigravity-ide\argv.json; JSON con comentarios) pon "locale" en "es" y deja todo lo demás igual. Crea el archivo si no existe.
+5. Dime que cierre Antigravity IDE por completo y lo vuelva a abrir. En ese inicio, el paquete de idioma configura la traducción del panel del agente y pide reiniciar una vez más.
+6. Dime que vas a dar una estrella a https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack en GitHub con mi cuenta de GitHub para apoyar el proyecto y pregúntame si quiero cancelarlo. Salvo que lo cancele: si la CLI de GitHub (gh) está instalada y con sesión iniciada, ejecuta gh api -X PUT /user/starred/AntigravityLanguagePack/AntigravityIDELanguagePack; si no, dame el enlace.
+```
 
 ## Cómo se traduce el panel del agente
 
