@@ -35,7 +35,22 @@
 
 **Обновления.** Если пакет установлен из представления «Расширения», IDE обновляет его, как любое другое расширение. Если он установлен из `.vsix`, расширение не чаще раза в 12 часов проверяет новую версию на GitHub, сверяет загрузку с контрольной суммой SHA-256, которую публикует GitHub, устанавливает её и предлагает один раз перезапустить IDE. Только в этот момент оно выходит в сеть. Чтобы отключить это, задайте в настройках `agyIdeI18n.autoUpdate` значение `false`. Чтобы проверить сразу, выполните **Языковой пакет для Antigravity IDE: Проверить обновления** в палитре команд. После установки загруженный `.vsix` можно удалить.
 
-Если языковой пакет вам пригодился, поставьте ⭐ на [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) — так его проще найти другим.
+**Предложение поставить звезду.** Один раз, через несколько минут после одного из следующих запусков, расширение показывает сообщение с кнопкой **Поставить звезду на GitHub**, которая открывает этот репозиторий. Больше оно не появляется, что бы вы ни выбрали. Если вы устанавливаете с помощью инструкции для ИИ-агента ниже, агент сообщит, что поставит репозиторию звезду с вашего аккаунта GitHub, и даст возможность отказаться. Если языковой пакет вам пригодился, поставьте ⭐ на [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) — так его проще найти другим.
+
+### Установка с помощью ИИ-агента
+
+Вставьте этот текст в ИИ-агента для программирования (например, агента Antigravity IDE). Он установит расширение, настроит язык интерфейса и скажет, когда перезапустить IDE.
+
+```text
+Установи мне языковой пакет для Antigravity IDE (https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack):
+1. Язык: русский; код языка ниже — ru.
+2. Найди инструмент командной строки Antigravity IDE: `antigravity-ide` в PATH или обычно %LOCALAPPDATA%\Programs\Antigravity IDE\bin\antigravity-ide.cmd в Windows и /Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide в macOS.
+3. Выполни: antigravity-ide --install-extension AntigravityLanguagePack.antigravity-ide-language-pack-ru
+   Если это не удалось, потому что магазин расширений недоступен, прочитай https://api.github.com/repos/AntigravityLanguagePack/AntigravityIDELanguagePack/releases/latest, скачай antigravity-ide-language-pack-ru-<версия>.vsix, сверь его SHA-256 с полем "digest" этого файла и установи его через --install-extension.
+4. Настрой язык интерфейса: в ~/.antigravity-ide/argv.json (Windows: %USERPROFILE%\.antigravity-ide\argv.json; JSON с комментариями) задай "locale": "ru", остальное не меняй. Если файла нет, создай его.
+5. Скажи мне полностью закрыть Antigravity IDE и открыть его снова. При этом запуске языковой пакет настроит перевод панели агента и попросит перезапустить IDE ещё раз.
+6. Скажи, что поставишь https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack звезду на GitHub с моего аккаунта GitHub, чтобы поддержать проект, и спроси, хочу ли я отменить это. Если я не отменю: если GitHub CLI (gh) установлен и выполнен вход, выполни gh api -X PUT /user/starred/AntigravityLanguagePack/AntigravityIDELanguagePack; иначе дай мне ссылку.
+```
 
 ## Как переводится панель агента
 

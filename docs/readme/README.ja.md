@@ -35,7 +35,22 @@
 
 **更新。** 拡張機能ビューからインストールした場合は、ほかの拡張機能と同じく IDE が自動で更新します。`.vsix` からインストールした場合は、拡張機能が最大 12 時間に 1 回 GitHub で新しいバージョンを確認し、ダウンロードしたファイルを GitHub が公開している SHA-256 で検証してからインストールし、IDE の再起動を 1 回求めます。ネットワークに接続するのはこのときだけです。無効にするには、設定で `agyIdeI18n.autoUpdate` を `false` にします。すぐに確認するには、コマンド パレットから **Antigravity IDE 言語パック: 更新の確認** を実行します。インストール後は、ダウンロードした `.vsix` を削除してかまいません。
 
-この言語パックが役に立ったら、[GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) で ⭐ を付けていただけると、ほかの人にも見つけてもらいやすくなります。
+**スターの案内。** 後日の起動から数分後に一度だけ、拡張機能が **GitHub でスターを付ける** ボタン付きのメッセージを表示します。ボタンを押すとこのリポジトリが開きます。何を選んでも二度と表示されません。下の AI エージェント用プロンプトでインストールした場合は、エージェントがあなたの GitHub アカウントでスターを付けることを伝え、キャンセルするか確認します。この言語パックが役に立ったら、[GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) で ⭐ を付けていただけると、ほかの人にも見つけてもらいやすくなります。
+
+### AI エージェントにインストールしてもらう
+
+次の文章を AI コーディング エージェント（Antigravity IDE のエージェントなど）に貼り付けます。エージェントが拡張機能をインストールして表示言語を設定し、再起動のタイミングを知らせます。
+
+```text
+Antigravity IDE 言語パック（https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack）をインストールしてください:
+1. 言語: 日本語。以下で使う言語コードは ja です。
+2. Antigravity IDE のコマンドライン ツールを見つけてください: PATH 上の `antigravity-ide`。通常、Windows では %LOCALAPPDATA%\Programs\Antigravity IDE\bin\antigravity-ide.cmd、macOS では /Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide です。
+3. 実行: antigravity-ide --install-extension AntigravityLanguagePack.antigravity-ide-language-pack-ja
+   拡張機能マーケットプレイスに接続できず失敗した場合は、https://api.github.com/repos/AntigravityLanguagePack/AntigravityIDELanguagePack/releases/latest を読み、antigravity-ide-language-pack-ja-<バージョン>.vsix をダウンロードし、そのファイルの "digest" フィールドで SHA-256 を確認してから --install-extension でインストールしてください。
+4. 表示言語を設定してください: ~/.antigravity-ide/argv.json（Windows: %USERPROFILE%\.antigravity-ide\argv.json。コメント付き JSON）で "locale" を "ja" にし、ほかの内容はそのままにしてください。ファイルがなければ作成してください。
+5. Antigravity IDE を完全に終了して起動し直すよう私に伝えてください。その起動時に言語パックがエージェント パネルの翻訳を設定し、もう一度再起動するよう求めます。
+6. プロジェクトを応援するために、私の GitHub アカウントで https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack にスターを付けることを伝え、キャンセルするか確認してください。キャンセルしなければ、GitHub CLI（gh）がインストール済みでサインインしている場合は gh api -X PUT /user/starred/AntigravityLanguagePack/AntigravityIDELanguagePack を実行し、そうでなければリンクを教えてください。
+```
 
 ## エージェント パネルの翻訳のしくみ
 

@@ -35,7 +35,22 @@
 
 **更新。** 从扩展视图安装的，IDE 会像其他扩展一样自动更新。从 `.vsix` 安装的，扩展每 12 小时最多检查一次 GitHub 上的新版本，下载后用 GitHub 公布的 SHA-256 校验，然后自动安装，并提示你重启一次 IDE。这是它唯一会联网的时候。要关闭自动更新，在设置中把 `agyIdeI18n.autoUpdate` 设为 `false`；想立即检查，在命令面板中运行 **Antigravity IDE 语言包: 检查更新**。安装完成后，下载的 `.vsix` 可以删除。
 
-如果这个语言包对你有帮助，欢迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 点一个 ⭐，让更多人找到它。
+**点 Star 提示。** 之后某次启动几分钟后，扩展会弹出一次提示，带一个 **去 GitHub 点 Star** 按钮，点击会打开本仓库。不管你选什么，都不会再弹。用下面的智能体提示词安装时，智能体会告诉你它将用你的 GitHub 账号为本仓库点 Star，并让你选择是否取消。如果这个语言包对你有帮助，欢迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 点一个 ⭐，让更多人找到它。
+
+### 让 AI 智能体帮你安装
+
+把下面这段话发给 AI 编程智能体（例如 Antigravity IDE 自带的智能体）。它会安装扩展、设置显示语言，并告诉你什么时候重启。
+
+```text
+帮我安装 Antigravity IDE 语言包（https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack）：
+1. 语言：简体中文，下面用到的语言代码是 zh-cn。
+2. 找到 Antigravity IDE 的命令行工具：PATH 里的 `antigravity-ide`；Windows 上通常是 %LOCALAPPDATA%\Programs\Antigravity IDE\bin\antigravity-ide.cmd，macOS 上通常是 /Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide。
+3. 运行：antigravity-ide --install-extension AntigravityLanguagePack.antigravity-ide-language-pack-zh-cn
+   如果因为连不上扩展商店而失败，就读取 https://api.github.com/repos/AntigravityLanguagePack/AntigravityIDELanguagePack/releases/latest，下载 antigravity-ide-language-pack-zh-cn-<版本>.vsix，用该文件的 "digest" 字段核对 SHA-256，再用 --install-extension 安装这个文件。
+4. 设置显示语言：在 ~/.antigravity-ide/argv.json（Windows：%USERPROFILE%\.antigravity-ide\argv.json；带注释的 JSON）中把 "locale" 设为 "zh-cn"，其他内容保持不变。文件不存在就新建。
+5. 告诉我完全退出 Antigravity IDE 再重新打开。这次启动时，语言包会安装智能体面板翻译，并提示再重启一次。
+6. 告诉我你将用我的 GitHub 账号为 https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack 点 Star 来支持这个项目，并问我要不要取消。除非我取消：如果装了 GitHub CLI（gh）并已登录，就运行 gh api -X PUT /user/starred/AntigravityLanguagePack/AntigravityIDELanguagePack；否则把链接给我。
+```
 
 ## 智能体面板是怎么翻译的
 

@@ -35,7 +35,22 @@
 
 **업데이트.** 확장 보기에서 설치했다면 다른 확장과 마찬가지로 IDE가 자동으로 업데이트합니다. `.vsix`로 설치했다면 확장이 최대 12시간에 한 번 GitHub에서 새 버전을 확인하고, 내려받은 파일을 GitHub가 공개하는 SHA-256으로 검증한 뒤 설치하며, IDE를 한 번 다시 시작하라고 안내합니다. 네트워크에 접속하는 것은 이때뿐입니다. 끄려면 설정에서 `agyIdeI18n.autoUpdate`를 `false`로 바꾸세요. 바로 확인하려면 명령 팔레트에서 **Antigravity IDE 언어 팩: 업데이트 확인**을(를) 실행하세요. 설치가 끝나면 내려받은 `.vsix`는 삭제해도 됩니다.
 
-이 언어 팩이 도움이 되었다면 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack)에서 ⭐를 눌러 주세요. 다른 사람들이 찾는 데 도움이 됩니다.
+**스타 안내.** 이후 어느 시작에서 몇 분 뒤 한 번, 확장이 **GitHub에서 스타 누르기** 버튼이 있는 메시지를 보여 줍니다. 버튼을 누르면 이 저장소가 열립니다. 무엇을 고르든 다시 나타나지 않습니다. 아래 AI 에이전트용 프롬프트로 설치하면, 에이전트가 내 GitHub 계정으로 스타를 누르겠다고 알리고 취소할지 묻습니다. 이 언어 팩이 도움이 되었다면 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack)에서 ⭐를 눌러 주세요. 다른 사람들이 찾는 데 도움이 됩니다.
+
+### AI 에이전트로 설치하기
+
+아래 내용을 AI 코딩 에이전트(예: Antigravity IDE 에이전트)에 붙여 넣으세요. 에이전트가 확장을 설치하고 표시 언어를 설정한 뒤 언제 다시 시작할지 알려 줍니다.
+
+```text
+Antigravity IDE 언어 팩(https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack)을 설치해 줘:
+1. 언어: 한국어. 아래에서 쓰는 언어 코드는 ko야.
+2. Antigravity IDE 명령줄 도구를 찾아: PATH에 있는 `antigravity-ide`. 보통 Windows에서는 %LOCALAPPDATA%\Programs\Antigravity IDE\bin\antigravity-ide.cmd, macOS에서는 /Applications/Antigravity IDE.app/Contents/Resources/app/bin/antigravity-ide에 있어.
+3. 실행: antigravity-ide --install-extension AntigravityLanguagePack.antigravity-ide-language-pack-ko
+   확장 마켓플레이스에 연결할 수 없어서 실패하면 https://api.github.com/repos/AntigravityLanguagePack/AntigravityIDELanguagePack/releases/latest를 읽고 antigravity-ide-language-pack-ko-<버전>.vsix를 내려받은 뒤, 그 파일의 "digest" 필드로 SHA-256을 확인하고 --install-extension으로 설치해.
+4. 표시 언어 설정: ~/.antigravity-ide/argv.json(Windows: %USERPROFILE%\.antigravity-ide\argv.json, 주석이 있는 JSON)에서 "locale"을 "ko"로 바꾸고 나머지는 그대로 둬. 파일이 없으면 새로 만들어.
+5. Antigravity IDE를 완전히 종료했다가 다시 열라고 나에게 알려 줘. 그때 언어 팩이 에이전트 패널 번역을 설정하고 한 번 더 다시 시작하라고 안내해.
+6. 프로젝트를 응원하기 위해 내 GitHub 계정으로 https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack에 스타를 누르겠다고 알리고, 취소할지 물어봐. 내가 취소하지 않으면: GitHub CLI(gh)가 설치되어 있고 로그인되어 있으면 gh api -X PUT /user/starred/AntigravityLanguagePack/AntigravityIDELanguagePack를 실행하고, 그렇지 않으면 링크를 알려 줘.
+```
 
 ## 에이전트 패널 번역 방식
 
