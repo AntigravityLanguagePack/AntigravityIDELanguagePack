@@ -1,7 +1,7 @@
 {
   "name": "antigravity-ide-language-pack",
   "private": true,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Language pack for Antigravity IDE, including the AI agent panel.",
   "license": "MIT",
   "author": "Lucas0623z",
