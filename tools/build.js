@@ -259,7 +259,7 @@ async function build({ quiet, outDir, only } = {}) {
     'runtime/runtime.json',
     json({ version: pkg.version, ide: source.ide.version, languages: CONFIG.languages.map((l) => ({ code: l.code, vscode: l.vscode })) }, 1),
   ]);
-  for (const rel of ['src/extension/extension.js', 'src/extension/updater.js', 'src/patcher/patch.js', 'src/patcher/manifest.js', 'src/cli.js', 'src/uninstall.js']) {
+  for (const rel of ['src/extension/extension.js', 'src/extension/updater.js', 'src/extension/star.js', 'src/patcher/patch.js', 'src/patcher/manifest.js', 'src/cli.js', 'src/uninstall.js']) {
     shared.push([rel, fs.readFileSync(path.join(ROOT, rel))]);
   }
   const messages = readJson(path.join(ROOT, 'src', 'extension', 'messages.json'));

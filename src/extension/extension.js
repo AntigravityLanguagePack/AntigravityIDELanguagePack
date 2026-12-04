@@ -7,6 +7,7 @@
  *   - 补丁需要完全重启 IDE 才生效（主进程脚本），界面语言不是英文时提示用户
  *   - 提供"修复"和"移除"两个命令；扩展卸载时 vscode:uninstall 钩子会自动还原
  *   - 从 VSIX 安装时，每 12 小时检查一次 GitHub 新版本并自动更新（见 updater.js）
+ *   - 只提示一次：请用户去 GitHub 点 Star（见 star.js）
  */
 const fs = require('fs');
 const path = require('path');
@@ -14,6 +15,7 @@ const vscode = require('vscode');
 const { patch, unpatch, status } = require('../patcher/patch.js');
 const { commandLine } = require('../cli.js');
 const { checkForUpdate } = require('./updater.js');
+const { scheduleStarPrompt } = require('./star.js');
 
 const ROOTS_FILE = '.patched-app-roots.json';
 
@@ -45,6 +47,9 @@ function runtimeDir(ctx) {
 
 const t = (...args) => vscode.l10n.t(...args);
 
+// 本次启动已经提示过重启（打了补丁或装了新版本）：其他非必要的提示留到下次启动
+let restartPending = false;
+
 async function promptRestart(message) {
   const quit = t('Quit Antigravity IDE');
   const pick = await vscode.window.showInformationMessage(message, quit, t('Later'));
@@ -72,6 +77,7 @@ async function ensurePatched(ctx, { interactive }) {
     const r = patch(appRoot, runtimeDir(ctx));
     rememberRoot(ctx, appRoot);
     if (r.changed) {
+      restartPending = true;
       // 界面是英文时不提示：刚安装语言包，VS Code 自己会弹"切换语言并重启"，重启后一并生效
       if (interactive || vscode.env.language !== 'en') {
         await promptRestart(t('Agent panel translation has been installed. Fully quit and reopen Antigravity IDE to apply it.'));
@@ -118,7 +124,12 @@ function activate(ctx) {
       patchRuntime: (dir) => {
         if (isAntigravity() && !ctx.globalState.get('disabled')) patch(vscode.env.appRoot, dir);
       },
-    }).catch(() => undefined);
+    })
+      .then((r) => {
+        if (r && r.status === 'updated') restartPending = true;
+        return r;
+      })
+      .catch(() => undefined);
   register(ctx, 'agyIdeI18n.checkForUpdates', () => update(true));
   register(ctx, 'agyIdeI18n.status', () => {
     let s;
@@ -133,6 +144,7 @@ function activate(ctx) {
   const timer = setTimeout(() => update(false), 60 * 1000);
   if (timer.unref) timer.unref();
   ctx.subscriptions.push({ dispose: () => clearTimeout(timer) });
+  ctx.subscriptions.push(scheduleStarPrompt({ vscode, ctx, isBusy: () => restartPending }));
   if (process.env.AGY_I18N === 'off' || !isAntigravity()) return;
   if (ctx.globalState.get('disabled')) {
     // 用户手动移除过，"修复"命令会重新启用

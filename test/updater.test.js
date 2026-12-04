@@ -155,7 +155,7 @@ test('自动检查失败时不打扰用户；手动检查时给出原因', async
 test('扩展里用到的界面文字在每种语言里都有译文', () => {
   const messages = require('../src/extension/messages.json');
   const used = new Set();
-  for (const f of ['extension.js', 'updater.js']) {
+  for (const f of ['extension.js', 'updater.js', 'star.js']) {
     const src = fs.readFileSync(path.join(__dirname, '..', 'src', 'extension', f), 'utf8');
     for (const m of src.matchAll(/\bt\(\s*'((?:[^'\\]|\\.)*)'/g)) used.add(m[1].replace(/\\'/g, "'").replace(/\\"/g, '"'));
   }
