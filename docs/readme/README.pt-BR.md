@@ -24,15 +24,18 @@ Seus arquivos, seu código, as mensagens do chat, as respostas da IA e os títul
 
 ## Instalação
 
-1. Baixe o `.vsix` do seu idioma em [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases), por exemplo `antigravity-ide-language-pack-pt-br-<versão>.vsix`.
-2. No Antigravity IDE, abra a visualização Extensões, clique em **⋯** no topo e escolha **Install from VSIX...** (Instalar do VSIX...). Selecione o arquivo baixado.
-3. Quando o IDE perguntar se deseja alterar o idioma de exibição e reiniciar, clique em **Change Language and Restart** (Alterar o idioma e reiniciar).
+1. No Antigravity IDE, abra a visualização Extensões (`Ctrl+Shift+X` / `Cmd+Shift+X`), pesquise `AntigravityLanguagePack` e instale o pacote do seu idioma, por exemplo **Portuguese (Brazil) (Português (Brasil)) Language Pack for Antigravity IDE**. Os pacotes são publicados no [Open VSX](https://open-vsx.org/namespace/AntigravityLanguagePack), o marketplace de extensões do IDE.
+2. Quando o IDE perguntar se deseja alterar o idioma de exibição e reiniciar, clique em **Change Language and Restart** (Alterar o idioma e reiniciar).
 
 Para trocar de idioma depois, execute **Configure Display Language** (Configurar Idioma de Exibição) na paleta de comandos (`Ctrl+Shift+P` / `Cmd+Shift+P`). Escolha **English** para voltar ao inglês.
 
 Se você já instalou o pacote de idioma da Microsoft para o mesmo idioma, desinstale-o para evitar conflitos.
 
-**Atualizações.** A extensão procura uma nova versão no GitHub no máximo a cada 12 horas, confere o download com o SHA-256 que o GitHub publica, instala e pede para você reiniciar o IDE uma vez. É o único momento em que ela acessa a internet. Para desativar, defina `agyIdeI18n.autoUpdate` como `false` nas configurações. Para verificar agora, execute **Pacote de idiomas para Antigravity IDE: Verificar atualizações** na Paleta de Comandos. Depois de instalar, você pode excluir o `.vsix` baixado.
+**Instalar a partir de um `.vsix`.** Se a visualização Extensões não conseguir acessar o marketplace, baixe o `.vsix` do seu idioma em [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases), abra a visualização Extensões, clique em **⋯** no topo, escolha **Install from VSIX...** (Instalar do VSIX...) e selecione o arquivo.
+
+**Atualizações.** Se você instalou pela visualização Extensões, o IDE atualiza o pacote como qualquer outra extensão. Se instalou a partir de um `.vsix`, a extensão procura uma nova versão no GitHub no máximo a cada 12 horas, confere o download com o SHA-256 que o GitHub publica, instala e pede para você reiniciar o IDE uma vez. É o único momento em que ela acessa a internet. Para desativar, defina `agyIdeI18n.autoUpdate` como `false` nas configurações. Para verificar agora, execute **Pacote de idiomas para Antigravity IDE: Verificar atualizações** na Paleta de Comandos. Depois de instalar, você pode excluir o `.vsix` baixado.
+
+Se o pacote de idiomas for útil para você, uma ⭐ no [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) ajuda outras pessoas a encontrá-lo.
 
 ## Como o painel do agente é traduzido
 

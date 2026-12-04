@@ -24,15 +24,18 @@
 
 ## インストール
 
-1. [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases) から使用する言語の `.vsix` をダウンロードします（例: `antigravity-ide-language-pack-ja-<バージョン>.vsix`）。
-2. Antigravity IDE で拡張機能ビューを開き、上部の **⋯** をクリックして **Install from VSIX...**（VSIX からのインストール...）を選び、ダウンロードしたファイルを選択します。
-3. 表示言語を変更して再起動するか確認されたら、**Change Language and Restart**（言語を変更して再起動）をクリックします。
+1. Antigravity IDE で拡張機能ビュー（`Ctrl+Shift+X` / `Cmd+Shift+X`）を開き、`AntigravityLanguagePack` を検索して、使用する言語のパック（例: **Japanese (日本語) Language Pack for Antigravity IDE**）をインストールします。言語パックは IDE の拡張機能マーケットプレイス [Open VSX](https://open-vsx.org/namespace/AntigravityLanguagePack) で公開されています。
+2. 表示言語を変更して再起動するか確認されたら、**Change Language and Restart**（言語を変更して再起動）をクリックします。
 
 後で言語を切り替えるには、コマンド パレット（`Ctrl+Shift+P` / `Cmd+Shift+P`）から **Configure Display Language**（表示言語を構成する）を実行します。**English** を選ぶと英語に戻ります。
 
 同じ言語の Microsoft 公式言語パックをインストール済みの場合は、競合を避けるためにアンインストールしてください。
 
-**更新。** 拡張機能は最大 12 時間に 1 回 GitHub で新しいバージョンを確認し、ダウンロードしたファイルを GitHub が公開している SHA-256 で検証してからインストールし、IDE の再起動を 1 回求めます。ネットワークに接続するのはこのときだけです。無効にするには、設定で `agyIdeI18n.autoUpdate` を `false` にします。すぐに確認するには、コマンド パレットから **Antigravity IDE 言語パック: 更新の確認** を実行します。インストール後は、ダウンロードした `.vsix` を削除してかまいません。
+**`.vsix` からのインストール。** 拡張機能ビューからマーケットプレイスに接続できない場合は、[Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases) から使用する言語の `.vsix` をダウンロードし、拡張機能ビュー上部の **⋯** をクリックして **Install from VSIX...**（VSIX からのインストール...）を選び、ダウンロードしたファイルを選択します。
+
+**更新。** 拡張機能ビューからインストールした場合は、ほかの拡張機能と同じく IDE が自動で更新します。`.vsix` からインストールした場合は、拡張機能が最大 12 時間に 1 回 GitHub で新しいバージョンを確認し、ダウンロードしたファイルを GitHub が公開している SHA-256 で検証してからインストールし、IDE の再起動を 1 回求めます。ネットワークに接続するのはこのときだけです。無効にするには、設定で `agyIdeI18n.autoUpdate` を `false` にします。すぐに確認するには、コマンド パレットから **Antigravity IDE 言語パック: 更新の確認** を実行します。インストール後は、ダウンロードした `.vsix` を削除してかまいません。
+
+この言語パックが役に立ったら、[GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) で ⭐ を付けていただけると、ほかの人にも見つけてもらいやすくなります。
 
 ## エージェント パネルの翻訳のしくみ
 

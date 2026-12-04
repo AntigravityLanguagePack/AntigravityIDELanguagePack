@@ -24,15 +24,18 @@
 
 ## 安裝
 
-1. 從 [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases) 下載對應語言的 `.vsix`，例如 `antigravity-ide-language-pack-zh-tw-<版本>.vsix`。
-2. 在 Antigravity IDE 中開啟擴充功能檢視，點選頂端的 **⋯**，選擇 **Install from VSIX...**（從 VSIX 安裝...），選取下載的檔案。
-3. IDE 詢問是否變更顯示語言並重新啟動時，點選 **Change Language and Restart**（變更語言並重新啟動）。
+1. 在 Antigravity IDE 中開啟擴充功能檢視（`Ctrl+Shift+X` / `Cmd+Shift+X`），搜尋 `AntigravityLanguagePack`，安裝對應語言的語言套件，例如 **Chinese Traditional (中文(繁體)) Language Pack for Antigravity IDE**。語言套件發布在 IDE 的擴充功能市集 [Open VSX](https://open-vsx.org/namespace/AntigravityLanguagePack) 上。
+2. IDE 詢問是否變更顯示語言並重新啟動時，點選 **Change Language and Restart**（變更語言並重新啟動）。
 
 之後要切換語言，在命令選擇區（`Ctrl+Shift+P` / `Cmd+Shift+P`）中執行 **Configure Display Language**（設定顯示語言）。選擇 **English** 即可改回英文。
 
 如果之前安裝過 Microsoft 官方的同語言語言套件，請先解除安裝，以免衝突。
 
-**更新。** 延伸模組每 12 小時最多檢查一次 GitHub 上的新版本，下載後以 GitHub 公布的 SHA-256 驗證，然後自動安裝，並提示你重新啟動一次 IDE。這是它唯一會連網的時候。要關閉自動更新，請在設定中將 `agyIdeI18n.autoUpdate` 設為 `false`；想立即檢查，請在命令選擇區執行 **Antigravity IDE 語言套件: 檢查更新**。安裝完成後，下載的 `.vsix` 可以刪除。
+**從 `.vsix` 安裝。** 如果擴充功能檢視連不上市集，可以從 [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases) 下載對應語言的 `.vsix`，在擴充功能檢視中點選頂端的 **⋯**，選擇 **Install from VSIX...**（從 VSIX 安裝...），選取下載的檔案。
+
+**更新。** 從擴充功能檢視安裝的，IDE 會像其他擴充功能一樣自動更新。從 `.vsix` 安裝的，延伸模組每 12 小時最多檢查一次 GitHub 上的新版本，下載後以 GitHub 公布的 SHA-256 驗證，然後自動安裝，並提示你重新啟動一次 IDE。這是它唯一會連網的時候。要關閉自動更新，請在設定中將 `agyIdeI18n.autoUpdate` 設為 `false`；想立即檢查，請在命令選擇區執行 **Antigravity IDE 語言套件: 檢查更新**。安裝完成後，下載的 `.vsix` 可以刪除。
+
+如果這個語言套件對你有幫助，歡迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 點一顆 ⭐，讓更多人找到它。
 
 ## 智慧代理面板是怎麼翻譯的
 
