@@ -24,15 +24,18 @@
 
 ## 설치
 
-1. [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases)에서 원하는 언어의 `.vsix`를 다운로드합니다. 예: `antigravity-ide-language-pack-ko-<버전>.vsix`
-2. Antigravity IDE에서 확장 보기를 열고 위쪽의 **⋯**를 클릭한 뒤 **Install from VSIX...**(VSIX에서 설치...)를 선택하고, 다운로드한 파일을 고릅니다.
-3. IDE가 표시 언어를 변경하고 다시 시작할지 물으면 **Change Language and Restart**(언어 변경 및 다시 시작)를 클릭합니다.
+1. Antigravity IDE에서 확장 보기(`Ctrl+Shift+X` / `Cmd+Shift+X`)를 열고 `AntigravityLanguagePack`을 검색한 뒤, 원하는 언어의 팩(예: **Korean (한국어) Language Pack for Antigravity IDE**)을 설치합니다. 언어 팩은 IDE의 확장 마켓플레이스인 [Open VSX](https://open-vsx.org/namespace/AntigravityLanguagePack)에 게시되어 있습니다.
+2. IDE가 표시 언어를 변경하고 다시 시작할지 물으면 **Change Language and Restart**(언어 변경 및 다시 시작)를 클릭합니다.
 
 나중에 언어를 바꾸려면 명령 팔레트(`Ctrl+Shift+P` / `Cmd+Shift+P`)에서 **Configure Display Language**(표시 언어 구성)를 실행합니다. **English**를 선택하면 영어로 돌아갑니다.
 
 같은 언어의 Microsoft 공식 언어 팩을 이미 설치했다면 충돌을 피하기 위해 제거하세요.
 
-**업데이트.** 확장은 최대 12시간에 한 번 GitHub에서 새 버전을 확인하고, 내려받은 파일을 GitHub가 공개하는 SHA-256으로 검증한 뒤 설치하며, IDE를 한 번 다시 시작하라고 안내합니다. 네트워크에 접속하는 것은 이때뿐입니다. 끄려면 설정에서 `agyIdeI18n.autoUpdate`를 `false`로 바꾸세요. 바로 확인하려면 명령 팔레트에서 **Antigravity IDE 언어 팩: 업데이트 확인**을(를) 실행하세요. 설치가 끝나면 내려받은 `.vsix`는 삭제해도 됩니다.
+**`.vsix`로 설치하기.** 확장 보기에서 마켓플레이스에 연결할 수 없다면 [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases)에서 원하는 언어의 `.vsix`를 다운로드하고, 확장 보기 위쪽의 **⋯**를 클릭한 뒤 **Install from VSIX...**(VSIX에서 설치...)를 선택해 다운로드한 파일을 고릅니다.
+
+**업데이트.** 확장 보기에서 설치했다면 다른 확장과 마찬가지로 IDE가 자동으로 업데이트합니다. `.vsix`로 설치했다면 확장이 최대 12시간에 한 번 GitHub에서 새 버전을 확인하고, 내려받은 파일을 GitHub가 공개하는 SHA-256으로 검증한 뒤 설치하며, IDE를 한 번 다시 시작하라고 안내합니다. 네트워크에 접속하는 것은 이때뿐입니다. 끄려면 설정에서 `agyIdeI18n.autoUpdate`를 `false`로 바꾸세요. 바로 확인하려면 명령 팔레트에서 **Antigravity IDE 언어 팩: 업데이트 확인**을(를) 실행하세요. 설치가 끝나면 내려받은 `.vsix`는 삭제해도 됩니다.
+
+이 언어 팩이 도움이 되었다면 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack)에서 ⭐를 눌러 주세요. 다른 사람들이 찾는 데 도움이 됩니다.
 
 ## 에이전트 패널 번역 방식
 

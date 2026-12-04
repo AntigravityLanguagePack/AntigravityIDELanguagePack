@@ -24,15 +24,18 @@ Your files, code, chat messages, AI replies and conversation titles are never tr
 
 ## Install
 
-1. Download the `.vsix` for your language from [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases), for example `antigravity-ide-language-pack-zh-cn-<version>.vsix`.
-2. In Antigravity IDE, open the Extensions view, click **⋯** at the top, and choose **Install from VSIX...**. Select the downloaded file.
-3. When the IDE asks to change the display language and restart, click **Change Language and Restart**.
+1. In Antigravity IDE, open the Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`), search for `AntigravityLanguagePack`, and install the pack for your language, for example **Chinese Simplified (中文(简体)) Language Pack for Antigravity IDE**. The packs are published on [Open VSX](https://open-vsx.org/namespace/AntigravityLanguagePack), the IDE's extension marketplace.
+2. When the IDE asks to change the display language and restart, click **Change Language and Restart**.
 
 To switch languages later, run **Configure Display Language** from the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`). Choose **English** to go back to English.
 
 If you already installed Microsoft's language pack for the same language, uninstall it to avoid conflicts.
 
-**Updates.** The extension checks GitHub for a new version at most every 12 hours, verifies the download against the SHA-256 checksum GitHub publishes, installs it, and asks you to restart the IDE once. This is the only time it goes online. To turn it off, set `agyIdeI18n.autoUpdate` to `false` in Settings. To check right away, run **Antigravity IDE Language Pack: Check for Updates** from the Command Palette. Once installed, you can delete the downloaded `.vsix`.
+**Installing from a `.vsix`.** If the Extensions view cannot reach the marketplace, download the `.vsix` for your language from [Releases](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack/releases), open the Extensions view, click **⋯** at the top, choose **Install from VSIX...**, and select the file.
+
+**Updates.** Installed from the Extensions view, the IDE updates the language pack like any other extension. Installed from a `.vsix`, the extension checks GitHub for a new version at most every 12 hours, verifies the download against the SHA-256 checksum GitHub publishes, installs it, and asks you to restart the IDE once. This is the only time it goes online. To turn it off, set `agyIdeI18n.autoUpdate` to `false` in Settings. To check right away, run **Antigravity IDE Language Pack: Check for Updates** from the Command Palette. Once installed, you can delete the downloaded `.vsix`.
+
+If the language pack is useful to you, a ⭐ on [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) helps other people find it.
 
 ## How the agent panel is translated
 
