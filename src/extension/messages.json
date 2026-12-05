@@ -38,7 +38,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "Antigravity IDE 语言包无法检查更新：{0}",
       "Star on GitHub": "去 GitHub 点 Star",
       "No Thanks": "不用了",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "感谢使用 Antigravity IDE 语言包！如果它对你有帮助，欢迎在 GitHub 点一个 Star，让更多人找到它。"
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "感谢使用 Antigravity IDE 语言包！如果它对你有帮助，欢迎在 GitHub 点一个 Star，让更多人找到它。",
+      "Star": "点 Star",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "感谢使用 Antigravity IDE 语言包！如果它对你有帮助，点“点 Star”就会用你的 GitHub 账号（gh）直接在 GitHub 上点一个 Star，让更多人找到它。",
+      "Starred on GitHub. Thank you!": "已在 GitHub 点上 Star，谢谢你！"
     }
   },
   "zh-tw": {
@@ -67,7 +70,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "Antigravity IDE 語言套件無法檢查更新：{0}",
       "Star on GitHub": "到 GitHub 按 Star",
       "No Thanks": "不用了",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "感謝使用 Antigravity IDE 語言套件！如果它對你有幫助，歡迎在 GitHub 按一顆 Star，讓更多人找到它。"
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "感謝使用 Antigravity IDE 語言套件！如果它對你有幫助，歡迎在 GitHub 按一顆 Star，讓更多人找到它。",
+      "Star": "按 Star",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "感謝使用 Antigravity IDE 語言套件！如果它對你有幫助，按「按 Star」就會用你的 GitHub 帳號（gh）直接在 GitHub 按一顆 Star，讓更多人找到它。",
+      "Starred on GitHub. Thank you!": "已在 GitHub 按下 Star，謝謝你！"
     }
   },
   "ja": {
@@ -96,7 +102,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "Antigravity IDE 言語パックの更新を確認できませんでした: {0}",
       "Star on GitHub": "GitHub でスターを付ける",
       "No Thanks": "結構です",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Antigravity IDE 言語パックをご利用いただきありがとうございます。お役に立ったら、GitHub でスターを付けていただけると、ほかの人にも見つけてもらいやすくなります。"
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Antigravity IDE 言語パックをご利用いただきありがとうございます。お役に立ったら、GitHub でスターを付けていただけると、ほかの人にも見つけてもらいやすくなります。",
+      "Star": "スターを付ける",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "Antigravity IDE 言語パックをご利用いただきありがとうございます。お役に立ったら、「スターを付ける」を押すと、あなたの GitHub アカウント（gh）で GitHub にスターを付けます。ほかの人にも見つけてもらいやすくなります。",
+      "Starred on GitHub. Thank you!": "GitHub でスターを付けました。ありがとうございます！"
     }
   },
   "ko": {
@@ -125,7 +134,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "Antigravity IDE 언어 팩의 업데이트를 확인할 수 없습니다: {0}",
       "Star on GitHub": "GitHub에서 스타 누르기",
       "No Thanks": "괜찮습니다",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Antigravity IDE 언어 팩을 사용해 주셔서 감사합니다! 도움이 되었다면 GitHub에서 스타를 눌러 주세요. 다른 사람들이 찾는 데 도움이 됩니다."
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Antigravity IDE 언어 팩을 사용해 주셔서 감사합니다! 도움이 되었다면 GitHub에서 스타를 눌러 주세요. 다른 사람들이 찾는 데 도움이 됩니다.",
+      "Star": "스타 누르기",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "Antigravity IDE 언어 팩을 사용해 주셔서 감사합니다! 도움이 되었다면 \"스타 누르기\"를 클릭하세요. 사용자의 GitHub 계정(gh)으로 GitHub에서 스타를 누릅니다. 다른 사람들이 찾는 데 도움이 됩니다.",
+      "Starred on GitHub. Thank you!": "GitHub에서 스타를 눌렀습니다. 감사합니다!"
     }
   },
   "es": {
@@ -154,7 +166,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "El paquete de idioma para Antigravity IDE no pudo buscar actualizaciones: {0}",
       "Star on GitHub": "Dar una estrella en GitHub",
       "No Thanks": "No, gracias",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "¡Gracias por usar el paquete de idioma para Antigravity IDE! Si te resulta útil, una estrella en GitHub ayuda a que otras personas lo encuentren."
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "¡Gracias por usar el paquete de idioma para Antigravity IDE! Si te resulta útil, una estrella en GitHub ayuda a que otras personas lo encuentren.",
+      "Star": "Dar una estrella",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "¡Gracias por usar el paquete de idioma para Antigravity IDE! Si te resulta útil, haz clic en «Dar una estrella» para darle una estrella en GitHub con tu cuenta de GitHub (gh). Así otras personas lo encuentran más fácilmente.",
+      "Starred on GitHub. Thank you!": "Estrella añadida en GitHub. ¡Gracias!"
     }
   },
   "fr": {
@@ -183,7 +198,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "Le module linguistique pour Antigravity IDE n'a pas pu rechercher de mises à jour : {0}",
       "Star on GitHub": "Mettre une étoile sur GitHub",
       "No Thanks": "Non merci",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Merci d'utiliser le module linguistique pour Antigravity IDE ! S'il vous est utile, une étoile sur GitHub aide d'autres personnes à le trouver."
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Merci d'utiliser le module linguistique pour Antigravity IDE ! S'il vous est utile, une étoile sur GitHub aide d'autres personnes à le trouver.",
+      "Star": "Mettre une étoile",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "Merci d'utiliser le module linguistique pour Antigravity IDE ! S'il vous est utile, cliquez sur « Mettre une étoile » pour lui donner une étoile sur GitHub avec votre compte GitHub (gh). Cela aide d'autres personnes à le trouver.",
+      "Starred on GitHub. Thank you!": "Étoile ajoutée sur GitHub. Merci !"
     }
   },
   "de": {
@@ -212,7 +230,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "Das Sprachpaket für Antigravity IDE konnte nicht nach Updates suchen: {0}",
       "Star on GitHub": "Auf GitHub einen Stern geben",
       "No Thanks": "Nein danke",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Danke, dass Sie das Sprachpaket für Antigravity IDE verwenden! Wenn es Ihnen hilft, freuen wir uns über einen Stern auf GitHub. So finden es auch andere."
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Danke, dass Sie das Sprachpaket für Antigravity IDE verwenden! Wenn es Ihnen hilft, freuen wir uns über einen Stern auf GitHub. So finden es auch andere.",
+      "Star": "Stern geben",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "Danke, dass Sie das Sprachpaket für Antigravity IDE verwenden! Wenn es Ihnen hilft, klicken Sie auf „Stern geben“, um ihm mit Ihrem GitHub-Konto (gh) einen Stern auf GitHub zu geben. So finden es auch andere.",
+      "Starred on GitHub. Thank you!": "Stern auf GitHub vergeben. Vielen Dank!"
     }
   },
   "pt-br": {
@@ -241,7 +262,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "O Pacote de idiomas para Antigravity IDE não conseguiu verificar atualizações: {0}",
       "Star on GitHub": "Dar uma estrela no GitHub",
       "No Thanks": "Não, obrigado",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Obrigado por usar o pacote de idiomas para Antigravity IDE! Se ele for útil para você, uma estrela no GitHub ajuda outras pessoas a encontrá-lo."
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Obrigado por usar o pacote de idiomas para Antigravity IDE! Se ele for útil para você, uma estrela no GitHub ajuda outras pessoas a encontrá-lo.",
+      "Star": "Dar uma estrela",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "Obrigado por usar o pacote de idiomas para Antigravity IDE! Se ele for útil para você, clique em \"Dar uma estrela\" para dar uma estrela no GitHub com a sua conta do GitHub (gh). Isso ajuda outras pessoas a encontrá-lo.",
+      "Starred on GitHub. Thank you!": "Estrela adicionada no GitHub. Obrigado!"
     }
   },
   "ru": {
@@ -270,7 +294,10 @@
       "Antigravity IDE Language Pack could not check for updates: {0}": "Языковому пакету для Antigravity IDE не удалось проверить обновления: {0}",
       "Star on GitHub": "Поставить звезду на GitHub",
       "No Thanks": "Нет, спасибо",
-      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Спасибо, что пользуетесь языковым пакетом для Antigravity IDE! Если он вам пригодился, поставьте звезду на GitHub — так его проще найти другим."
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, a star on GitHub helps other people find it.": "Спасибо, что пользуетесь языковым пакетом для Antigravity IDE! Если он вам пригодился, поставьте звезду на GitHub — так его проще найти другим.",
+      "Star": "Поставить звезду",
+      "Thanks for using Antigravity IDE Language Pack! If it helps you, click \"Star\" to star it on GitHub with your GitHub account (gh). It helps other people find it.": "Спасибо, что пользуетесь языковым пакетом для Antigravity IDE! Если он вам пригодился, нажмите «Поставить звезду», чтобы поставить ему звезду на GitHub от вашего аккаунта GitHub (gh), — так его проще найти другим.",
+      "Starred on GitHub. Thank you!": "Звезда на GitHub поставлена. Спасибо!"
     }
   }
 }

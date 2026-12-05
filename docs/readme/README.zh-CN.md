@@ -35,7 +35,7 @@
 
 **更新。** 从扩展视图安装的，IDE 会像其他扩展一样自动更新。从 `.vsix` 安装的，扩展每 12 小时最多检查一次 GitHub 上的新版本，下载后用 GitHub 公布的 SHA-256 校验，然后自动安装，并提示你重启一次 IDE。这是它唯一会联网的时候。要关闭自动更新，在设置中把 `agyIdeI18n.autoUpdate` 设为 `false`；想立即检查，在命令面板中运行 **Antigravity IDE 语言包: 检查更新**。安装完成后，下载的 `.vsix` 可以删除。
 
-**点 Star 提示。** 之后某次启动几分钟后，扩展会弹出一次提示，带一个 **去 GitHub 点 Star** 按钮，点击会打开本仓库。不管你选什么，都不会再弹。用下面的智能体提示词安装时，智能体会告诉你它将用你的 GitHub 账号为本仓库点 Star，并让你选择是否取消。如果这个语言包对你有帮助，欢迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 点一个 ⭐，让更多人找到它。
+**点 Star 提示。** 之后某次启动几分钟后，扩展会弹出一次提示，带一个 **去 GitHub 点 Star** 按钮，点击会打开本仓库。如果电脑上装了 GitHub CLI（`gh`）并已登录，提示里会写明将使用你的 GitHub 账号，按钮变成 **点 Star**，点一下就直接点上，不用再打开网页。不管你选什么，都不会再弹。用下面的智能体提示词安装时，智能体会告诉你它将用你的 GitHub 账号为本仓库点 Star，并让你选择是否取消。如果这个语言包对你有帮助，欢迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 点一个 ⭐，让更多人找到它。
 
 ### 让 AI 智能体帮你安装
 
