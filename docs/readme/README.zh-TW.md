@@ -35,7 +35,7 @@
 
 **更新。** 從擴充功能檢視安裝的，IDE 會像其他擴充功能一樣自動更新。從 `.vsix` 安裝的，延伸模組每 12 小時最多檢查一次 GitHub 上的新版本，下載後以 GitHub 公布的 SHA-256 驗證，然後自動安裝，並提示你重新啟動一次 IDE。這是它唯一會連網的時候。要關閉自動更新，請在設定中將 `agyIdeI18n.autoUpdate` 設為 `false`；想立即檢查，請在命令選擇區執行 **Antigravity IDE 語言套件: 檢查更新**。安裝完成後，下載的 `.vsix` 可以刪除。
 
-**按 Star 提示。** 之後某次啟動幾分鐘後，擴充功能會顯示一次提示，附有 **到 GitHub 按 Star** 按鈕，點選會開啟本儲存庫。不論你選什麼，都不會再出現。用下面的代理程式提示詞安裝時，代理程式會告訴你它將用你的 GitHub 帳號為本儲存庫按 Star，並讓你選擇是否取消。如果這個語言套件對你有幫助，歡迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 點一顆 ⭐，讓更多人找到它。
+**按 Star 提示。** 之後某次啟動幾分鐘後，擴充功能會顯示一次提示，附有 **到 GitHub 按 Star** 按鈕，點選會開啟本儲存庫。如果電腦上已安裝 GitHub CLI（`gh`）並已登入，提示裡會寫明將使用你的 GitHub 帳號，按鈕變成 **按 Star**，點一下就直接按上，不用再開啟網頁。不論你選什麼，都不會再出現。用下面的代理程式提示詞安裝時，代理程式會告訴你它將用你的 GitHub 帳號為本儲存庫按 Star，並讓你選擇是否取消。如果這個語言套件對你有幫助，歡迎在 [GitHub](https://github.com/AntigravityLanguagePack/AntigravityIDELanguagePack) 點一顆 ⭐，讓更多人找到它。
 
 ### 讓 AI 代理程式幫你安裝
 
